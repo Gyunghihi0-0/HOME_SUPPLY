@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-11-28T12:01:41.440386+09:00",
-  "catalog_cutoff": "2025-11-28",
-  "catalog_records": 370,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46100698277",
+  "observed_at": "2026-11-29T10:46:14.425224+09:00",
+  "catalog_cutoff": "2025-11-29",
+  "catalog_records": 362,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46212641355",
   "metrics": {
     "notices": 48,
     "project_records": 50,
@@ -224,10 +224,10 @@
           "similarity": 0.455
         },
         {
-          "name": "서수원 에피트 센트럴마크(M1BL)",
-          "address": "경기도 수원시 권선구 당수동 3001번지 일원 (수원당수 공공주택지구 M1BL)",
-          "manage_no": "2025000554",
-          "similarity": 0.37
+          "name": "엘리프 성성호수공원 2BL",
+          "address": "충청남도 천안시 서북구 업성동 업성2구역 2BL",
+          "manage_no": "2026000150",
+          "similarity": 0.333
         }
       ],
       "coordinate_verified": false,
