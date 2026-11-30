@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-11-29T10:46:14.425224+09:00",
-  "catalog_cutoff": "2025-11-29",
+  "observed_at": "2026-11-30T11:21:44.044019+09:00",
+  "catalog_cutoff": "2025-11-30",
   "catalog_records": 362,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46212641355",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46340209141",
   "metrics": {
     "notices": 48,
     "project_records": 50,
@@ -11,8 +11,8 @@
     "priced_units": 79,
     "exact_area_units": 111,
     "coordinate_projects": 12,
-    "verified_trade_records": 0,
-    "gap_units": 0
+    "verified_trade_records": 184,
+    "gap_units": 9
   },
   "classification_counts": {
     "공식 정보가 아직 없음": 13,
@@ -1015,9 +1015,9 @@
           "price": 644720000,
           "exclusive_area": 59.8728,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -144720000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "71",
@@ -1025,8 +1025,8 @@
           "exclusive_area": 71.9348,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84",
@@ -1034,8 +1034,8 @@
           "exclusive_area": 84.9614,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         }
       ],
       "review_candidates": [
@@ -1085,9 +1085,9 @@
           "price": 725000000,
           "exclusive_area": 59.9942,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -88000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -1264,18 +1264,18 @@
           "price": 691000000,
           "exclusive_area": 84.9904,
           "allocation": 9,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -16000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 691000000,
           "exclusive_area": 84.9732,
           "allocation": 4,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -16000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -1792,36 +1792,36 @@
           "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -212750000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -204950000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -228500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -227500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -1849,6 +1849,7 @@
         "analysis_deferred",
         "attachment_text_extracted",
         "district_coverage_sampled",
+        "some_comparison_locations_unverified",
         "target_build_year_uses_official_planned_move_year"
       ]
     },
@@ -2192,9 +2193,9 @@
           "price": 771100000,
           "exclusive_area": 74.9857,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": 528900000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2222,6 +2223,7 @@
         "announcement_only_update",
         "attachment_text_extracted",
         "district_coverage_sampled",
+        "some_comparison_locations_unverified",
         "target_build_year_uses_official_planned_move_year"
       ]
     },
