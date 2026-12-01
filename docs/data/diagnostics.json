@@ -1,22 +1,22 @@
 {
-  "observed_at": "2026-11-30T11:21:44.044019+09:00",
-  "catalog_cutoff": "2025-11-30",
+  "observed_at": "2026-12-01T18:41:33.812911+09:00",
+  "catalog_cutoff": "2025-12-01",
   "catalog_records": 362,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46340209141",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46618687519",
   "metrics": {
-    "notices": 48,
-    "project_records": 50,
+    "notices": 50,
+    "project_records": 52,
     "matched_projects": 23,
-    "units": 166,
+    "units": 168,
     "priced_units": 79,
     "exact_area_units": 111,
     "coordinate_projects": 12,
-    "verified_trade_records": 184,
-    "gap_units": 9
+    "verified_trade_records": 212,
+    "gap_units": 30
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 13,
-    "추가 개발 필요": 15,
+    "공식 정보가 아직 없음": 14,
+    "추가 개발 필요": 16,
     "실제 연결 성공": 22
   },
   "limitations": [
@@ -24,6 +24,105 @@
     "이름 유사도 후보는 자동 확정에 사용하지 않음"
   ],
   "records": [
+    {
+      "id": "gg_278954519",
+      "notice_id": "gg_278954519",
+      "name": "시흥 거모 A-10블록",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=278954519",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "59A",
+          "price": null,
+          "exclusive_area": null,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "59B",
+          "price": null,
+          "exclusive_area": null,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+          "manage_no": "2026000531",
+          "similarity": 0.667
+        },
+        {
+          "name": "시흥거모B1 호반써밋",
+          "address": "경기도 시흥시 거모동 1171번지 일원 (시흥거모지구 B1블럭)",
+          "manage_no": "2026000052",
+          "similarity": 0.526
+        },
+        {
+          "name": "울산다운2지구 A-10블록 공공분양주택",
+          "address": "울산광역시 울주군 범서읍 서사리 일원 울산다운2 공공주택지구내 A-10블록",
+          "manage_no": "2025000649",
+          "similarity": 0.526
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
+    {
+      "id": "gg_278954518",
+      "notice_id": "gg_278954518",
+      "name": "힐스테이트 고덕엘리스트",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=278954518",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_block_mismatch"
+      },
+      "category": "추가 개발 필요",
+      "project_label": "개발지구 블록 불일치",
+      "catalog_window_only": false,
+      "units": [],
+      "review_candidates": [
+        {
+          "name": "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A65BL)",
+          "manage_no": "2026000438",
+          "similarity": 0.815
+        },
+        {
+          "name": "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A12BL)",
+          "manage_no": "2026000437",
+          "similarity": 0.815
+        },
+        {
+          "name": "힐스테이트 평거 센트럴",
+          "address": "경상남도 진주시 평거동 148번지 외 4필지",
+          "manage_no": "2026000085",
+          "similarity": 0.571
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_block_mismatch"
+      ]
+    },
     {
       "id": "gg_277247811",
       "notice_id": "gg_277247811",
@@ -156,8 +255,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "attachment_text_extracted"
       ]
     },
     {
@@ -2245,45 +2343,45 @@
           "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -319200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -321800000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -318200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -318800000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84E",
           "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -320200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2335,18 +2433,18 @@
           "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -317100000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84F",
           "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -320300000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2397,63 +2495,63 @@
           "price": 536000000,
           "exclusive_area": 84.3522,
           "allocation": 5,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -54000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 543000000,
           "exclusive_area": 84.4355,
           "allocation": 3,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -61000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 535000000,
           "exclusive_area": 84.1443,
           "allocation": 4,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -53000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 539000000,
           "exclusive_area": 84.4447,
           "allocation": 2,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -57000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84E",
           "price": 542000000,
           "exclusive_area": 84.5473,
           "allocation": 5,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -60000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84F",
           "price": 546000000,
           "exclusive_area": 84.8194,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -64000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84G",
           "price": 532000000,
           "exclusive_area": 84.3216,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -50000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2714,45 +2812,45 @@
           "price": 470300000,
           "exclusive_area": 71.8178,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -53300000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84A",
           "price": 557500000,
           "exclusive_area": 84.9592,
           "allocation": 4,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -75500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 557200000,
           "exclusive_area": 84.9767,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -75200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 559700000,
           "exclusive_area": 84.9221,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -77700000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 554500000,
           "exclusive_area": 84.914,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -72500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2802,26 +2900,26 @@
           "exclusive_area": 74.9845,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84A",
           "price": 748000000,
           "exclusive_area": 84.9947,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -233000000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 746000000,
           "exclusive_area": 84.8542,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -231000000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
