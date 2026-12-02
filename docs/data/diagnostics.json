@@ -1,21 +1,21 @@
 {
-  "observed_at": "2026-12-01T18:41:33.812911+09:00",
-  "catalog_cutoff": "2025-12-01",
-  "catalog_records": 362,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46618687519",
+  "observed_at": "2026-12-03T01:33:33.646343+09:00",
+  "catalog_cutoff": "2025-12-03",
+  "catalog_records": 363,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46926287463",
   "metrics": {
-    "notices": 50,
-    "project_records": 52,
+    "notices": 51,
+    "project_records": 53,
     "matched_projects": 23,
-    "units": 168,
+    "units": 171,
     "priced_units": 79,
-    "exact_area_units": 111,
+    "exact_area_units": 114,
     "coordinate_projects": 12,
-    "verified_trade_records": 212,
-    "gap_units": 30
+    "verified_trade_records": 223,
+    "gap_units": 33
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 14,
+    "공식 정보가 아직 없음": 15,
     "추가 개발 필요": 16,
     "실제 연결 성공": 22
   },
@@ -24,6 +24,74 @@
     "이름 유사도 후보는 자동 확정에 사용하지 않음"
   ],
   "records": [
+    {
+      "id": "gg_279198687",
+      "notice_id": "gg_279198687",
+      "name": "수원당수 B-3블록",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198687",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "59A",
+          "price": null,
+          "exclusive_area": 59.98,
+          "allocation": 4,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "74A",
+          "price": null,
+          "exclusive_area": 74.95,
+          "allocation": 4,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84A",
+          "price": null,
+          "exclusive_area": 84.77,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "수원당수지구 A5블록 신혼희망타운(공공분양) 추가 입주자모집",
+          "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구내 A5블록",
+          "manage_no": "2026820007",
+          "similarity": 0.364
+        },
+        {
+          "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+          "manage_no": "2026000533",
+          "similarity": 0.353
+        },
+        {
+          "name": "이천 중리지구 B3블록 금성백조 예미지",
+          "address": "경기도 이천시 중리지구 B3블록(중리동 518번지)",
+          "manage_no": "2025000581",
+          "similarity": 0.348
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
     {
       "id": "gg_278954519",
       "notice_id": "gg_278954519",
@@ -172,15 +240,15 @@
           "similarity": 0.455
         },
         {
+          "name": "의왕역 한신더휴(조합원 취소분)",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000618",
+          "similarity": 0.357
+        },
+        {
           "name": "고양 한신더휴 퍼스트원",
           "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
           "manage_no": "2026000585",
-          "similarity": 0.32
-        },
-        {
-          "name": "창원 한신더휴 메가센텀",
-          "address": "경상남도 창원시 마산회원구 회원동 480-31번지 일대",
-          "manage_no": "2026000282",
           "similarity": 0.32
         }
       ],
@@ -255,7 +323,8 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted"
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
       ]
     },
     {
@@ -1113,7 +1182,7 @@
           "price": 644720000,
           "exclusive_area": 59.8728,
           "allocation": 1,
-          "gap": -144720000,
+          "gap": -144720000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1183,7 +1252,7 @@
           "price": 725000000,
           "exclusive_area": 59.9942,
           "allocation": 1,
-          "gap": -88000000,
+          "gap": -88000000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -1196,15 +1265,15 @@
           "similarity": 1.0
         },
         {
+          "name": "의왕역 한신더휴(조합원 취소분)",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000618",
+          "similarity": 0.7
+        },
+        {
           "name": "고양 한신더휴 퍼스트원",
           "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
           "manage_no": "2026000585",
-          "similarity": 0.471
-        },
-        {
-          "name": "창원 한신더휴 메가센텀",
-          "address": "경상남도 창원시 마산회원구 회원동 480-31번지 일대",
-          "manage_no": "2026000282",
           "similarity": 0.471
         }
       ],
@@ -1890,7 +1959,7 @@
           "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
-          "gap": -212750000.0,
+          "gap": -222750000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1899,7 +1968,7 @@
           "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
-          "gap": -204950000.0,
+          "gap": -214950000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1908,7 +1977,7 @@
           "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
-          "gap": -228500000.0,
+          "gap": -238500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1917,7 +1986,7 @@
           "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
-          "gap": -227500000.0,
+          "gap": -237500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2318,6 +2387,7 @@
       ],
       "coordinate_verified": true,
       "collection_issues": [
+        "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
         "district_coverage_sampled",
@@ -2970,8 +3040,8 @@
           "exclusive_area": 84.7459,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "84B",
@@ -2979,8 +3049,8 @@
           "exclusive_area": 84.8508,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "84C",
@@ -2988,8 +3058,8 @@
           "exclusive_area": 84.6391,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "84D",
@@ -2997,8 +3067,8 @@
           "exclusive_area": 84.9663,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         }
       ],
       "review_candidates": [
@@ -3256,10 +3326,10 @@
           "similarity": 0.286
         },
         {
-          "name": "구서 다움포레",
-          "address": "부산광역시 금정구 구서동 203-14번지 일원",
-          "manage_no": "2026000040",
-          "similarity": 0.267
+          "name": "의왕역 한신더휴(조합원 취소분)",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000618",
+          "similarity": 0.273
         }
       ],
       "coordinate_verified": false,
@@ -3530,27 +3600,27 @@
           "price": 2163000000,
           "exclusive_area": 66.0,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -633000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 2958000000,
           "exclusive_area": 84.0,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -1115500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84G",
           "price": 2920000000,
           "exclusive_area": 84.64,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -1077500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
