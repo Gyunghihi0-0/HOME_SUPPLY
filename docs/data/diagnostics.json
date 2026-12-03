@@ -1,23 +1,23 @@
 {
-  "observed_at": "2026-12-03T01:33:33.646343+09:00",
-  "catalog_cutoff": "2025-12-03",
-  "catalog_records": 363,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/46926287463",
+  "observed_at": "2026-12-04T05:49:56.587764+09:00",
+  "catalog_cutoff": "2025-12-04",
+  "catalog_records": 365,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47199805261",
   "metrics": {
-    "notices": 51,
-    "project_records": 53,
-    "matched_projects": 23,
-    "units": 171,
-    "priced_units": 79,
-    "exact_area_units": 114,
-    "coordinate_projects": 12,
-    "verified_trade_records": 223,
+    "notices": 52,
+    "project_records": 54,
+    "matched_projects": 24,
+    "units": 175,
+    "priced_units": 83,
+    "exact_area_units": 118,
+    "coordinate_projects": 13,
+    "verified_trade_records": 222,
     "gap_units": 33
   },
   "classification_counts": {
     "공식 정보가 아직 없음": 15,
-    "추가 개발 필요": 16,
-    "실제 연결 성공": 22
+    "실제 연결 성공": 23,
+    "추가 개발 필요": 16
   },
   "limitations": [
     "API 조회 기간 내 부재는 정식 공고 미발표를 확정하지 않음",
@@ -90,6 +90,84 @@
         "announcement_only_update",
         "attachment_text_extracted",
         "official_project_not_in_catalog"
+      ]
+    },
+    {
+      "id": "gg_279198680",
+      "notice_id": "gg_279198680",
+      "name": "송도 대광로제비앙 모아엘가",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198680",
+      "stages": {
+        "notice": "verified",
+        "project": "verified"
+      },
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
+      "units": [
+        {
+          "type": "84A",
+          "price": 888000000,
+          "exclusive_area": 84.889,
+          "allocation": 2,
+          "gap": null,
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+        },
+        {
+          "type": "84C",
+          "price": 882000000,
+          "exclusive_area": 84.8052,
+          "allocation": 1,
+          "gap": null,
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+        },
+        {
+          "type": "84D",
+          "price": 888000000,
+          "exclusive_area": 84.8959,
+          "allocation": 2,
+          "gap": null,
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+        },
+        {
+          "type": "84E",
+          "price": 888000000,
+          "exclusive_area": 84.804,
+          "allocation": 1,
+          "gap": null,
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "송도 대광로제비앙 모아엘가",
+          "address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
+          "manage_no": "2026000574",
+          "similarity": 1.0
+        },
+        {
+          "name": "양주 회천지구 A-8BL 로제비앙 엘가",
+          "address": "경기도 양주시 회정동 양주신도시 회천지구 A8블록",
+          "manage_no": "2026000278",
+          "similarity": 0.462
+        },
+        {
+          "name": "에코델타시티 엘가 로제비앙",
+          "address": "부산광역시 강서구 강동동 에코델타시티 5BL",
+          "manage_no": "2026000057",
+          "similarity": 0.333
+        }
+      ],
+      "coordinate_verified": true,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "district_coverage_sampled",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -2413,7 +2491,7 @@
           "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": -319200000,
+          "gap": -271700000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2422,7 +2500,7 @@
           "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": -321800000,
+          "gap": -274300000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2431,7 +2509,7 @@
           "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": -318200000,
+          "gap": -270700000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2440,7 +2518,7 @@
           "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": -318800000,
+          "gap": -271300000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2449,7 +2527,7 @@
           "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": -320200000,
+          "gap": -272700000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2503,7 +2581,7 @@
           "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
-          "gap": -317100000,
+          "gap": -269600000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2512,7 +2590,7 @@
           "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
-          "gap": -320300000,
+          "gap": -272800000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }

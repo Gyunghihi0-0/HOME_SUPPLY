@@ -14,7 +14,7 @@
         "41830"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     },
     "gg_266126622_p2026000509_2026000509": {
       "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
@@ -30,7 +30,7 @@
         "41597"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     },
     "gg_266126622_p2026000508_2026000508": {
       "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
@@ -46,7 +46,7 @@
         "41597"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     },
     "gg_262772736": {
       "address": "화성특례시 만세구 향남읍 하길리 404-2 번지 일원",
@@ -59,7 +59,7 @@
         "41591"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     },
     "gg_260861016": {
       "address": "경기도 수원시 권선구 서둔동 212-1번지 일원",
@@ -101,7 +101,7 @@
         "41591"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     },
     "gg_272148401": {
       "address": "경기도 광주시 탄벌동 203-4 번지 일원",
@@ -141,7 +141,7 @@
         "41465"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-03T01:33:33.646343+09:00"
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     },
     "gg_274086932": {
       "address": "경기도 의왕시 삼동 244-1번지 일원",
@@ -171,6 +171,21 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-03T01:33:33.646343+09:00"
+    },
+    "gg_279198680": {
+      "address": "인천광역시 연수구 송도동 544",
+      "coordinates": [
+        37.3765856511342,
+        126.684395857061
+      ],
+      "build_year": 2030,
+      "lawd_codes": [
+        "28185",
+        "28200",
+        "41390"
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-04T05:49:56.587764+09:00"
     }
   },
   "comparables": {
@@ -1964,16 +1979,6 @@
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
     },
-    "18d026abe3251303374907d4": {
-      "location": "41597|여울동|975",
-      "apartment_name": "동탄역삼정그린코아",
-      "coordinates": [
-        37.2010150854,
-        127.088938874374
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
-    },
     "1d381d1e014fb46ddeb5301b": {
       "location": "41597|여울동|975",
       "apartment_name": "동탄역삼정그린코아",
@@ -2405,5 +2410,5 @@
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
     }
   },
-  "generated_at": "2026-12-03T01:40:35.053309+09:00"
+  "generated_at": "2026-12-04T05:56:58.228934+09:00"
 }
