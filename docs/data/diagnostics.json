@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-04T05:49:56.587764+09:00",
+  "observed_at": "2026-12-04T19:30:18.234460+09:00",
   "catalog_cutoff": "2025-12-04",
   "catalog_records": 365,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47199805261",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47316255726",
   "metrics": {
     "notices": 52,
     "project_records": 54,
@@ -11,7 +11,7 @@
     "priced_units": 83,
     "exact_area_units": 118,
     "coordinate_projects": 13,
-    "verified_trade_records": 222,
+    "verified_trade_records": 220,
     "gap_units": 33
   },
   "classification_counts": {
