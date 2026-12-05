@@ -1,23 +1,23 @@
 {
-  "observed_at": "2026-12-04T19:30:18.234460+09:00",
-  "catalog_cutoff": "2025-12-04",
-  "catalog_records": 365,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47316255726",
+  "observed_at": "2026-12-05T11:45:06.465296+09:00",
+  "catalog_cutoff": "2025-12-05",
+  "catalog_records": 367,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47469195957",
   "metrics": {
     "notices": 52,
     "project_records": 54,
-    "matched_projects": 24,
+    "matched_projects": 26,
     "units": 175,
-    "priced_units": 83,
-    "exact_area_units": 118,
+    "priced_units": 89,
+    "exact_area_units": 124,
     "coordinate_projects": 13,
-    "verified_trade_records": 220,
+    "verified_trade_records": 219,
     "gap_units": 33
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 15,
-    "실제 연결 성공": 23,
-    "추가 개발 필요": 16
+    "공식 정보가 아직 없음": 12,
+    "실제 연결 성공": 25,
+    "추가 개발 필요": 17
   },
   "limitations": [
     "API 조회 기간 내 부재는 정식 공고 미발표를 확정하지 않음",
@@ -225,8 +225,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "attachment_text_extracted"
       ]
     },
     {
@@ -781,73 +780,73 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=276030850",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 448310000,
+          "exclusive_area": 59.0,
           "allocation": 5,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "59B",
-          "price": null,
-          "exclusive_area": null,
+          "price": 447940000,
+          "exclusive_area": 59.0,
           "allocation": 3,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "81A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 593520000,
+          "exclusive_area": 81.0,
           "allocation": 2,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "81B",
-          "price": null,
-          "exclusive_area": null,
+          "price": 593740000,
+          "exclusive_area": 81.0,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
+        {
+          "name": "의정부법조타운지구 S3블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+          "manage_no": "2026000617",
+          "similarity": 1.0
+        },
+        {
+          "name": "의정부법조타운지구 S1블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+          "manage_no": "2026000621",
+          "similarity": 0.909
+        },
         {
           "name": "의정부우정 A2블록 공공분양주택(본청약)",
           "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
           "manage_no": "2026000409",
           "similarity": 0.5
-        },
-        {
-          "name": "의정부역 펠리스타워 양우내안애",
-          "address": "경기도 의정부시 의정부동 424번지 일원 ",
-          "manage_no": "2026000553",
-          "similarity": 0.32
-        },
-        {
-          "name": "고양창릉 S-4블록 공공분양주택(본청약)",
-          "address": "경기도 고양시 덕양구 도내동 외 8개동 일원 고양창릉 공공주택지구 내 S-4블록",
-          "manage_no": "2026000320",
-          "similarity": 0.316
         }
       ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "official_project_not_in_catalog"
+        "kakao_exact_address_not_found"
       ]
     },
     {
@@ -857,55 +856,55 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=276030849",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59B",
-          "price": null,
-          "exclusive_area": null,
+          "price": 447700000,
+          "exclusive_area": 59.0,
           "allocation": 2,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 615810000,
+          "exclusive_area": 84.0,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
+        {
+          "name": "의정부법조타운지구 S1블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+          "manage_no": "2026000621",
+          "similarity": 1.0
+        },
+        {
+          "name": "의정부법조타운지구 S3블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+          "manage_no": "2026000617",
+          "similarity": 0.909
+        },
         {
           "name": "의정부우정 A2블록 공공분양주택(본청약)",
           "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
           "manage_no": "2026000409",
           "similarity": 0.5
-        },
-        {
-          "name": "병점복합타운 주복1블록 공공분양",
-          "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
-          "manage_no": "2026000611",
-          "similarity": 0.385
-        },
-        {
-          "name": "울산다운2지구 A-10블록 공공분양주택",
-          "address": "울산광역시 울주군 범서읍 서사리 일원 울산다운2 공공주택지구내 A-10블록",
-          "manage_no": "2025000649",
-          "similarity": 0.381
         }
       ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "official_project_not_in_catalog"
+        "kakao_exact_address_not_found"
       ]
     },
     {
@@ -915,11 +914,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274329598",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -951,6 +950,12 @@
       ],
       "review_candidates": [
         {
+          "name": "용인반도체클러스터 라온프라이빗 파크원",
+          "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+          "manage_no": "2026000595",
+          "similarity": 0.941
+        },
+        {
           "name": "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
           "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-1BL",
           "manage_no": "2026000371",
@@ -961,19 +966,13 @@
           "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
           "manage_no": "2026000612",
           "similarity": 0.476
-        },
-        {
-          "name": "중화역 라온프라이빗 센트로",
-          "address": "서울특별시 중랑구 중화동 303-9번지 일원",
-          "manage_no": "2026000497",
-          "similarity": 0.429
         }
       ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1088,10 +1087,10 @@
           "similarity": 0.818
         },
         {
-          "name": "용인 푸르지오 원클러스터파크",
-          "address": "경기도 용인시 처인구 양지면 양지리 산97-12번지 일원",
-          "manage_no": "2025000524",
-          "similarity": 0.471
+          "name": "용인반도체클러스터 라온프라이빗 파크원",
+          "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+          "manage_no": "2026000595",
+          "similarity": 0.615
         }
       ],
       "coordinate_verified": false,
@@ -1811,9 +1810,9 @@
           "similarity": 0.364
         },
         {
-          "name": "의정부역 센트럴 아이파크",
-          "address": "경기도 의정부시 의정부동 253-19번지 일원",
-          "manage_no": "2026000055",
+          "name": "의정부법조타운지구 S1블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+          "manage_no": "2026000621",
           "similarity": 0.333
         }
       ],
@@ -2491,7 +2490,7 @@
           "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": -271700000.0,
+          "gap": -224200000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2500,7 +2499,7 @@
           "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": -274300000.0,
+          "gap": -226800000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2509,7 +2508,7 @@
           "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": -270700000.0,
+          "gap": -223200000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2518,7 +2517,7 @@
           "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": -271300000.0,
+          "gap": -223800000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2527,7 +2526,7 @@
           "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": -272700000.0,
+          "gap": -225200000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2581,7 +2580,7 @@
           "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
-          "gap": -269600000.0,
+          "gap": -222100000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2590,7 +2589,7 @@
           "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
-          "gap": -272800000.0,
+          "gap": -225300000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
