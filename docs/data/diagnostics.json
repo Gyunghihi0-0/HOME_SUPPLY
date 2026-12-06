@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-05T11:45:06.465296+09:00",
-  "catalog_cutoff": "2025-12-05",
-  "catalog_records": 367,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47469195957",
+  "observed_at": "2026-12-06T11:00:15.395500+09:00",
+  "catalog_cutoff": "2025-12-06",
+  "catalog_records": 366,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47595782300",
   "metrics": {
     "notices": 52,
     "project_records": 54,
@@ -225,7 +225,8 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted"
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
       ]
     },
     {
