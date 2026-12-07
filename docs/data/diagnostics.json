@@ -1,17 +1,17 @@
 {
-  "observed_at": "2026-12-06T11:00:15.395500+09:00",
-  "catalog_cutoff": "2025-12-06",
+  "observed_at": "2026-12-07T11:12:06.216367+09:00",
+  "catalog_cutoff": "2025-12-07",
   "catalog_records": 366,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47595782300",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/47733758501",
   "metrics": {
     "notices": 52,
     "project_records": 54,
     "matched_projects": 26,
     "units": 175,
     "priced_units": 89,
-    "exact_area_units": 124,
+    "exact_area_units": 121,
     "coordinate_projects": 13,
-    "verified_trade_records": 219,
+    "verified_trade_records": 216,
     "gap_units": 33
   },
   "classification_counts": {
@@ -40,7 +40,7 @@
         {
           "type": "59A",
           "price": null,
-          "exclusive_area": 59.98,
+          "exclusive_area": null,
           "allocation": 4,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -49,7 +49,7 @@
         {
           "type": "74A",
           "price": null,
-          "exclusive_area": 74.95,
+          "exclusive_area": null,
           "allocation": 4,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -58,7 +58,7 @@
         {
           "type": "84A",
           "price": null,
-          "exclusive_area": 84.77,
+          "exclusive_area": null,
           "allocation": 3,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -1509,7 +1509,7 @@
           "price": 691000000,
           "exclusive_area": 84.9904,
           "allocation": 9,
-          "gap": -16000000,
+          "gap": -14500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1518,7 +1518,7 @@
           "price": 691000000,
           "exclusive_area": 84.9732,
           "allocation": 4,
-          "gap": -16000000,
+          "gap": -14500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }

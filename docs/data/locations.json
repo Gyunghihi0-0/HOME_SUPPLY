@@ -74,7 +74,7 @@
         "41115"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-04T19:30:18.234460+09:00"
+      "checked_at": "2026-12-07T11:12:06.216367+09:00"
     },
     "gg_258477420": {
       "address": "성남시 분당구 정자동 90",
@@ -114,7 +114,7 @@
         "41610"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-04T19:30:18.234460+09:00"
+      "checked_at": "2026-12-07T11:12:06.216367+09:00"
     },
     "gg_265886741": {
       "address": "경기도 평택시 세교동 725번지 일원 (평택영신지구 도시개발사업 2BL)",
@@ -127,7 +127,7 @@
         "41220"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-04T19:30:18.234460+09:00"
+      "checked_at": "2026-12-07T11:12:06.216367+09:00"
     },
     "gg_266366609": {
       "address": "용인시 기흥구 마북동 298-1 번지 일원",
@@ -141,7 +141,7 @@
         "41465"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-05T11:45:06.465296+09:00"
+      "checked_at": "2026-12-07T11:12:06.216367+09:00"
     },
     "gg_274086932": {
       "address": "경기도 의왕시 삼동 244-1번지 일원",
@@ -185,7 +185,7 @@
         "41390"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-06T11:00:15.395500+09:00"
+      "checked_at": "2026-12-07T11:12:06.216367+09:00"
     }
   },
   "comparables": {
@@ -475,16 +475,6 @@
       "coordinates": [
         37.3195378574787,
         126.959784205523
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-11-30T11:21:44.044019+09:00"
-    },
-    "1bff953fe8ff483ffd98c742": {
-      "location": "41610|송정동|662",
-      "apartment_name": "광주행정타운아이파크",
-      "coordinates": [
-        37.4197896137215,
-        127.253937697201
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
@@ -785,36 +775,6 @@
       "coordinates": [
         37.4197896137215,
         127.253937697201
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-11-30T11:21:44.044019+09:00"
-    },
-    "30485a69324d11a1cdf383eb": {
-      "location": "41220|동삭동|852",
-      "apartment_name": "평택센트럴자이3단지",
-      "coordinates": [
-        37.0205605373379,
-        127.098975463646
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-11-30T11:21:44.044019+09:00"
-    },
-    "53ef3d2db7aa12bb52ab738f": {
-      "location": "41220|동삭동|852",
-      "apartment_name": "평택센트럴자이3단지",
-      "coordinates": [
-        37.0205605373379,
-        127.098975463646
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-11-30T11:21:44.044019+09:00"
-    },
-    "ee987106ff6d624b00708361": {
-      "location": "41220|동삭동|416",
-      "apartment_name": "e편한세상지제역",
-      "coordinates": [
-        37.0155692265598,
-        127.088306869416
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
@@ -2378,7 +2338,17 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
+    },
+    "0dd7b247b5f96b1469bd051a": {
+      "location": "41220|동삭동|852",
+      "apartment_name": "평택센트럴자이3단지",
+      "coordinates": [
+        37.0205605373379,
+        127.098975463646
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-11-30T11:21:44.044019+09:00"
     }
   },
-  "generated_at": "2026-12-06T11:07:16.966536+09:00"
+  "generated_at": "2026-12-07T11:19:07.535190+09:00"
 }
