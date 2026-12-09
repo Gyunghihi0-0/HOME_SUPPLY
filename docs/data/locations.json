@@ -14,7 +14,7 @@
         "41830"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-06T11:00:15.395500+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     },
     "gg_266126622_p2026000509_2026000509": {
       "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
@@ -88,7 +88,7 @@
         "41610"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     },
     "gg_265886763": {
       "address": "화성시 만세구 향남읍 상신리 산 13-13 일원",
@@ -114,7 +114,7 @@
         "41610"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-07T11:12:06.216367+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     },
     "gg_265886741": {
       "address": "경기도 평택시 세교동 725번지 일원 (평택영신지구 도시개발사업 2BL)",
@@ -127,7 +127,7 @@
         "41220"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-07T11:12:06.216367+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     },
     "gg_266366609": {
       "address": "용인시 기흥구 마북동 298-1 번지 일원",
@@ -157,7 +157,7 @@
         "41430"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-06T11:00:15.395500+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     },
     "gg_274086933": {
       "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
@@ -170,7 +170,7 @@
         "41281"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-06T11:00:15.395500+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     },
     "gg_279198680": {
       "address": "인천광역시 연수구 송도동 544",
@@ -185,7 +185,7 @@
         "41390"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00"
+      "checked_at": "2026-12-09T14:15:00.404732+09:00"
     }
   },
   "comparables": {
@@ -255,16 +255,6 @@
       "coordinates": [
         37.620113731542,
         126.831935567322
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-11-30T11:21:44.044019+09:00"
-    },
-    "e4046bd0b44b26398658bd14": {
-      "location": "41430|삼동|607",
-      "apartment_name": "의왕푸르지오포레움2블럭",
-      "coordinates": [
-        37.3195378574787,
-        126.959784205523
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
@@ -2219,16 +2209,6 @@
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-03T01:33:33.646343+09:00"
     },
-    "484cc042d6e477e63d6f832b": {
-      "location": "41135|정자동|215",
-      "apartment_name": "더샵분당파크리버",
-      "coordinates": [
-        37.3550563216371,
-        127.117240942378
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-03T01:33:33.646343+09:00"
-    },
     "dfde1d75b0dd26c7ac362925": {
       "location": "41135|정자동|215",
       "apartment_name": "더샵분당파크리버",
@@ -2338,7 +2318,27 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
+    },
+    "71544baf52a0b26e89573ec0": {
+      "location": "41430|삼동|607",
+      "apartment_name": "의왕푸르지오포레움2블럭",
+      "coordinates": [
+        37.3195378574787,
+        126.959784205523
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-11-30T11:21:44.044019+09:00"
+    },
+    "6d716aaa998b7acb487ae09e": {
+      "location": "41610|송정동|662",
+      "apartment_name": "광주행정타운아이파크",
+      "coordinates": [
+        37.4197896137215,
+        127.253937697201
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-11-30T11:21:44.044019+09:00"
     }
   },
-  "generated_at": "2026-12-08T16:04:03.265411+09:00"
+  "generated_at": "2026-12-09T14:22:01.542925+09:00"
 }

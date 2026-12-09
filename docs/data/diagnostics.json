@@ -1,21 +1,21 @@
 {
-  "observed_at": "2026-12-08T15:57:02.095648+09:00",
-  "catalog_cutoff": "2025-12-08",
+  "observed_at": "2026-12-09T14:15:00.404732+09:00",
+  "catalog_cutoff": "2025-12-09",
   "catalog_records": 366,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48006368120",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48234317897",
   "metrics": {
-    "notices": 52,
-    "project_records": 54,
+    "notices": 53,
+    "project_records": 55,
     "matched_projects": 26,
-    "units": 175,
+    "units": 180,
     "priced_units": 89,
-    "exact_area_units": 121,
+    "exact_area_units": 126,
     "coordinate_projects": 13,
     "verified_trade_records": 215,
     "gap_units": 33
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 12,
+    "공식 정보가 아직 없음": 13,
     "실제 연결 성공": 25,
     "추가 개발 필요": 17
   },
@@ -24,6 +24,92 @@
     "이름 유사도 후보는 자동 확정에 사용하지 않음"
   ],
   "records": [
+    {
+      "id": "gg_279932326",
+      "notice_id": "gg_279932326",
+      "name": "창릉 S-2블록",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279932326",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "59D",
+          "price": null,
+          "exclusive_area": 59.93,
+          "allocation": 8,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "59E",
+          "price": null,
+          "exclusive_area": 59.44,
+          "allocation": 2,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84B",
+          "price": null,
+          "exclusive_area": 84.51,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84C",
+          "price": null,
+          "exclusive_area": 84.95,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84D",
+          "price": null,
+          "exclusive_area": 84.96,
+          "allocation": 2,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "고양창릉 S-4블록 공공분양주택(본청약)",
+          "address": "경기도 고양시 덕양구 도내동 외 8개동 일원 고양창릉 공공주택지구 내 S-4블록",
+          "manage_no": "2026000320",
+          "similarity": 0.714
+        },
+        {
+          "name": "고창 데시앙 2블록(민영)",
+          "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
+          "manage_no": "2026000596",
+          "similarity": 0.5
+        },
+        {
+          "name": "고창 데시앙 2블록(공공분양)",
+          "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
+          "manage_no": "2026000598",
+          "similarity": 0.444
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
     {
       "id": "gg_279198687",
       "notice_id": "gg_279198687",
@@ -1330,7 +1416,7 @@
           "price": 725000000,
           "exclusive_area": 59.9942,
           "allocation": 1,
-          "gap": -88000000.0,
+          "gap": -84000000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -1509,7 +1595,7 @@
           "price": 691000000,
           "exclusive_area": 84.9904,
           "allocation": 9,
-          "gap": -14500000.0,
+          "gap": -13000000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1518,7 +1604,7 @@
           "price": 691000000,
           "exclusive_area": 84.9732,
           "allocation": 4,
-          "gap": -14500000.0,
+          "gap": -13000000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -3687,7 +3773,7 @@
           "price": 2958000000,
           "exclusive_area": 84.0,
           "allocation": 1,
-          "gap": -1115500000.0,
+          "gap": -1113000000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -3696,7 +3782,7 @@
           "price": 2920000000,
           "exclusive_area": 84.64,
           "allocation": 1,
-          "gap": -1077500000.0,
+          "gap": -1075000000,
           "code": "verified",
           "label": "실제 연결 성공"
         }

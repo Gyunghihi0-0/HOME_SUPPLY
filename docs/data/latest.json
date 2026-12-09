@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T16:04:03.265411+09:00",
+  "generated_at": "2026-12-09T14:22:01.542925+09:00",
   "last_success_at": null,
-  "data_status": "stale",
+  "data_status": "partial",
   "sources": [
     {
       "id": "gg",
       "name": "경기도 장애인 특별공급",
       "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=504&menuId=1878",
-      "status": "error",
-      "checked_at": "2026-12-08T15:57:01.697650+09:00",
+      "status": "partial",
+      "checked_at": "2026-12-09T14:13:39.452422+09:00",
       "last_success_at": null,
-      "error_code": "notice_stage_process_failed",
-      "message": "공고 갱신 미완료 · 마지막 체크포인트와 기존 자료 보존",
-      "records_count": 0,
-      "collection_status": "error",
-      "last_collected_at": "2026-12-07T02:11:57.553507+00:00",
-      "collection_responses": 0,
+      "error_code": "notice_budget_exhausted",
+      "message": "notice_budget_exhausted",
+      "records_count": 3,
+      "collection_status": "ok",
+      "last_collected_at": "2026-12-09T05:14:51.405286+00:00",
+      "collection_responses": 4,
       "collection_cached_responses": 0,
-      "collection_errors": 1
+      "collection_errors": 0
     },
     {
       "id": "applyhome",
       "name": "청약홈 분양정보",
       "url": "https://www.data.go.kr/data/15098547/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00",
+      "checked_at": "2026-12-09T14:15:00.404732+09:00",
       "last_success_at": null,
       "error_code": "analysis_batch_deferred",
       "message": "분석 예산 내 완료분 저장 · 미완료 단지는 다음 실행에서 계속",
-      "records_count": 11,
+      "records_count": 15,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-08T07:03:29.629040+00:00",
-      "collection_responses": 26,
-      "collection_cached_responses": 11,
+      "last_collected_at": "2026-12-09T05:21:51.606877+00:00",
+      "collection_responses": 34,
+      "collection_cached_responses": 15,
       "collection_errors": 0
     },
     {
@@ -41,14 +41,14 @@
       "name": "국토교통부 실거래가",
       "url": "https://www.data.go.kr/data/15126468/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00",
+      "checked_at": "2026-12-09T14:15:00.404732+09:00",
       "last_success_at": null,
       "error_code": "analysis_batch_deferred",
       "message": "분석 예산 내 완료분 저장 · 미완료 단지는 다음 실행에서 계속",
-      "records_count": 78333,
+      "records_count": 61178,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-08T07:04:01.044459+00:00",
-      "collection_responses": 136,
+      "last_collected_at": "2026-12-09T05:21:10.793181+00:00",
+      "collection_responses": 158,
       "collection_cached_responses": 0,
       "collection_errors": 0
     },
@@ -57,19 +57,158 @@
       "name": "카카오 주소 좌표",
       "url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "status": "partial",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00",
+      "checked_at": "2026-12-09T14:15:00.404732+09:00",
       "last_success_at": null,
       "error_code": "kakao_exact_address_not_found",
       "message": "kakao_exact_address_not_found",
       "records_count": 13,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-08T07:03:41.222997+00:00",
-      "collection_responses": 178,
+      "last_collected_at": "2026-12-09T05:21:59.639257+00:00",
+      "collection_responses": 259,
       "collection_cached_responses": 0,
       "collection_errors": 0
     }
   ],
   "listings": [
+    {
+      "id": "gg_279932326",
+      "name": "창릉 S-2블록",
+      "address": "경기도 고양창릉 S-2블록",
+      "region": null,
+      "district": null,
+      "housing_type": "unknown",
+      "status": "upcoming",
+      "apply_start_at": "2026-12-23T09:00:00+09:00",
+      "apply_end_at": "2026-12-30T18:00:00+09:00",
+      "deadline_note": null,
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279932326",
+      "notice_updated_at": "2026-12-07",
+      "updated_at": "2026-12-09T14:13:39.452422+09:00",
+      "eligibility": {
+        "yongin_status": "eligible",
+        "disability_scope": "both",
+        "evidence_url": "https://www.gg.go.kr/cmmn/download.do?idx=908281",
+        "evidence_text": "○ 신청자격 및 주택소유여부 확인대상자 : 신청마감일 당시(’26. 12. 30.) 경기도 거주 19세 이상 장애인(주택공급 신청자)과 ‘세대’가 무주택인 자 ‘세대’란 다음 각 목의 사람으로 구성된 집단을 말함 가. 주택공급신청자 나. 주택공급신청자의 배우자 다. 주택공급신청자의 직계존속(배우자의 직계존속 포함)으로서 주택공급 신청자 또는 주택공급신청자의 배우자와 세대별 주민등록표에 등재되어 있는 사람 라. 주택공급신청자의 직계비속(직계비속의 배우자 포함)이면서 주택공급신청자 또는 주택공급 신청자의 배우자와 세대별 주민등록표상에 함께 등재되어 있는 사람 마. 주택공급신청자의 배우자의 직계비속이면서 주택공급신청자와 세대별주민등록표상에 함께 등재되어 있는 사람",
+        "scoring_note": "장애 정도 배점과 신청 제한은 별개이며 개인별 최종 자격을 보장하지 않습니다.",
+        "conditions": [
+          "신청마감일 당시(’26. 12. 30.) 경기도 거주 19세 이상 장애인(주택공급 신청자)과 ‘세대’가 무주택인 자 ‘세대’란 다음 각 목의 사람으로 구성된 집단을 말함 가. 주택공급신청자 나. 주택공급신청자의 배우자 다. 주택공급신청자의 직계존속(배우자의 직계존속 포함)으로서 주택공급 신청자 또는 주택공급신청자의 배우자와 세대별 주민등록표에 등재되어 있는 사람 라. 주택공급신청자의 직계비속(직계비속의 배우자 포함)이면서 주택공급신청자 또는 주택공급 신청자의 배우자와 세대별 주민등록표상에 함께 등재되어 있는 사람 마. 주택공급신청자의 배우자의 직계비속이면서 주택공급신청자와 세대별주민등록표상에 함께 등재되어 있는 사람"
+        ],
+        "rule_version": "1.1.0"
+      },
+      "units": [
+        {
+          "type_id": "59D",
+          "area_sqm": 59.93,
+          "allocation_count": 8,
+          "sale_price_krw": null,
+          "sale_price_basis": "unknown",
+          "sale_price_evidence_url": null,
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "sale_price_and_exclusive_area_pending",
+          "analysis_policy_version": null,
+          "comparables": []
+        },
+        {
+          "type_id": "59E",
+          "area_sqm": 59.44,
+          "allocation_count": 2,
+          "sale_price_krw": null,
+          "sale_price_basis": "unknown",
+          "sale_price_evidence_url": null,
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "sale_price_and_exclusive_area_pending",
+          "analysis_policy_version": null,
+          "comparables": []
+        },
+        {
+          "type_id": "84B",
+          "area_sqm": 84.51,
+          "allocation_count": 1,
+          "sale_price_krw": null,
+          "sale_price_basis": "unknown",
+          "sale_price_evidence_url": null,
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "sale_price_and_exclusive_area_pending",
+          "analysis_policy_version": null,
+          "comparables": []
+        },
+        {
+          "type_id": "84C",
+          "area_sqm": 84.95,
+          "allocation_count": 1,
+          "sale_price_krw": null,
+          "sale_price_basis": "unknown",
+          "sale_price_evidence_url": null,
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "sale_price_and_exclusive_area_pending",
+          "analysis_policy_version": null,
+          "comparables": []
+        },
+        {
+          "type_id": "84D",
+          "area_sqm": 84.96,
+          "allocation_count": 2,
+          "sale_price_krw": null,
+          "sale_price_basis": "unknown",
+          "sale_price_evidence_url": null,
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "sale_price_and_exclusive_area_pending",
+          "analysis_policy_version": null,
+          "comparables": []
+        }
+      ],
+      "attachments": [
+        {
+          "url": "https://www.gg.go.kr/cmmn/download.do?idx=908281",
+          "name": "붙임2) 고양 「창릉 S-2블록」 장애인 특별공급 안내 및 관련서식.hwpx",
+          "parse_status": "parsed",
+          "error_code": null
+        },
+        {
+          "url": "https://www.gg.go.kr/cmmn/download.do?idx=908282",
+          "name": "붙임3) 고양 창릉 S-2블록 기관추천 특별공급 안내문(LH).pdf",
+          "parse_status": "parsed",
+          "error_code": null
+        }
+      ],
+      "notice_history": [
+        {
+          "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279932326",
+          "published_on": "2026-12-07",
+          "content_sha256": "458d4759fc0085513cb3127e4690ad8e619027b73671437cd684caaca13ae976",
+          "observed_at": "2026-12-09T14:13:39.452422+09:00",
+          "change_type": "initial"
+        }
+      ],
+      "housing_manage_no": null,
+      "pblanc_no": null,
+      "location_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
     {
       "id": "gg_279198687",
       "name": "수원당수 B-3블록",
@@ -83,7 +222,7 @@
       "deadline_note": "정확한 마감 시각은 공식 안내 확인 필요",
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198687",
       "notice_updated_at": "2026-12-02",
-      "updated_at": "2026-12-07T11:10:45.614782+09:00",
+      "updated_at": "2026-12-09T14:13:39.452422+09:00",
       "eligibility": {
         "yongin_status": "eligible",
         "disability_scope": "both",
@@ -190,7 +329,7 @@
       "deadline_note": null,
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198680",
       "notice_updated_at": "2026-12-02",
-      "updated_at": "2026-12-06T10:58:54.826194+09:00",
+      "updated_at": "2026-12-09T14:13:39.452422+09:00",
       "eligibility": {
         "yongin_status": "eligible",
         "disability_scope": "both",
@@ -2064,7 +2203,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "59209edfde10add694574643",
@@ -2076,7 +2215,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0959020f69eab81246a571cc",
@@ -2088,7 +2227,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "ab5a96d4306f9d963112a979",
@@ -2100,7 +2239,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "72b34748fe04a503be56d750",
@@ -2112,7 +2251,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "3a602b73a8ee93ea54a1010e",
@@ -2124,7 +2263,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "541d1343a0abc3b48bcc56df",
@@ -2136,7 +2275,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "8ccc0f581086e34445e6eeda",
@@ -2148,7 +2287,7 @@
               "build_year": 2022,
               "distance_m": 1108.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         },
@@ -2252,26 +2391,14 @@
           "sale_price_krw": 725000000,
           "sale_price_basis": "area_family_maximum",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 637000000.0,
-          "estimated_gap_krw": -88000000.0,
-          "gap_rate_pct": -12.14,
+          "comparison_median_krw": 641000000.0,
+          "estimated_gap_krw": -84000000.0,
+          "gap_rate_pct": -11.59,
           "comparables_count": 22,
           "confidence": "low",
           "analysis_reason": "six_month_window; area_family_type_unconfirmed; conservative_family_maximum_price; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": [
-            {
-              "id": "e4046bd0b44b26398658bd14",
-              "apartment_name": "의왕푸르지오포레움2블럭",
-              "location": "41430|삼동|607",
-              "area_sqm": 59.9994,
-              "trade_date": "2026-06-08",
-              "price_krw": 620000000,
-              "build_year": 2020,
-              "distance_m": 380.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
-            },
             {
               "id": "079f1477c456ba9e8c43974a",
               "apartment_name": "의왕푸르지오포레움2블럭",
@@ -2282,7 +2409,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "30f537abf21f1bc774645f41",
@@ -2294,7 +2421,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "24c8eaf4ad87bbca73947980",
@@ -2306,7 +2433,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "786a5604873fae72156020d9",
@@ -2318,7 +2445,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "918f303280792c23ccc68289",
@@ -2330,7 +2457,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "013103bd7e9867b55058d715",
@@ -2342,7 +2469,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a94600a7da818492a647d013",
@@ -2354,7 +2481,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0104fca4913e9ab33faa47f4",
@@ -2366,7 +2493,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "6486c6027d23af0dce05efaa",
@@ -2378,7 +2505,7 @@
               "build_year": 2023,
               "distance_m": 1154.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "60f9a94290f22b97d96d9111",
@@ -2390,7 +2517,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "6ecb78f06d6e211a2d310fbf",
@@ -2402,7 +2529,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "68b826e47ca42ffdc98491c4",
@@ -2414,7 +2541,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d933c3c880c98c9c26c63682",
@@ -2426,7 +2553,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "ed3cb1d0c41fa2f992bcab7a",
@@ -2438,7 +2565,7 @@
               "build_year": 2023,
               "distance_m": 1154.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a4a4e549d8966e9f2b451f4d",
@@ -2450,7 +2577,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "f969c98d5d5c397c7509314f",
@@ -2462,7 +2589,7 @@
               "build_year": 2023,
               "distance_m": 1154.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "32e63ce29421faccc4145b69",
@@ -2474,7 +2601,7 @@
               "build_year": 2023,
               "distance_m": 1154.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "4b87aabca5f47828efe88e62",
@@ -2486,7 +2613,7 @@
               "build_year": 2023,
               "distance_m": 1154.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "e410f3ddfae1e4d3ea9f9364",
@@ -2498,7 +2625,7 @@
               "build_year": 2023,
               "distance_m": 1154.4,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "42b8fd75826bb3329af3187a",
@@ -2510,7 +2637,7 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "896c62c4e7cadb4f3b406ec5",
@@ -2522,7 +2649,19 @@
               "build_year": 2020,
               "distance_m": 380.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
+            },
+            {
+              "id": "71544baf52a0b26e89573ec0",
+              "apartment_name": "의왕푸르지오포레움2블럭",
+              "location": "41430|삼동|607",
+              "area_sqm": 59.9813,
+              "trade_date": "2026-12-03",
+              "price_krw": 682000000,
+              "build_year": 2020,
+              "distance_m": 380.2,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ],
           "sale_price_range_krw": {
@@ -2533,8 +2672,8 @@
             "059.9920B"
           ],
           "estimated_gap_range_krw": {
-            "min": -88000000.0,
-            "max": -88000000.0
+            "min": -84000000.0,
+            "max": -84000000.0
           }
         }
       ],
@@ -2803,10 +2942,10 @@
           "sale_price_krw": 691000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 676500000.0,
-          "estimated_gap_krw": -14500000.0,
-          "gap_rate_pct": -2.1,
-          "comparables_count": 32,
+          "comparison_median_krw": 678000000,
+          "estimated_gap_krw": -13000000,
+          "gap_rate_pct": -1.88,
+          "comparables_count": 33,
           "confidence": "low",
           "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
@@ -2821,7 +2960,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "276b90f8e98f44a73df26b6f",
@@ -2833,7 +2972,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "59631cebb32a47bfef115889",
@@ -2845,7 +2984,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0af6d5c2dc59a4d1a275b3e0",
@@ -2857,7 +2996,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "5f80064e997646d6ef60a50b",
@@ -2869,7 +3008,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "96bba6a8ded0258756807352",
@@ -2881,7 +3020,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "65ba759a133842062e10a669",
@@ -2893,7 +3032,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "31ac36d4ce63c7cc475025b8",
@@ -2905,7 +3044,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "596ab46807fe771ff80635c9",
@@ -2917,7 +3056,7 @@
               "build_year": 2021,
               "distance_m": 1831.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "1b04003432e494f91ae542dd",
@@ -2929,7 +3068,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d2689fe0909a3a0ce3b4d917",
@@ -2941,7 +3080,7 @@
               "build_year": 2021,
               "distance_m": 1831.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "94395dc1a72d3153ec116611",
@@ -2953,7 +3092,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "15218412f9b60eec1ed3776b",
@@ -2965,7 +3104,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d32e04f539d6861d916fc143",
@@ -2977,7 +3116,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "11939bf45451132d25cf8b0c",
@@ -2989,7 +3128,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "df813403051757e7cffc6b22",
@@ -3001,7 +3140,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0bf2336391911c1ac79f3830",
@@ -3013,7 +3152,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "732c4ffbc7f4614f25747407",
@@ -3025,7 +3164,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "f5b2ad1cfb428d63767ec302",
@@ -3037,7 +3176,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "3ec1ee6ceb333ebade3ad18f",
@@ -3049,7 +3188,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a1337308758894afa9258cdd",
@@ -3061,7 +3200,7 @@
               "build_year": 2021,
               "distance_m": 1831.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d1dd13ec3f220d3b816a5988",
@@ -3073,7 +3212,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "723dc304894fed9dedd78543",
@@ -3085,7 +3224,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "ed11b7be8c046ea249abd75d",
@@ -3097,7 +3236,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "1aac195e3e8905df84a21adc",
@@ -3109,7 +3248,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a78cc3d10df44410f8e373d6",
@@ -3121,7 +3260,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "df5ba784776790f1bad74a18",
@@ -3133,7 +3272,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "c978eaba1531516369c2272c",
@@ -3145,7 +3284,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d44e9b7406add1e2aaa2c8b8",
@@ -3157,7 +3296,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "7946c6cbbb0de5bb3e8b109d",
@@ -3169,7 +3308,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "74ec2f0beb4fd9ea4f664c98",
@@ -3181,7 +3320,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d03a1a6145b53a0353a79d33",
@@ -3193,7 +3332,19 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
+            },
+            {
+              "id": "6d716aaa998b7acb487ae09e",
+              "apartment_name": "광주행정타운아이파크",
+              "location": "41610|송정동|662",
+              "area_sqm": 84.9939,
+              "trade_date": "2026-12-06",
+              "price_krw": 700000000,
+              "build_year": 2024,
+              "distance_m": 901.0,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         },
@@ -3204,10 +3355,10 @@
           "sale_price_krw": 691000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 676500000.0,
-          "estimated_gap_krw": -14500000.0,
-          "gap_rate_pct": -2.1,
-          "comparables_count": 32,
+          "comparison_median_krw": 678000000,
+          "estimated_gap_krw": -13000000,
+          "gap_rate_pct": -1.88,
+          "comparables_count": 33,
           "confidence": "low",
           "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
@@ -3222,7 +3373,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "276b90f8e98f44a73df26b6f",
@@ -3234,7 +3385,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "59631cebb32a47bfef115889",
@@ -3246,7 +3397,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0af6d5c2dc59a4d1a275b3e0",
@@ -3258,7 +3409,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "5f80064e997646d6ef60a50b",
@@ -3270,7 +3421,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "96bba6a8ded0258756807352",
@@ -3282,7 +3433,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "65ba759a133842062e10a669",
@@ -3294,7 +3445,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "31ac36d4ce63c7cc475025b8",
@@ -3306,7 +3457,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "596ab46807fe771ff80635c9",
@@ -3318,7 +3469,7 @@
               "build_year": 2021,
               "distance_m": 1831.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "1b04003432e494f91ae542dd",
@@ -3330,7 +3481,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d2689fe0909a3a0ce3b4d917",
@@ -3342,7 +3493,7 @@
               "build_year": 2021,
               "distance_m": 1831.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "94395dc1a72d3153ec116611",
@@ -3354,7 +3505,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "15218412f9b60eec1ed3776b",
@@ -3366,7 +3517,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d32e04f539d6861d916fc143",
@@ -3378,7 +3529,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "11939bf45451132d25cf8b0c",
@@ -3390,7 +3541,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "df813403051757e7cffc6b22",
@@ -3402,7 +3553,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0bf2336391911c1ac79f3830",
@@ -3414,7 +3565,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "732c4ffbc7f4614f25747407",
@@ -3426,7 +3577,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "f5b2ad1cfb428d63767ec302",
@@ -3438,7 +3589,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "3ec1ee6ceb333ebade3ad18f",
@@ -3450,7 +3601,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a1337308758894afa9258cdd",
@@ -3462,7 +3613,7 @@
               "build_year": 2021,
               "distance_m": 1831.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d1dd13ec3f220d3b816a5988",
@@ -3474,7 +3625,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "723dc304894fed9dedd78543",
@@ -3486,7 +3637,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "ed11b7be8c046ea249abd75d",
@@ -3498,7 +3649,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "1aac195e3e8905df84a21adc",
@@ -3510,7 +3661,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a78cc3d10df44410f8e373d6",
@@ -3522,7 +3673,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "df5ba784776790f1bad74a18",
@@ -3534,7 +3685,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "c978eaba1531516369c2272c",
@@ -3546,7 +3697,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d44e9b7406add1e2aaa2c8b8",
@@ -3558,7 +3709,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "7946c6cbbb0de5bb3e8b109d",
@@ -3570,7 +3721,7 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "74ec2f0beb4fd9ea4f664c98",
@@ -3582,7 +3733,7 @@
               "build_year": 2024,
               "distance_m": 901.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "d03a1a6145b53a0353a79d33",
@@ -3594,7 +3745,19 @@
               "build_year": 2024,
               "distance_m": 749.0,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-07T11:12:06.216367+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
+            },
+            {
+              "id": "6d716aaa998b7acb487ae09e",
+              "apartment_name": "광주행정타운아이파크",
+              "location": "41610|송정동|662",
+              "area_sqm": 84.9939,
+              "trade_date": "2026-12-06",
+              "price_krw": 700000000,
+              "build_year": 2024,
+              "distance_m": 901.0,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         }
@@ -13303,7 +13466,7 @@
               "build_year": 2019,
               "distance_m": 607.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "e68516f7988cd39c6052c4b0",
@@ -13315,7 +13478,7 @@
               "build_year": 2019,
               "distance_m": 607.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "cc433a0882239ef070908ad2",
@@ -13327,7 +13490,7 @@
               "build_year": 2019,
               "distance_m": 607.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "21806c2efddcb4e67015fbf5",
@@ -13339,7 +13502,7 @@
               "build_year": 2024,
               "distance_m": 160.5,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "e5c7b9747fa1595d37d4a5ed",
@@ -13351,7 +13514,7 @@
               "build_year": 2024,
               "distance_m": 160.5,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "72ea8d0aa0cf46b2f2d7b6b1",
@@ -13363,7 +13526,7 @@
               "build_year": 2024,
               "distance_m": 160.5,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         },
@@ -13392,7 +13555,7 @@
               "build_year": 2019,
               "distance_m": 607.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "e68516f7988cd39c6052c4b0",
@@ -13404,7 +13567,7 @@
               "build_year": 2019,
               "distance_m": 607.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "cc433a0882239ef070908ad2",
@@ -13416,7 +13579,7 @@
               "build_year": 2019,
               "distance_m": 607.2,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "21806c2efddcb4e67015fbf5",
@@ -13428,7 +13591,7 @@
               "build_year": 2024,
               "distance_m": 160.5,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "e5c7b9747fa1595d37d4a5ed",
@@ -13440,7 +13603,7 @@
               "build_year": 2024,
               "distance_m": 160.5,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "72ea8d0aa0cf46b2f2d7b6b1",
@@ -13452,7 +13615,7 @@
               "build_year": 2024,
               "distance_m": 160.5,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-06T11:00:15.395500+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         }
@@ -14470,7 +14633,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "3d429b457c8250ac5d322263",
@@ -14482,7 +14645,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0f2b6ea6c241bc3c9ee8ed6a",
@@ -14494,7 +14657,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "59ea75c8c8fa061525adc24d",
@@ -14506,7 +14669,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "ed82a1cab1f2b71811f325bb",
@@ -14518,7 +14681,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         },
@@ -14529,26 +14692,14 @@
           "sale_price_krw": 2958000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 1842500000.0,
-          "estimated_gap_krw": -1115500000.0,
-          "gap_rate_pct": -37.71,
-          "comparables_count": 4,
+          "comparison_median_krw": 1845000000,
+          "estimated_gap_krw": -1113000000,
+          "gap_rate_pct": -37.63,
+          "comparables_count": 3,
           "confidence": "low",
           "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": [
-            {
-              "id": "484cc042d6e477e63d6f832b",
-              "apartment_name": "더샵분당파크리버",
-              "location": "41135|정자동|215",
-              "area_sqm": 84.925,
-              "trade_date": "2026-06-07",
-              "price_krw": 1730000000,
-              "build_year": 2021,
-              "distance_m": 1404.8,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
-            },
             {
               "id": "dfde1d75b0dd26c7ac362925",
               "apartment_name": "더샵분당파크리버",
@@ -14559,7 +14710,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a8a04ed63a07469c82972635",
@@ -14571,7 +14722,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0c55229fba38f47ef2d5d514",
@@ -14583,7 +14734,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         },
@@ -14594,26 +14745,14 @@
           "sale_price_krw": 2920000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 1842500000.0,
-          "estimated_gap_krw": -1077500000.0,
-          "gap_rate_pct": -36.9,
-          "comparables_count": 4,
+          "comparison_median_krw": 1845000000,
+          "estimated_gap_krw": -1075000000,
+          "gap_rate_pct": -36.82,
+          "comparables_count": 3,
           "confidence": "low",
           "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": [
-            {
-              "id": "484cc042d6e477e63d6f832b",
-              "apartment_name": "더샵분당파크리버",
-              "location": "41135|정자동|215",
-              "area_sqm": 84.925,
-              "trade_date": "2026-06-07",
-              "price_krw": 1730000000,
-              "build_year": 2021,
-              "distance_m": 1404.8,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
-            },
             {
               "id": "dfde1d75b0dd26c7ac362925",
               "apartment_name": "더샵분당파크리버",
@@ -14624,7 +14763,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "a8a04ed63a07469c82972635",
@@ -14636,7 +14775,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             },
             {
               "id": "0c55229fba38f47ef2d5d514",
@@ -14648,7 +14787,7 @@
               "build_year": 2021,
               "distance_m": 1404.8,
               "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-05T11:45:06.465296+09:00"
+              "collected_at": "2026-12-09T14:15:00.404732+09:00"
             }
           ]
         }
