@@ -1,21 +1,21 @@
 {
-  "observed_at": "2026-12-09T14:15:00.404732+09:00",
-  "catalog_cutoff": "2025-12-09",
+  "observed_at": "2026-12-10T18:09:23.250604+09:00",
+  "catalog_cutoff": "2025-12-10",
   "catalog_records": 366,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48234317897",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48511312855",
   "metrics": {
-    "notices": 53,
-    "project_records": 55,
+    "notices": 54,
+    "project_records": 56,
     "matched_projects": 26,
-    "units": 180,
+    "units": 183,
     "priced_units": 89,
     "exact_area_units": 126,
     "coordinate_projects": 13,
-    "verified_trade_records": 215,
+    "verified_trade_records": 220,
     "gap_units": 33
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 13,
+    "공식 정보가 아직 없음": 14,
     "실제 연결 성공": 25,
     "추가 개발 필요": 17
   },
@@ -24,6 +24,169 @@
     "이름 유사도 후보는 자동 확정에 사용하지 않음"
   ],
   "records": [
+    {
+      "id": "gg_280911590",
+      "notice_id": "gg_280911590",
+      "name": "검단 서해그랑블 라비에",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=280911590",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "84A",
+          "price": null,
+          "exclusive_area": null,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84B",
+          "price": null,
+          "exclusive_area": null,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84C",
+          "price": null,
+          "exclusive_area": null,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "그랑라크 에일린의 뜰",
+          "address": "울산광역시 남구 야음동 350-5번지 일원 ",
+          "manage_no": "2026000403",
+          "similarity": 0.421
+        },
+        {
+          "name": "써밋 클라비온",
+          "address": "서울특별시 영등포구 신길동 3590번지 일원",
+          "manage_no": "2026000364",
+          "similarity": 0.25
+        },
+        {
+          "name": "래미안 엘라비네",
+          "address": "서울특별시 강서구 방화동 608-97번지 일대",
+          "manage_no": "2026000039",
+          "similarity": 0.235
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
+    {
+      "id": "gg_256574856",
+      "notice_id": "gg_256574856",
+      "name": "경기광주역 롯데캐슬 시그니처 2단지",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=280911588",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "59A",
+          "price": null,
+          "exclusive_area": 59.9299,
+          "allocation": 2,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "59B",
+          "price": null,
+          "exclusive_area": 59.8802,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "59D",
+          "price": null,
+          "exclusive_area": 59.9064,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84A2",
+          "price": null,
+          "exclusive_area": null,
+          "allocation": 7,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84C",
+          "price": null,
+          "exclusive_area": 84.9481,
+          "allocation": 2,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84E",
+          "price": null,
+          "exclusive_area": 84.9309,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "경기광주역 롯데캐슬 시그니처 1단지",
+          "address": "경기도 광주시 양벌동 산54-3번지",
+          "manage_no": "2026000107",
+          "similarity": 0.938
+        },
+        {
+          "name": "상동역 롯데캐슬 시그니처",
+          "address": "경기도 부천시 원미구 상동 540-1번지",
+          "manage_no": "2026000354",
+          "similarity": 0.667
+        },
+        {
+          "name": "화성 향남 롯데캐슬 시그니처",
+          "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+          "manage_no": "2026000502",
+          "similarity": 0.571
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
     {
       "id": "gg_279932326",
       "notice_id": "gg_279932326",
@@ -351,8 +514,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted",
-        "official_project_block_mismatch"
+        "attachment_text_extracted"
       ]
     },
     {
@@ -756,101 +918,6 @@
           "address": "충청남도 천안시 서북구 성성동 34-4번지 일원",
           "manage_no": "2026000300",
           "similarity": 0.261
-        }
-      ],
-      "coordinate_verified": false,
-      "collection_issues": [
-        "announcement_only_update",
-        "attachment_text_extracted",
-        "official_project_not_in_catalog"
-      ]
-    },
-    {
-      "id": "gg_256574856",
-      "notice_id": "gg_256574856",
-      "name": "경기광주역 롯데캐슬 시그니처 2단지",
-      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=276517484",
-      "stages": {
-        "notice": "verified",
-        "project": "official_project_not_in_catalog"
-      },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
-      "units": [
-        {
-          "type": "59A",
-          "price": null,
-          "exclusive_area": 59.9299,
-          "allocation": 2,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "59B",
-          "price": null,
-          "exclusive_area": 59.8802,
-          "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "59D",
-          "price": null,
-          "exclusive_area": 59.9064,
-          "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84A2",
-          "price": null,
-          "exclusive_area": null,
-          "allocation": 7,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84C",
-          "price": null,
-          "exclusive_area": 84.9481,
-          "allocation": 2,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84E",
-          "price": null,
-          "exclusive_area": 84.9309,
-          "allocation": 3,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        }
-      ],
-      "review_candidates": [
-        {
-          "name": "경기광주역 롯데캐슬 시그니처 1단지",
-          "address": "경기도 광주시 양벌동 산54-3번지",
-          "manage_no": "2026000107",
-          "similarity": 0.938
-        },
-        {
-          "name": "상동역 롯데캐슬 시그니처",
-          "address": "경기도 부천시 원미구 상동 540-1번지",
-          "manage_no": "2026000354",
-          "similarity": 0.667
-        },
-        {
-          "name": "화성 향남 롯데캐슬 시그니처",
-          "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-          "manage_no": "2026000502",
-          "similarity": 0.571
         }
       ],
       "coordinate_verified": false,
@@ -2123,7 +2190,7 @@
           "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
-          "gap": -222750000.0,
+          "gap": -213750000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2132,7 +2199,7 @@
           "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
-          "gap": -214950000.0,
+          "gap": -205950000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2141,7 +2208,7 @@
           "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
-          "gap": -238500000.0,
+          "gap": -229500000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2150,7 +2217,7 @@
           "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
-          "gap": -237500000.0,
+          "gap": -228500000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
