@@ -30,7 +30,7 @@
         "41597"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-10T18:09:23.250604+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     },
     "gg_266126622_p2026000508_2026000508": {
       "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
@@ -46,7 +46,7 @@
         "41597"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     },
     "gg_262772736": {
       "address": "화성특례시 만세구 향남읍 하길리 404-2 번지 일원",
@@ -59,7 +59,7 @@
         "41591"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     },
     "gg_260861016": {
       "address": "경기도 수원시 권선구 서둔동 212-1번지 일원",
@@ -101,7 +101,7 @@
         "41591"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-08T15:57:02.095648+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     },
     "gg_272148401": {
       "address": "경기도 광주시 탄벌동 203-4 번지 일원",
@@ -157,7 +157,7 @@
         "41430"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-09T14:15:00.404732+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     },
     "gg_274086933": {
       "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
@@ -170,7 +170,7 @@
         "41281"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-09T14:15:00.404732+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     },
     "gg_279198680": {
       "address": "인천광역시 연수구 송도동 544",
@@ -185,7 +185,7 @@
         "41390"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-10T18:09:23.250604+09:00"
+      "checked_at": "2026-12-11T19:45:31.502722+09:00"
     }
   },
   "comparables": {
@@ -2029,16 +2029,6 @@
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-01T18:41:33.812911+09:00"
     },
-    "55d5eb005b9452f54837032c": {
-      "location": "41591|향남읍 상신리|1349",
-      "apartment_name": "한양수자인디에스티지",
-      "coordinates": [
-        37.1014794117746,
-        126.903785384834
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-01T18:41:33.812911+09:00"
-    },
     "539dc144e2bd08f6e015ceb7": {
       "location": "41591|향남읍 상신리|1349",
       "apartment_name": "한양수자인디에스티지",
@@ -2388,7 +2378,17 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-11-30T11:21:44.044019+09:00"
+    },
+    "324cc8074db0effa5602a01d": {
+      "location": "41597|여울동|975",
+      "apartment_name": "동탄역삼정그린코아",
+      "coordinates": [
+        37.2010150854,
+        127.088938874374
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-01T18:41:33.812911+09:00"
     }
   },
-  "generated_at": "2026-12-10T18:16:24.066774+09:00"
+  "generated_at": "2026-12-11T19:52:35.730435+09:00"
 }

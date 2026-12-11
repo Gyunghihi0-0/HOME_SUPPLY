@@ -1,15 +1,15 @@
 {
-  "observed_at": "2026-12-10T18:09:23.250604+09:00",
-  "catalog_cutoff": "2025-12-10",
+  "observed_at": "2026-12-11T19:45:31.502722+09:00",
+  "catalog_cutoff": "2025-12-11",
   "catalog_records": 366,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48511312855",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48766393377",
   "metrics": {
     "notices": 54,
     "project_records": 56,
     "matched_projects": 26,
     "units": 183,
     "priced_units": 89,
-    "exact_area_units": 126,
+    "exact_area_units": 121,
     "coordinate_projects": 13,
     "verified_trade_records": 220,
     "gap_units": 33
@@ -203,7 +203,7 @@
         {
           "type": "59D",
           "price": null,
-          "exclusive_area": 59.93,
+          "exclusive_area": null,
           "allocation": 8,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -212,7 +212,7 @@
         {
           "type": "59E",
           "price": null,
-          "exclusive_area": 59.44,
+          "exclusive_area": null,
           "allocation": 2,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -221,7 +221,7 @@
         {
           "type": "84B",
           "price": null,
-          "exclusive_area": 84.51,
+          "exclusive_area": null,
           "allocation": 1,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -230,7 +230,7 @@
         {
           "type": "84C",
           "price": null,
-          "exclusive_area": 84.95,
+          "exclusive_area": null,
           "allocation": 1,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -239,7 +239,7 @@
         {
           "type": "84D",
           "price": null,
-          "exclusive_area": 84.96,
+          "exclusive_area": null,
           "allocation": 2,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -514,7 +514,8 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted"
+        "attachment_text_extracted",
+        "official_project_block_mismatch"
       ]
     },
     {
@@ -2644,7 +2645,7 @@
           "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": -319200000.0,
+          "gap": -319200000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2653,7 +2654,7 @@
           "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": -321800000.0,
+          "gap": -321800000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2662,7 +2663,7 @@
           "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": -318200000.0,
+          "gap": -318200000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2671,7 +2672,7 @@
           "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": -318800000.0,
+          "gap": -318800000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2680,7 +2681,7 @@
           "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": -320200000.0,
+          "gap": -320200000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2734,7 +2735,7 @@
           "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
-          "gap": -317100000.0,
+          "gap": -317100000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2743,7 +2744,7 @@
           "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
-          "gap": -320300000.0,
+          "gap": -320300000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -3113,7 +3114,7 @@
           "price": 470300000,
           "exclusive_area": 71.8178,
           "allocation": 1,
-          "gap": -53300000.0,
+          "gap": -51300000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
