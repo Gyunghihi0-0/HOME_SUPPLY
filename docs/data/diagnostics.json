@@ -1,22 +1,22 @@
 {
-  "observed_at": "2026-12-11T19:45:31.502722+09:00",
-  "catalog_cutoff": "2025-12-11",
-  "catalog_records": 366,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48766393377",
+  "observed_at": "2026-12-12T19:53:21.774074+09:00",
+  "catalog_cutoff": "2025-12-12",
+  "catalog_records": 374,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48965377491",
   "metrics": {
     "notices": 54,
     "project_records": 56,
     "matched_projects": 26,
     "units": 183,
     "priced_units": 89,
-    "exact_area_units": 121,
+    "exact_area_units": 129,
     "coordinate_projects": 13,
-    "verified_trade_records": 220,
+    "verified_trade_records": 219,
     "gap_units": 33
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 14,
-    "실제 연결 성공": 25,
+    "공식 정보가 아직 없음": 12,
+    "실제 연결 성공": 27,
     "추가 개발 필요": 17
   },
   "limitations": [
@@ -203,7 +203,7 @@
         {
           "type": "59D",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 59.93,
           "allocation": 8,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -212,7 +212,7 @@
         {
           "type": "59E",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 59.44,
           "allocation": 2,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -221,7 +221,7 @@
         {
           "type": "84B",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.51,
           "allocation": 1,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -230,7 +230,7 @@
         {
           "type": "84C",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.95,
           "allocation": 1,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -239,7 +239,7 @@
         {
           "type": "84D",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.96,
           "allocation": 2,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -289,7 +289,7 @@
         {
           "type": "59A",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 59.98,
           "allocation": 4,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -298,7 +298,7 @@
         {
           "type": "74A",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 74.95,
           "allocation": 4,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -307,7 +307,7 @@
         {
           "type": "84A",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.77,
           "allocation": 3,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -426,11 +426,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=278954519",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -453,6 +453,12 @@
       ],
       "review_candidates": [
         {
+          "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+          "manage_no": "2026000644",
+          "similarity": 1.0
+        },
+        {
           "name": "시흥거모지구 S-1블록 공공분양(본청약)",
           "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
           "manage_no": "2026000531",
@@ -462,12 +468,6 @@
           "name": "시흥거모B1 호반써밋",
           "address": "경기도 시흥시 거모동 1171번지 일원 (시흥거모지구 B1블럭)",
           "manage_no": "2026000052",
-          "similarity": 0.526
-        },
-        {
-          "name": "울산다운2지구 A-10블록 공공분양주택",
-          "address": "울산광역시 울주군 범서읍 서사리 일원 울산다운2 공공주택지구내 A-10블록",
-          "manage_no": "2025000649",
           "similarity": 0.526
         }
       ],
@@ -525,11 +525,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=277247811",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59",
@@ -561,6 +561,12 @@
       ],
       "review_candidates": [
         {
+          "name": "남한산성입구역 한신더휴 아르크엘",
+          "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+          "manage_no": "2026000610",
+          "similarity": 1.0
+        },
+        {
           "name": "의왕역 한신더휴",
           "address": "경기도 의왕시 삼동 244-1번지 일원",
           "manage_no": "2026000377",
@@ -571,12 +577,6 @@
           "address": "경기도 의왕시 삼동 244-1번지 일원",
           "manage_no": "2026000618",
           "similarity": 0.357
-        },
-        {
-          "name": "고양 한신더휴 퍼스트원",
-          "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-          "manage_no": "2026000585",
-          "similarity": 0.32
         }
       ],
       "coordinate_verified": false,
@@ -1632,10 +1632,10 @@
           "similarity": 0.333
         },
         {
-          "name": "광명 시티프라디움 에듀하임",
-          "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
-          "manage_no": "2026000453",
-          "similarity": 0.308
+          "name": "양정엘리온",
+          "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+          "manage_no": "2026000606",
+          "similarity": 0.316
         }
       ],
       "coordinate_verified": false,
@@ -2295,6 +2295,12 @@
       ],
       "review_candidates": [
         {
+          "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+          "manage_no": "2026000644",
+          "similarity": 0.824
+        },
+        {
           "name": "시흥거모지구 S-1블록 공공분양(본청약)",
           "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
           "manage_no": "2026000531",
@@ -2305,12 +2311,6 @@
           "address": "경기도 시흥시 거모동 1171번지 일원 (시흥거모지구 B1블럭)",
           "manage_no": "2026000052",
           "similarity": 0.556
-        },
-        {
-          "name": "시흥거모 A-5블록 신혼희망타운(공공분양)(본청약)",
-          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 A-5블록",
-          "manage_no": "2026820006",
-          "similarity": 0.462
         }
       ],
       "coordinate_verified": false,
@@ -3210,7 +3210,7 @@
           "price": 748000000,
           "exclusive_area": 84.9947,
           "allocation": 1,
-          "gap": -233000000.0,
+          "gap": -218000000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -3219,7 +3219,7 @@
           "price": 746000000,
           "exclusive_area": 84.8542,
           "allocation": 1,
-          "gap": -231000000.0,
+          "gap": -216000000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
