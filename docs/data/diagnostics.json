@@ -1,17 +1,17 @@
 {
-  "observed_at": "2026-12-12T19:53:21.774074+09:00",
-  "catalog_cutoff": "2025-12-12",
-  "catalog_records": 374,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/48965377491",
+  "observed_at": "2026-12-13T17:58:06.332657+09:00",
+  "catalog_cutoff": "2025-12-13",
+  "catalog_records": 370,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/49089795582",
   "metrics": {
     "notices": 54,
     "project_records": 56,
-    "matched_projects": 26,
+    "matched_projects": 27,
     "units": 183,
-    "priced_units": 89,
-    "exact_area_units": 129,
+    "priced_units": 91,
+    "exact_area_units": 131,
     "coordinate_projects": 13,
-    "verified_trade_records": 219,
+    "verified_trade_records": 218,
     "gap_units": 33
   },
   "classification_counts": {
@@ -328,16 +328,16 @@
           "similarity": 0.353
         },
         {
-          "name": "이천 중리지구 B3블록 금성백조 예미지",
-          "address": "경기도 이천시 중리지구 B3블록(중리동 518번지)",
-          "manage_no": "2025000581",
-          "similarity": 0.348
+          "name": "남양주왕숙2 A-3블록 공공분양주택(본청약)",
+          "address": "경기도 남양주시 일패동, 이패동 일원 남양주왕숙2 공공주택지구내 A-3블록",
+          "manage_no": "2026000193",
+          "similarity": 0.333
         }
       ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted",
+        "attachment_stage_deferred",
         "official_project_not_in_catalog"
       ]
     },
@@ -434,21 +434,21 @@
       "units": [
         {
           "type": "59A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 466650000,
+          "exclusive_area": 59.0,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "59B",
-          "price": null,
-          "exclusive_area": null,
+          "price": 470480000,
+          "exclusive_area": 59.0,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -475,7 +475,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "kakao_exact_address_not_found"
       ]
     },
     {
@@ -581,6 +581,7 @@
       ],
       "coordinate_verified": false,
       "collection_issues": [
+        "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
         "official_project_not_in_catalog"
@@ -2191,7 +2192,7 @@
           "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
-          "gap": -213750000,
+          "gap": -212750000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2200,7 +2201,7 @@
           "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
-          "gap": -205950000,
+          "gap": -204950000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2209,7 +2210,7 @@
           "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
-          "gap": -229500000,
+          "gap": -228500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2218,7 +2219,7 @@
           "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
-          "gap": -228500000,
+          "gap": -227500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2237,10 +2238,10 @@
           "similarity": 0.588
         },
         {
-          "name": "한화포레나 부산대연",
-          "address": "부산광역시 남구 대연동 455-25번지",
-          "manage_no": "2025000552",
-          "similarity": 0.588
+          "name": "포레나더샵 인천시청역",
+          "address": "인천광역시 남동구 간석1동 311-1번지 일원",
+          "manage_no": "2025000572",
+          "similarity": 0.444
         }
       ],
       "coordinate_verified": true,
