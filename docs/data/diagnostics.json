@@ -1,21 +1,21 @@
 {
-  "observed_at": "2026-12-13T17:58:06.332657+09:00",
-  "catalog_cutoff": "2025-12-13",
+  "observed_at": "2026-12-14T18:18:03.598286+09:00",
+  "catalog_cutoff": "2025-12-14",
   "catalog_records": 370,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/49089795582",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/49252354355",
   "metrics": {
-    "notices": 54,
-    "project_records": 56,
-    "matched_projects": 27,
-    "units": 183,
-    "priced_units": 91,
-    "exact_area_units": 131,
-    "coordinate_projects": 13,
-    "verified_trade_records": 218,
-    "gap_units": 33
+    "notices": 55,
+    "project_records": 57,
+    "matched_projects": 28,
+    "units": 186,
+    "priced_units": 94,
+    "exact_area_units": 135,
+    "coordinate_projects": 14,
+    "verified_trade_records": 352,
+    "gap_units": 35
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 12,
+    "공식 정보가 아직 없음": 13,
     "실제 연결 성공": 27,
     "추가 개발 필요": 17
   },
@@ -24,6 +24,150 @@
     "이름 유사도 후보는 자동 확정에 사용하지 않음"
   ],
   "records": [
+    {
+      "id": "gg_281647262",
+      "notice_id": "gg_281647262",
+      "name": "구리갈매역세권 우미 린 더 시그니처",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281647262",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "84A",
+          "price": null,
+          "exclusive_area": 84.9902,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84B",
+          "price": null,
+          "exclusive_area": 84.994,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84C",
+          "price": null,
+          "exclusive_area": 84.9949,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "구리갈매역세권 A-4블록 공공분양주택(본청약)",
+          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
+          "manage_no": "2025000646",
+          "similarity": 0.538
+        },
+        {
+          "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
+          "address": "경기도 구리시 구리갈매역세권 B-1블록",
+          "manage_no": "2026000472",
+          "similarity": 0.412
+        },
+        {
+          "name": "상동역 롯데캐슬 시그니처",
+          "address": "경기도 부천시 원미구 상동 540-1번지",
+          "manage_no": "2026000354",
+          "similarity": 0.385
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "announcement_only_update",
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
+    {
+      "id": "gg_272390416",
+      "notice_id": "gg_272390416",
+      "name": "디에이치 반포124",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281647229",
+      "stages": {
+        "notice": "verified",
+        "project": "official_project_not_in_catalog"
+      },
+      "category": "공식 정보가 아직 없음",
+      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
+      "catalog_window_only": true,
+      "units": [
+        {
+          "type": "59A",
+          "price": null,
+          "exclusive_area": 59.98,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "59B",
+          "price": null,
+          "exclusive_area": 59.99,
+          "allocation": 1,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84A",
+          "price": null,
+          "exclusive_area": 84.98,
+          "allocation": 3,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        },
+        {
+          "type": "84B",
+          "price": null,
+          "exclusive_area": 84.99,
+          "allocation": 5,
+          "gap": null,
+          "code": "sale_price_and_exclusive_area_pending",
+          "label": "공식 분양가·전용면적 연결 대기"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "오티에르 반포",
+          "address": "서울특별시 서초구 잠원동 59-10번지 외 3필지",
+          "manage_no": "2026000058",
+          "similarity": 0.4
+        },
+        {
+          "name": "연수 월드메르디앙 어반포레",
+          "address": "인천광역시 연수구 동춘동 1152번지 일원",
+          "manage_no": "2026000035",
+          "similarity": 0.286
+        },
+        {
+          "name": "천안 아이파크 시티 1단지(2회차)",
+          "address": "충청남도 천안시 서북구 성성동 34-4번지 일원",
+          "manage_no": "2026000300",
+          "similarity": 0.261
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "attachment_text_extracted",
+        "official_project_not_in_catalog"
+      ]
+    },
     {
       "id": "gg_280911590",
       "notice_id": "gg_280911590",
@@ -269,7 +413,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted",
+        "attachment_stage_deferred",
         "official_project_not_in_catalog"
       ]
     },
@@ -533,30 +677,30 @@
       "units": [
         {
           "type": "59",
-          "price": null,
-          "exclusive_area": null,
+          "price": 1163100000,
+          "exclusive_area": 59.99,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "75B",
-          "price": null,
+          "price": 1267000000,
           "exclusive_area": 75.99,
           "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "gap": 163000000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 1403800000,
           "exclusive_area": 84.99,
           "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "gap": 94200000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -579,12 +723,13 @@
           "similarity": 0.357
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "district_coverage_sampled",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -843,83 +988,6 @@
           "address": "행정중심복합도시 5-1생활권 L1블록(세종특별자치시 합강동 일원)",
           "manage_no": "2025000625",
           "similarity": 0.435
-        }
-      ],
-      "coordinate_verified": false,
-      "collection_issues": [
-        "announcement_only_update",
-        "attachment_text_extracted",
-        "official_project_not_in_catalog"
-      ]
-    },
-    {
-      "id": "gg_272390416",
-      "notice_id": "gg_272390416",
-      "name": "디에이치 반포124",
-      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=276760919",
-      "stages": {
-        "notice": "verified",
-        "project": "official_project_not_in_catalog"
-      },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
-      "units": [
-        {
-          "type": "59A",
-          "price": null,
-          "exclusive_area": 59.98,
-          "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "59B",
-          "price": null,
-          "exclusive_area": 59.99,
-          "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84A",
-          "price": null,
-          "exclusive_area": 84.98,
-          "allocation": 3,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84B",
-          "price": null,
-          "exclusive_area": 84.99,
-          "allocation": 5,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        }
-      ],
-      "review_candidates": [
-        {
-          "name": "오티에르 반포",
-          "address": "서울특별시 서초구 잠원동 59-10번지 외 3필지",
-          "manage_no": "2026000058",
-          "similarity": 0.4
-        },
-        {
-          "name": "연수 월드메르디앙 어반포레",
-          "address": "인천광역시 연수구 동춘동 1152번지 일원",
-          "manage_no": "2026000035",
-          "similarity": 0.286
-        },
-        {
-          "name": "천안 아이파크 시티 1단지(2회차)",
-          "address": "충청남도 천안시 서북구 성성동 34-4번지 일원",
-          "manage_no": "2026000300",
-          "similarity": 0.261
         }
       ],
       "coordinate_verified": false,
@@ -2646,7 +2714,7 @@
           "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": -319200000,
+          "gap": -271700000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2655,7 +2723,7 @@
           "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": -321800000,
+          "gap": -274300000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2664,7 +2732,7 @@
           "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": -318200000,
+          "gap": -270700000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2673,7 +2741,7 @@
           "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": -318800000,
+          "gap": -271300000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2682,7 +2750,7 @@
           "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": -320200000,
+          "gap": -272700000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2772,6 +2840,7 @@
       ],
       "coordinate_verified": true,
       "collection_issues": [
+        "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
         "district_coverage_sampled",
