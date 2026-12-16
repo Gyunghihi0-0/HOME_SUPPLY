@@ -1,22 +1,23 @@
 {
-  "observed_at": "2026-12-16T00:12:26.008889+09:00",
+  "observed_at": "2026-12-16T18:24:50.950225+09:00",
   "catalog_cutoff": "2025-12-16",
-  "catalog_records": 0,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/49572342940",
+  "catalog_records": 370,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/49763183234",
   "metrics": {
     "notices": 56,
     "project_records": 58,
     "matched_projects": 28,
     "units": 187,
     "priced_units": 0,
-    "exact_area_units": 132,
+    "exact_area_units": 128,
     "coordinate_projects": 0,
     "verified_trade_records": 0,
     "gap_units": 0
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 30,
-    "추가 개발 필요": 28
+    "공식 정보가 아직 없음": 14,
+    "실제 연결 성공": 27,
+    "추가 개발 필요": 17
   },
   "limitations": [
     "API 조회 기간 내 부재는 정식 공고 미발표를 확정하지 않음",
@@ -46,7 +47,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "용인 양지 서희스타힐스 하이뷰",
+          "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+          "manage_no": "2026000088",
+          "similarity": 0.538
+        },
+        {
+          "name": "야목역 서희스타힐스 그랜드힐",
+          "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
+          "manage_no": "2026000069",
+          "similarity": 0.538
+        },
+        {
+          "name": "오남역 서희스타힐스 여의재 1단지",
+          "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
+          "manage_no": "2026000365",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -95,7 +115,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "구리갈매역세권 A-4블록 공공분양주택(본청약)",
+          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
+          "manage_no": "2025000646",
+          "similarity": 0.538
+        },
+        {
+          "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
+          "address": "경기도 구리시 구리갈매역세권 B-1블록",
+          "manage_no": "2026000472",
+          "similarity": 0.412
+        },
+        {
+          "name": "상동역 롯데캐슬 시그니처",
+          "address": "경기도 부천시 원미구 상동 540-1번지",
+          "manage_no": "2026000354",
+          "similarity": 0.385
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -153,7 +192,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "오티에르 반포",
+          "address": "서울특별시 서초구 잠원동 59-10번지 외 3필지",
+          "manage_no": "2026000058",
+          "similarity": 0.4
+        },
+        {
+          "name": "연수 월드메르디앙 어반포레",
+          "address": "인천광역시 연수구 동춘동 1152번지 일원",
+          "manage_no": "2026000035",
+          "similarity": 0.286
+        },
+        {
+          "name": "천안 아이파크 시티 1단지(2회차)",
+          "address": "충청남도 천안시 서북구 성성동 34-4번지 일원",
+          "manage_no": "2026000300",
+          "similarity": 0.261
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "attachment_text_extracted",
@@ -201,7 +259,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "그랑라크 에일린의 뜰",
+          "address": "울산광역시 남구 야음동 350-5번지 일원 ",
+          "manage_no": "2026000403",
+          "similarity": 0.421
+        },
+        {
+          "name": "써밋 클라비온",
+          "address": "서울특별시 영등포구 신길동 3590번지 일원",
+          "manage_no": "2026000364",
+          "similarity": 0.25
+        },
+        {
+          "name": "래미안 엘라비네",
+          "address": "서울특별시 강서구 방화동 608-97번지 일대",
+          "manage_no": "2026000039",
+          "similarity": 0.235
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -277,7 +354,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "경기광주역 롯데캐슬 시그니처 1단지",
+          "address": "경기도 광주시 양벌동 산54-3번지",
+          "manage_no": "2026000107",
+          "similarity": 0.938
+        },
+        {
+          "name": "상동역 롯데캐슬 시그니처",
+          "address": "경기도 부천시 원미구 상동 540-1번지",
+          "manage_no": "2026000354",
+          "similarity": 0.667
+        },
+        {
+          "name": "화성 향남 롯데캐슬 시그니처",
+          "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+          "manage_no": "2026000502",
+          "similarity": 0.571
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -344,7 +440,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "고양창릉 S-4블록 공공분양주택(본청약)",
+          "address": "경기도 고양시 덕양구 도내동 외 8개동 일원 고양창릉 공공주택지구 내 S-4블록",
+          "manage_no": "2026000320",
+          "similarity": 0.714
+        },
+        {
+          "name": "고창 데시앙 2블록(민영)",
+          "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
+          "manage_no": "2026000596",
+          "similarity": 0.5
+        },
+        {
+          "name": "고창 데시앙 2블록(공공분양)",
+          "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
+          "manage_no": "2026000598",
+          "similarity": 0.444
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -393,7 +508,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "수원당수지구 A5블록 신혼희망타운(공공분양) 추가 입주자모집",
+          "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구내 A5블록",
+          "manage_no": "2026820007",
+          "similarity": 0.364
+        },
+        {
+          "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+          "manage_no": "2026000533",
+          "similarity": 0.353
+        },
+        {
+          "name": "남양주왕숙2 A-3블록 공공분양주택(본청약)",
+          "address": "경기도 남양주시 일패동, 이패동 일원 남양주왕숙2 공공주택지구내 A-3블록",
+          "manage_no": "2026000193",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -408,16 +542,16 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198680",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
           "price": null,
-          "exclusive_area": 84.889,
+          "exclusive_area": null,
           "allocation": 2,
           "gap": null,
           "code": "official_announcement_round_unverified",
@@ -426,7 +560,7 @@
         {
           "type": "84C",
           "price": null,
-          "exclusive_area": 84.8052,
+          "exclusive_area": null,
           "allocation": 1,
           "gap": null,
           "code": "official_announcement_round_unverified",
@@ -435,7 +569,7 @@
         {
           "type": "84D",
           "price": null,
-          "exclusive_area": 84.8959,
+          "exclusive_area": null,
           "allocation": 2,
           "gap": null,
           "code": "official_announcement_round_unverified",
@@ -444,14 +578,33 @@
         {
           "type": "84E",
           "price": null,
-          "exclusive_area": 84.804,
+          "exclusive_area": null,
           "allocation": 1,
           "gap": null,
           "code": "official_announcement_round_unverified",
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "송도 대광로제비앙 모아엘가",
+          "address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
+          "manage_no": "2026000574",
+          "similarity": 1.0
+        },
+        {
+          "name": "양주 회천지구 A-8BL 로제비앙 엘가",
+          "address": "경기도 양주시 회정동 양주신도시 회천지구 A8블록",
+          "manage_no": "2026000278",
+          "similarity": 0.462
+        },
+        {
+          "name": "에코델타시티 엘가 로제비앙",
+          "address": "부산광역시 강서구 강동동 에코델타시티 5BL",
+          "manage_no": "2026000057",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -466,10 +619,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=278954519",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -491,7 +644,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+          "manage_no": "2026000644",
+          "similarity": 1.0
+        },
+        {
+          "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+          "manage_no": "2026000531",
+          "similarity": 0.667
+        },
+        {
+          "name": "시흥거모B1 호반써밋",
+          "address": "경기도 시흥시 거모동 1171번지 일원 (시흥거모지구 B1블럭)",
+          "manage_no": "2026000052",
+          "similarity": 0.526
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -506,18 +678,37 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=278954518",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_block_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "개발지구 블록 불일치",
+      "catalog_window_only": false,
       "units": [],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A65BL)",
+          "manage_no": "2026000438",
+          "similarity": 0.815
+        },
+        {
+          "name": "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A12BL)",
+          "manage_no": "2026000437",
+          "similarity": 0.815
+        },
+        {
+          "name": "힐스테이트 평거 센트럴",
+          "address": "경상남도 진주시 평거동 148번지 외 4필지",
+          "manage_no": "2026000085",
+          "similarity": 0.571
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_block_mismatch"
       ]
     },
     {
@@ -527,10 +718,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=277247811",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -561,7 +752,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "남한산성입구역 한신더휴 아르크엘",
+          "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+          "manage_no": "2026000610",
+          "similarity": 1.0
+        },
+        {
+          "name": "의왕역 한신더휴",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000377",
+          "similarity": 0.455
+        },
+        {
+          "name": "의왕역 한신더휴(조합원 취소분)",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000618",
+          "similarity": 0.357
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -611,7 +821,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "두산위브 트레지움 익산",
+          "address": "전북특별자치도 익산시 동산동 1057번지 일원",
+          "manage_no": "2026000559",
+          "similarity": 0.526
+        },
+        {
+          "name": "두산위브더제니스 부천",
+          "address": "경기도 부천시 소사구 소사본동 88-39번지 일대",
+          "manage_no": "2026000382",
+          "similarity": 0.526
+        },
+        {
+          "name": "두산위브더제니스 대연",
+          "address": "부산광역시 남구 대연동 1756-9번지",
+          "manage_no": "2026000356",
+          "similarity": 0.526
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -669,7 +898,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "제일풍경채 첨단3지구(A6BL)",
+          "address": "광주연구개발특구 첨단3지구 A6블록(전남광주통합특별시 북구 월출동) ",
+          "manage_no": "2026000342",
+          "similarity": 0.583
+        },
+        {
+          "name": "제일풍경채 광주 포에듀",
+          "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+          "manage_no": "2026000557",
+          "similarity": 0.455
+        },
+        {
+          "name": "엘리프 성성호수공원 2BL",
+          "address": "충청남도 천안시 서북구 업성동 업성2구역 2BL",
+          "manage_no": "2026000150",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "official_project_not_in_catalog"
@@ -770,7 +1018,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "병점복합타운 주복1블록 공공분양",
+          "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+          "manage_no": "2026000611",
+          "similarity": 0.75
+        },
+        {
+          "name": "과천주암지구 C1블록 공공분양주택(본청약)",
+          "address": "경기도 과천시 주암동, 과천동 일원 과천주암지구 내 C1블록",
+          "manage_no": "2025000659",
+          "similarity": 0.471
+        },
+        {
+          "name": "행정중심복합도시 5-1L1블록 공공분양주택",
+          "address": "행정중심복합도시 5-1생활권 L1블록(세종특별자치시 합강동 일원)",
+          "manage_no": "2025000625",
+          "similarity": 0.435
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -785,10 +1052,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=276030850",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -828,7 +1095,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "의정부법조타운지구 S3블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+          "manage_no": "2026000617",
+          "similarity": 1.0
+        },
+        {
+          "name": "의정부법조타운지구 S1블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+          "manage_no": "2026000621",
+          "similarity": 0.909
+        },
+        {
+          "name": "의정부우정 A2블록 공공분양주택(본청약)",
+          "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
+          "manage_no": "2026000409",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -842,10 +1128,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=276030849",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -867,7 +1153,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "의정부법조타운지구 S1블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+          "manage_no": "2026000621",
+          "similarity": 1.0
+        },
+        {
+          "name": "의정부법조타운지구 S3블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+          "manage_no": "2026000617",
+          "similarity": 0.909
+        },
+        {
+          "name": "의정부우정 A2블록 공공분양주택(본청약)",
+          "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
+          "manage_no": "2026000409",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -881,11 +1186,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274329598",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -915,12 +1220,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "용인반도체클러스터 라온프라이빗 파크원",
+          "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+          "manage_no": "2026000595",
+          "similarity": 0.941
+        },
+        {
+          "name": "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
+          "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-1BL",
+          "manage_no": "2026000371",
+          "similarity": 0.513
+        },
+        {
+          "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+          "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+          "manage_no": "2026000612",
+          "similarity": 0.476
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -946,7 +1270,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "용인 양지 서희스타힐스 하이뷰",
+          "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+          "manage_no": "2026000088",
+          "similarity": 0.538
+        },
+        {
+          "name": "야목역 서희스타힐스 그랜드힐",
+          "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
+          "manage_no": "2026000069",
+          "similarity": 0.538
+        },
+        {
+          "name": "오남역 서희스타힐스 여의재 1단지",
+          "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
+          "manage_no": "2026000365",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "official_project_not_in_catalog"
@@ -959,11 +1302,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274329605",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -1002,12 +1345,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+          "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+          "manage_no": "2026000612",
+          "similarity": 0.894
+        },
+        {
+          "name": "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
+          "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-1BL",
+          "manage_no": "2026000371",
+          "similarity": 0.818
+        },
+        {
+          "name": "용인반도체클러스터 라온프라이빗 파크원",
+          "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+          "manage_no": "2026000595",
+          "similarity": 0.615
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1017,11 +1379,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274572401",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -1033,12 +1395,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "소사 휴먼빌",
+          "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+          "manage_no": "2026000591",
+          "similarity": 1.0
+        },
+        {
+          "name": "이천 휴먼빌 클래스원",
+          "address": "경기도 이천시 갈산동 572-1번지 일원",
+          "manage_no": "2026000291",
+          "similarity": 0.429
+        },
+        {
+          "name": "천안 휴먼빌 퍼스트시티(2회차)",
+          "address": "충청남도 천안시 서북구 부대동 416-1번지 일원",
+          "manage_no": "2026000127",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1048,10 +1429,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274329581",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1109,7 +1490,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "아르뮤제자이",
+          "address": "경기도 안산시 상록구 성포동 586번지 일원",
+          "manage_no": "2026000576",
+          "similarity": 1.0
+        },
+        {
+          "name": "연제갤러리자이",
+          "address": "부산광역시 연제구 연산동 1123-1번지",
+          "manage_no": "2026000469",
+          "similarity": 0.462
+        },
+        {
+          "name": "화정1지구 아르엘",
+          "address": "울산광역시 동구 화정동 12-6번지 일원",
+          "manage_no": "2026000558",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "official_announcement_round_unverified"
@@ -1122,10 +1522,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274086933",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1156,7 +1556,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "고양 한신더휴 퍼스트원",
+          "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+          "manage_no": "2026000585",
+          "similarity": 0.889
+        },
+        {
+          "name": "의왕역 한신더휴",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000377",
+          "similarity": 0.533
+        },
+        {
+          "name": "더샵 안동더퍼스트",
+          "address": "경상북도 안동시 옥동 1069번지 일원",
+          "manage_no": "2026000093",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -1172,10 +1591,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=274086932",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1188,7 +1607,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "의왕역 한신더휴",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000377",
+          "similarity": 1.0
+        },
+        {
+          "name": "의왕역 한신더휴(조합원 취소분)",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000618",
+          "similarity": 0.7
+        },
+        {
+          "name": "고양 한신더휴 퍼스트원",
+          "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+          "manage_no": "2026000585",
+          "similarity": 0.471
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -1204,11 +1642,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=272148403",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -1238,12 +1676,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "의왕역 한신더휴",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000377",
+          "similarity": 0.667
+        },
+        {
+          "name": "창원 한신더휴 메가센텀",
+          "address": "경상남도 창원시 마산회원구 회원동 480-31번지 일대",
+          "manage_no": "2026000282",
+          "similarity": 0.667
+        },
+        {
+          "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+          "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+          "manage_no": "2026000575",
+          "similarity": 0.615
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1278,7 +1735,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "계양신도시 카이브 유보라(AC4BL)",
+          "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+          "manage_no": "2026000532",
+          "similarity": 0.333
+        },
+        {
+          "name": "계양신도시 카이브 유보라(AC3BL)",
+          "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
+          "manage_no": "2026000530",
+          "similarity": 0.333
+        },
+        {
+          "name": "양정엘리온",
+          "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+          "manage_no": "2026000606",
+          "similarity": 0.316
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -1293,10 +1769,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=272148401",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1318,7 +1794,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "제일풍경채 광주 포에듀",
+          "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+          "manage_no": "2026000557",
+          "similarity": 1.0
+        },
+        {
+          "name": "제일풍경채 첨단3지구(A6BL)",
+          "address": "광주연구개발특구 첨단3지구 A6블록(전남광주통합특별시 북구 월출동) ",
+          "manage_no": "2026000342",
+          "similarity": 0.455
+        },
+        {
+          "name": "고덕국제신도시 수자인풍경채 2단지",
+          "address": "경기도 평택시 고덕국제화계획지구 Abc-61블록",
+          "manage_no": "2026000155",
+          "similarity": 0.308
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -1334,11 +1829,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=271906433",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -1359,12 +1854,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "평택화양 서희스타힐스 센트럴파크(조합원 취소분)",
+          "address": "경기도 평택시 현덕면 화양리 평택화양지구 8블록(A8BL 2LOT)",
+          "manage_no": "2025000657",
+          "similarity": 0.765
+        },
+        {
+          "name": "용인 양지 서희스타힐스 하이뷰",
+          "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+          "manage_no": "2026000088",
+          "similarity": 0.538
+        },
+        {
+          "name": "태화강 센트럴 아이파크",
+          "address": "울산광역시 중구 반구동 554-5번지 일원",
+          "manage_no": "2025000610",
+          "similarity": 0.522
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1426,7 +1940,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+          "address": "경기도 부천시 오정구 대장동, 오정동, 원종동, 삼정동 일원 부천대장 공공주택지구 내 A2블록",
+          "manage_no": "2026000457",
+          "similarity": 0.727
+        },
+        {
+          "name": "온천장 하늘채 엘리시움",
+          "address": "부산광역시 동래구 온천동 147-52 일원",
+          "manage_no": "2026000101",
+          "similarity": 0.348
+        },
+        {
+          "name": "더샵 트리센트",
+          "address": "부산광역시 남구 문현동 334번지 일원",
+          "manage_no": "2026000318",
+          "similarity": 0.316
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -1440,10 +1973,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=270698737",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1456,7 +1989,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "해링턴 플레이스 문래",
+          "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+          "manage_no": "2026000560",
+          "similarity": 1.0
+        },
+        {
+          "name": "해링턴플레이스 오룡역",
+          "address": "대전광역시 중구 용두동 722번지 일원",
+          "manage_no": "2026000033",
+          "similarity": 0.737
+        },
+        {
+          "name": "해링턴플레이스 노원 센트럴",
+          "address": "서울특별시 노원구 노원로 495 (상계동 690)",
+          "manage_no": "2026000028",
+          "similarity": 0.667
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -1472,11 +2024,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=270457440",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59",
@@ -1515,12 +2067,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "의정부역 펠리스타워 양우내안애",
+          "address": "경기도 의정부시 의정부동 424번지 일원 ",
+          "manage_no": "2026000553",
+          "similarity": 0.963
+        },
+        {
+          "name": "의정부우정 A2블록 공공분양주택(본청약)",
+          "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
+          "manage_no": "2026000409",
+          "similarity": 0.364
+        },
+        {
+          "name": "의정부법조타운지구 S1블록 공공분양주택",
+          "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+          "manage_no": "2026000621",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1530,11 +2101,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=269252265",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_name_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "동일 위치 후보의 공식 단지명 불일치",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -1564,12 +2135,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "아르뮤제자이",
+          "address": "경기도 안산시 상록구 성포동 586번지 일원",
+          "manage_no": "2026000576",
+          "similarity": 0.909
+        },
+        {
+          "name": "화정1지구 아르엘",
+          "address": "울산광역시 동구 화정동 12-6번지 일원",
+          "manage_no": "2026000558",
+          "similarity": 0.364
+        },
+        {
+          "name": "연제갤러리자이",
+          "address": "부산광역시 연제구 연산동 1123-1번지",
+          "manage_no": "2026000469",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -1579,11 +2169,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=268770591",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -1613,12 +2203,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "광교 자연앤 센트레빌(A17BL) 공공분양주택",
+          "address": "경기도 수원시 영통구 원천동 633번지 일원",
+          "manage_no": "2026000528",
+          "similarity": 0.783
+        },
+        {
+          "name": "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택",
+          "address": "경기도 수원시 영통구 원천동 633번지 일원",
+          "manage_no": "2026000527",
+          "similarity": 0.562
+        },
+        {
+          "name": "남춘천 센트레빌",
+          "address": "강원특별자치도 춘천시 효자동 681-12 일원",
+          "manage_no": "2026000539",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1628,11 +2237,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=268529927",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "74A",
@@ -1653,12 +2262,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+          "manage_no": "2026000533",
+          "similarity": 0.875
+        },
+        {
+          "name": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-6블록",
+          "manage_no": "2026820013",
+          "similarity": 0.385
+        },
+        {
+          "name": "울산다운2지구 A-10블록 공공분양주택",
+          "address": "울산광역시 울주군 범서읍 서사리 일원 울산다운2 공공주택지구내 A-10블록",
+          "manage_no": "2025000649",
+          "similarity": 0.353
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1668,10 +2296,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=268529926",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1711,7 +2339,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "한화포레나 지제역",
+          "address": "경기도 평택시 세교동 725번지 일원",
+          "manage_no": "2026000499",
+          "similarity": 1.0
+        },
+        {
+          "name": "한화포레나 부산당리",
+          "address": "부산광역시 사하구 당리동 340-3번지 일원",
+          "manage_no": "2026000066",
+          "similarity": 0.588
+        },
+        {
+          "name": "포레나더샵 인천시청역",
+          "address": "인천광역시 남동구 간석1동 311-1번지 일원",
+          "manage_no": "2025000572",
+          "similarity": 0.444
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -1726,11 +2373,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=267567650",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -1760,12 +2407,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+          "manage_no": "2026000644",
+          "similarity": 0.824
+        },
+        {
+          "name": "시흥거모지구 S-1블록 공공분양(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
+          "manage_no": "2026000531",
+          "similarity": 0.8
+        },
+        {
+          "name": "시흥거모B1 호반써밋",
+          "address": "경기도 시흥시 거모동 1171번지 일원 (시흥거모지구 B1블럭)",
+          "manage_no": "2026000052",
+          "similarity": 0.556
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1775,11 +2441,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=267567647",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "75",
@@ -1800,12 +2466,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
+          "address": "경기도 구리시 구리갈매역세권 B-1블록",
+          "manage_no": "2026000472",
+          "similarity": 1.0
+        },
+        {
+          "name": "구리갈매역세권 A-4블록 공공분양주택(본청약)",
+          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
+          "manage_no": "2025000646",
+          "similarity": 0.6
+        },
+        {
+          "name": "구리갈매역세권 A-4블록 6년 분양전환공공임대주택(본청약)",
+          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
+          "manage_no": "2025000647",
+          "similarity": 0.429
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1815,10 +2500,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=267327319",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1849,7 +2534,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "평택 고덕 우미 린 더 프리미어",
+          "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+          "manage_no": "2026000515",
+          "similarity": 0.909
+        },
+        {
+          "name": "강릉 우미 린 더 프리미어",
+          "address": "강원특별자치도 강릉시 송정동 1048번지 일원",
+          "manage_no": "2026000089",
+          "similarity": 0.8
+        },
+        {
+          "name": "평택 고덕 우미 린 프레스티지(Abc-36BL)",
+          "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-36블록",
+          "manage_no": "2026000237",
+          "similarity": 0.414
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -1865,11 +2569,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=267327317",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -1899,12 +2603,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "계양신도시 카이브 유보라(AC4BL)",
+          "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+          "manage_no": "2026000532",
+          "similarity": 0.815
+        },
+        {
+          "name": "계양신도시 카이브 유보라(AC3BL)",
+          "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
+          "manage_no": "2026000530",
+          "similarity": 0.815
+        },
+        {
+          "name": "고덕신도시 아테라 A-63블록 공공분양주택",
+          "address": "경기도 평택시 고덕동, 고덕면 일원(평택고덕국제화계획지구 내 A-63BL)",
+          "manage_no": "2026000124",
+          "similarity": 0.333
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1914,11 +2637,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=266366601",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -1939,12 +2662,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "엘리프 시흥 더프라임",
+          "address": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
+          "manage_no": "2026000525",
+          "similarity": 1.0
+        },
+        {
+          "name": "엘리프 역곡",
+          "address": "경기도 부천시 소사구 괴안동 106-1번지 일원",
+          "manage_no": "2026000187",
+          "similarity": 0.429
+        },
+        {
+          "name": "엘리프 창원",
+          "address": "경상남도 창원시 의창구 창원명곡 공공주택지구 B-1BL",
+          "manage_no": "2026000110",
+          "similarity": 0.429
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -1954,10 +2696,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=266366609",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -1970,7 +2712,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "중앙하이츠 구성 플랫폼시티",
+          "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+          "manage_no": "2026000535",
+          "similarity": 1.0
+        },
+        {
+          "name": "중앙하이츠 원종역",
+          "address": "경기도 부천시 오정구 원종동 276-2",
+          "manage_no": "2026000178",
+          "similarity": 0.5
+        },
+        {
+          "name": "중앙하이츠 갈산역 센트럴",
+          "address": "인천광역시 부평구 갈산동 181-11 외 1필지",
+          "manage_no": "2026000062",
+          "similarity": 0.435
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -1986,10 +2747,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=266126622",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2038,7 +2799,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "아크메르 동탄 99",
+          "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+          "manage_no": "2026000509",
+          "similarity": 1.0
+        },
+        {
+          "name": "아크메르 동탄 95",
+          "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+          "manage_no": "2026000508",
+          "similarity": 0.875
+        },
+        {
+          "name": "청라 아크원 푸르지오",
+          "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+          "manage_no": "2026000496",
+          "similarity": 0.353
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -2056,10 +2836,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=266126622",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2081,7 +2861,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "아크메르 동탄 95",
+          "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+          "manage_no": "2026000508",
+          "similarity": 1.0
+        },
+        {
+          "name": "아크메르 동탄 99",
+          "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+          "manage_no": "2026000509",
+          "similarity": 0.875
+        },
+        {
+          "name": "청라 아크원 푸르지오",
+          "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+          "manage_no": "2026000496",
+          "similarity": 0.353
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -2099,10 +2898,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=265886763",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2169,7 +2968,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "화성 향남 롯데캐슬 시그니처",
+          "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+          "manage_no": "2026000502",
+          "similarity": 0.909
+        },
+        {
+          "name": "상동역 롯데캐슬 시그니처",
+          "address": "경기도 부천시 원미구 상동 540-1번지",
+          "manage_no": "2026000354",
+          "similarity": 0.762
+        },
+        {
+          "name": "경기광주역 롯데캐슬 시그니처 1단지",
+          "address": "경기도 광주시 양벌동 산54-3번지",
+          "manage_no": "2026000107",
+          "similarity": 0.615
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2184,11 +3002,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=265886757",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_name_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "동일 위치 후보의 공식 단지명 불일치",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "60",
@@ -2209,12 +3027,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
+          "address": "경기도 파주시 파주운정3지구 주상복합 4블록(경기도 파주시 동패동 400-7번지 일원)",
+          "manage_no": "2026000518",
+          "similarity": 0.789
+        },
+        {
+          "name": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
+          "address": "경기도 파주시 파주운정3지구 주상복합 3블록(경기도 파주시 동패동 1673번지 일원)",
+          "manage_no": "2026000517",
+          "similarity": 0.737
+        },
+        {
+          "name": "광명 시티프라디움 에듀하임",
+          "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
+          "manage_no": "2026000453",
+          "similarity": 0.414
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -2224,11 +3061,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=265886756",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_name_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "동일 위치 후보의 공식 단지명 불일치",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -2249,12 +3086,31 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
+          "address": "경기도 파주시 파주운정3지구 주상복합 3블록(경기도 파주시 동패동 1673번지 일원)",
+          "manage_no": "2026000517",
+          "similarity": 0.789
+        },
+        {
+          "name": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
+          "address": "경기도 파주시 파주운정3지구 주상복합 4블록(경기도 파주시 동패동 400-7번지 일원)",
+          "manage_no": "2026000518",
+          "similarity": 0.737
+        },
+        {
+          "name": "광명 시티프라디움 에듀하임",
+          "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
+          "manage_no": "2026000453",
+          "similarity": 0.414
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -2264,10 +3120,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=265886762",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2325,7 +3181,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "청라 아크원 푸르지오",
+          "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+          "manage_no": "2026000496",
+          "similarity": 1.0
+        },
+        {
+          "name": "청주 푸르지오 씨엘리체",
+          "address": "충청북도 청주시 서원구 미평동 54-3번지 일원",
+          "manage_no": "2026000087",
+          "similarity": 0.526
+        },
+        {
+          "name": "경북도청 푸르지오 퍼스티온",
+          "address": "경상북도 예천군 호명읍 경북도청신도시 2단계 B-10BL ",
+          "manage_no": "2026000592",
+          "similarity": 0.476
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2340,10 +3215,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=262772736",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2392,7 +3267,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "향남역 그로브 스위첸",
+          "address": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
+          "manage_no": "2026000463",
+          "similarity": 1.0
+        },
+        {
+          "name": "화성 향남 롯데캐슬 시그니처",
+          "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+          "manage_no": "2026000502",
+          "similarity": 0.286
+        },
+        {
+          "name": "오남역 서희스타힐스 여의재 1단지",
+          "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
+          "manage_no": "2026000365",
+          "similarity": 0.25
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2407,10 +3301,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=262294421",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2441,7 +3335,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "쌍용 더 플래티넘 한강",
+          "address": "경기도 양평군 양서면 용담리 212-3번지 일원",
+          "manage_no": "2026000468",
+          "similarity": 1.0
+        },
+        {
+          "name": "쌍용 더 플래티넘 센텀",
+          "address": "부산광역시 수영구 망미동 253-1번지 일원",
+          "manage_no": "2026000424",
+          "similarity": 0.778
+        },
+        {
+          "name": "쌍용 더 플래티넘 서대문",
+          "address": "서울특별시 서대문구 홍은동 355번지 일원",
+          "manage_no": "2026000372",
+          "similarity": 0.737
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -2457,10 +3370,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=260860996",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2500,7 +3413,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "화서역 호수공원 아너스빌",
+          "address": "경기도 수원시 권선구 서둔동 212-1번지 일원",
+          "manage_no": "2026000449",
+          "similarity": 1.0
+        },
+        {
+          "name": "수원역 아너스빌 타임원",
+          "address": "경기도 수원시 권선구 평동 135-1번지 일원",
+          "manage_no": "2026000205",
+          "similarity": 0.476
+        },
+        {
+          "name": "엘리프 성성호수공원 2BL",
+          "address": "충청남도 천안시 서북구 업성동 업성2구역 2BL",
+          "manage_no": "2026000150",
+          "similarity": 0.348
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -2516,10 +3448,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=260860997",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2550,7 +3482,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "광명 시티프라디움 에듀하임",
+          "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
+          "manage_no": "2026000453",
+          "similarity": 0.909
+        },
+        {
+          "name": "용인 플랫폼시티 라온프라이빗 아르디에",
+          "address": "경기도 용인시 기흥구 영덕동 55-1번지 일원",
+          "manage_no": "2026000044",
+          "similarity": 0.444
+        },
+        {
+          "name": "엘리프 시흥 더프라임",
+          "address": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
+          "manage_no": "2026000525",
+          "similarity": 0.421
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "application_schedule_postponed",
@@ -2607,7 +3558,26 @@
           "label": "공식 분양가·전용면적 연결 대기"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "남춘천 센트레빌",
+          "address": "강원특별자치도 춘천시 효자동 681-12 일원",
+          "manage_no": "2026000539",
+          "similarity": 0.471
+        },
+        {
+          "name": "더 플래티넘 센트럴포레",
+          "address": "경기도 양주시 삼숭동 187-47번지 일원",
+          "manage_no": "2026000034",
+          "similarity": 0.4
+        },
+        {
+          "name": "센트레빌 아스테리움 거제",
+          "address": "경상남도 거제시 상동동 681-2번지 일원",
+          "manage_no": "2026000331",
+          "similarity": 0.381
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2622,10 +3592,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=260383696",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2683,7 +3653,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "중동역 다채로움 더원",
+          "address": "경기도 부천시 소사구 송내동 365-1번지 일원",
+          "manage_no": "2026000314",
+          "similarity": 1.0
+        },
+        {
+          "name": "중화역 라온프라이빗 센트로",
+          "address": "서울특별시 중랑구 중화동 303-9번지 일원",
+          "manage_no": "2026000497",
+          "similarity": 0.286
+        },
+        {
+          "name": "의왕역 한신더휴(조합원 취소분)",
+          "address": "경기도 의왕시 삼동 244-1번지 일원",
+          "manage_no": "2026000618",
+          "similarity": 0.273
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "application_schedule_postponed",
@@ -2698,10 +3687,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=260145184",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2732,7 +3721,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "인천계양지구 A6블록 공공분양주택(본청약)",
+          "address": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동 및 경기도 부천시 대장동, 서울특별시 강서구 오곡동 일원 인천계양 테크노밸리 공공주택지구 내 A6블록",
+          "manage_no": "2026000414",
+          "similarity": 1.0
+        },
+        {
+          "name": "양주회천지구 A-26블록 공공분양주택",
+          "address": "경기도 양주시 덕정동 일원 양주신도시 택지개발지구 내 A-26블록",
+          "manage_no": "2026000416",
+          "similarity": 0.588
+        },
+        {
+          "name": "인천영종지구 A24블록 공공분양주택(본청약)",
+          "address": "인천광역시 중구 운서동, 운남동, 운북동, 중산동 일원 영종하늘도시 내 A24블록",
+          "manage_no": "2025000642",
+          "similarity": 0.588
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2763,7 +3771,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "두산위브더제니스 부천",
+          "address": "경기도 부천시 소사구 소사본동 88-39번지 일대",
+          "manage_no": "2026000382",
+          "similarity": 0.667
+        },
+        {
+          "name": "두산위브더제니스 대연",
+          "address": "부산광역시 남구 대연동 1756-9번지",
+          "manage_no": "2026000356",
+          "similarity": 0.667
+        },
+        {
+          "name": "두산위브더제니스 구미(조합원취소분)",
+          "address": "경상북도 구미시 광평동 227번지 일원",
+          "manage_no": "2026000115",
+          "similarity": 0.533
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2777,10 +3804,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=258477426",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2802,7 +3829,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A65BL)",
+          "manage_no": "2026000438",
+          "similarity": 1.0
+        },
+        {
+          "name": "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A12BL)",
+          "manage_no": "2026000437",
+          "similarity": 0.875
+        },
+        {
+          "name": "힐스테이트 평거 센트럴",
+          "address": "경상남도 진주시 평거동 148번지 외 4필지",
+          "manage_no": "2026000085",
+          "similarity": 0.462
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2818,10 +3864,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=258477426",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2852,7 +3898,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A12BL)",
+          "manage_no": "2026000437",
+          "similarity": 1.0
+        },
+        {
+          "name": "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A65BL)",
+          "manage_no": "2026000438",
+          "similarity": 0.875
+        },
+        {
+          "name": "힐스테이트 양산더스카이 2단지",
+          "address": "경상남도 양산시 물금읍 범어리 940-2번지 일원",
+          "manage_no": "2026000224",
+          "similarity": 0.467
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
@@ -2868,10 +3933,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=258477420",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2902,7 +3967,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "더샵 분당하이스트",
+          "address": "경기도 성남시 분당구 정자동 90번지",
+          "manage_no": "2026000103",
+          "similarity": 1.0
+        },
+        {
+          "name": "더샵 분당센트로",
+          "address": "경기도 성남시 분당구 미금로 66",
+          "manage_no": "2025000595",
+          "similarity": 0.667
+        },
+        {
+          "name": "더샵 안동더퍼스트",
+          "address": "경상북도 안동시 옥동 1069번지 일원",
+          "manage_no": "2026000093",
+          "similarity": 0.5
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
@@ -2918,10 +4002,10 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=256337249",
       "stages": {
         "notice": "verified",
-        "project": "official_announcement_round_unverified"
+        "project": "verified"
       },
-      "category": "추가 개발 필요",
-      "project_label": "기존 사업번호·현재 모집차수 연결 근거 미확인",
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
       "catalog_window_only": false,
       "units": [
         {
@@ -2979,7 +4063,26 @@
           "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
         }
       ],
-      "review_candidates": [],
+      "review_candidates": [
+        {
+          "name": "산곡역자이힐스테이트앤하늘채",
+          "address": "인천광역시 부평구 산곡동 10번지 일원(산곡6 주택재개발정비사업)",
+          "manage_no": "2026000458",
+          "similarity": 1.0
+        },
+        {
+          "name": "포레나힐스테이트 진주",
+          "address": "경상남도 진주시 이현동 10-1번지 외 13필지",
+          "manage_no": "2026000383",
+          "similarity": 0.417
+        },
+        {
+          "name": "힐스테이트 평거 센트럴",
+          "address": "경상남도 진주시 평거동 148번지 외 4필지",
+          "manage_no": "2026000085",
+          "similarity": 0.417
+        }
+      ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",

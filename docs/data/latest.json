@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T00:13:06.005103+09:00",
+  "generated_at": "2026-12-16T18:25:02.782825+09:00",
   "last_success_at": null,
   "data_status": "partial",
   "sources": [
@@ -9,14 +9,14 @@
       "name": "경기도 장애인 특별공급",
       "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=504&menuId=1878",
       "status": "partial",
-      "checked_at": "2026-12-16T00:11:05.552022+09:00",
+      "checked_at": "2026-12-16T18:23:30.010388+09:00",
       "last_success_at": null,
       "error_code": "notice_budget_exhausted",
       "message": "notice_budget_exhausted",
-      "records_count": 2,
+      "records_count": 3,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-15T15:12:18.985928+00:00",
-      "collection_responses": 3,
+      "last_collected_at": "2026-12-16T09:24:37.429931+00:00",
+      "collection_responses": 4,
       "collection_cached_responses": 0,
       "collection_errors": 0
     },
@@ -25,15 +25,15 @@
       "name": "청약홈 분양정보",
       "url": "https://www.data.go.kr/data/15098547/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-16T00:12:26.008889+09:00",
+      "checked_at": "2026-12-16T18:24:50.950225+09:00",
       "last_success_at": null,
       "error_code": "official_announcement_round_unverified",
       "message": "official_announcement_round_unverified",
       "records_count": 0,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-15T15:13:05.964841+00:00",
-      "collection_responses": 29,
-      "collection_cached_responses": 0,
+      "last_collected_at": "2026-12-16T09:24:58.953317+00:00",
+      "collection_responses": 4,
+      "collection_cached_responses": 28,
       "collection_errors": 0
     },
     {
@@ -41,7 +41,7 @@
       "name": "국토교통부 실거래가",
       "url": "https://www.data.go.kr/data/15126468/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-16T00:12:26.008889+09:00",
+      "checked_at": "2026-12-16T18:24:50.950225+09:00",
       "last_success_at": null,
       "error_code": null,
       "message": null,
@@ -57,7 +57,7 @@
       "name": "카카오 주소 좌표",
       "url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "status": "partial",
-      "checked_at": "2026-12-16T00:12:26.008889+09:00",
+      "checked_at": "2026-12-16T18:24:50.950225+09:00",
       "last_success_at": null,
       "error_code": "coordinates_not_fully_verified",
       "message": "coordinates_not_fully_verified",
@@ -77,7 +77,7 @@
       "region": "평택시",
       "district": null,
       "housing_type": "unknown",
-      "status": "upcoming",
+      "status": "open",
       "apply_start_at": "2026-12-16T09:00:00+09:00",
       "apply_end_at": "2026-12-21T18:00:00+09:00",
       "deadline_note": null,
@@ -158,7 +158,7 @@
       "deadline_note": null,
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281647262",
       "notice_updated_at": "2026-12-14",
-      "updated_at": "2026-12-14T18:16:42.832407+09:00",
+      "updated_at": "2026-12-16T18:23:30.010388+09:00",
       "eligibility": {
         "yongin_status": "eligible",
         "disability_scope": "both",
@@ -395,7 +395,7 @@
       "deadline_note": null,
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=280911590",
       "notice_updated_at": "2026-12-10",
-      "updated_at": "2026-12-14T18:16:42.832407+09:00",
+      "updated_at": "2026-12-16T18:23:30.010388+09:00",
       "eligibility": {
         "yongin_status": "eligible",
         "disability_scope": "both",
@@ -946,14 +946,14 @@
       "address": "인천광역시 연수구 송도동 544",
       "region": "인천광역시",
       "district": "연수구",
-      "housing_type": "private_apt",
+      "housing_type": "unknown",
       "status": "unknown",
       "apply_start_at": null,
       "apply_end_at": null,
       "deadline_note": null,
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198680",
       "notice_updated_at": "2026-12-02",
-      "updated_at": "2026-12-13T17:56:45.183020+09:00",
+      "updated_at": "2026-12-16T18:23:30.010388+09:00",
       "eligibility": {
         "yongin_status": "eligible",
         "disability_scope": "both",
@@ -968,7 +968,7 @@
       "units": [
         {
           "type_id": "84A",
-          "area_sqm": 84.889,
+          "area_sqm": null,
           "allocation_count": 2,
           "sale_price_krw": null,
           "sale_price_basis": "unknown",
@@ -979,12 +979,12 @@
           "comparables_count": 0,
           "confidence": "unavailable",
           "analysis_reason": "official_announcement_round_unverified",
-          "analysis_policy_version": "2026-10-18-user-1",
+          "analysis_policy_version": null,
           "comparables": []
         },
         {
           "type_id": "84C",
-          "area_sqm": 84.8052,
+          "area_sqm": null,
           "allocation_count": 1,
           "sale_price_krw": null,
           "sale_price_basis": "unknown",
@@ -995,12 +995,12 @@
           "comparables_count": 0,
           "confidence": "unavailable",
           "analysis_reason": "official_announcement_round_unverified",
-          "analysis_policy_version": "2026-10-18-user-1",
+          "analysis_policy_version": null,
           "comparables": []
         },
         {
           "type_id": "84D",
-          "area_sqm": 84.8959,
+          "area_sqm": null,
           "allocation_count": 2,
           "sale_price_krw": null,
           "sale_price_basis": "unknown",
@@ -1011,12 +1011,12 @@
           "comparables_count": 0,
           "confidence": "unavailable",
           "analysis_reason": "official_announcement_round_unverified",
-          "analysis_policy_version": "2026-10-18-user-1",
+          "analysis_policy_version": null,
           "comparables": []
         },
         {
           "type_id": "84E",
-          "area_sqm": 84.804,
+          "area_sqm": null,
           "allocation_count": 1,
           "sale_price_krw": null,
           "sale_price_basis": "unknown",
@@ -1027,7 +1027,7 @@
           "comparables_count": 0,
           "confidence": "unavailable",
           "analysis_reason": "official_announcement_round_unverified",
-          "analysis_policy_version": "2026-10-18-user-1",
+          "analysis_policy_version": null,
           "comparables": []
         }
       ],
@@ -1203,7 +1203,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_block_mismatch"
       ]
     },
     {
@@ -2043,7 +2043,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2233,7 +2233,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2308,7 +2308,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2744,7 +2744,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3018,7 +3018,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3363,7 +3363,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3470,7 +3470,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -3577,7 +3577,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3668,7 +3668,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3899,7 +3899,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3990,7 +3990,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -4211,7 +4211,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -4302,7 +4302,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -4876,7 +4876,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -4967,7 +4967,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
