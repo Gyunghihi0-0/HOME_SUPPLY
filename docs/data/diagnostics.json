@@ -1,22 +1,22 @@
 {
-  "observed_at": "2026-12-18T09:04:13.750511+09:00",
-  "catalog_cutoff": "2025-12-18",
-  "catalog_records": 375,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/50188595390",
+  "observed_at": "2026-12-19T09:01:51.440467+09:00",
+  "catalog_cutoff": "2025-12-19",
+  "catalog_records": 382,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/50414612552",
   "metrics": {
     "notices": 56,
     "project_records": 60,
     "matched_projects": 31,
     "units": 196,
-    "priced_units": 60,
+    "priced_units": 79,
     "exact_area_units": 138,
-    "coordinate_projects": 7,
-    "verified_trade_records": 316,
-    "gap_units": 11
+    "coordinate_projects": 11,
+    "verified_trade_records": 334,
+    "gap_units": 30
   },
   "classification_counts": {
-    "실제 연결 성공": 30,
-    "공식 정보가 아직 없음": 14,
+    "실제 연결 성공": 32,
+    "공식 정보가 아직 없음": 12,
     "추가 개발 필요": 16
   },
   "limitations": [
@@ -25,9 +25,9 @@
   ],
   "records": [
     {
-      "id": "gg_278954518_p2026000640_2026000640",
+      "id": "gg_278954518_p2026000646_2026000646",
       "notice_id": "gg_278954518",
-      "name": "힐스테이트 고덕엘리스트 A31BL",
+      "name": "힐스테이트 고덕엘리스트 A35BL",
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=282384360",
       "stages": {
         "notice": "verified",
@@ -39,7 +39,7 @@
       "units": [
         {
           "type": "084.9700A",
-          "price": 571460000,
+          "price": 579360000,
           "exclusive_area": 84.97,
           "allocation": null,
           "gap": null,
@@ -48,7 +48,7 @@
         },
         {
           "type": "084.9700B",
-          "price": 565780000,
+          "price": 572610000,
           "exclusive_area": 84.97,
           "allocation": null,
           "gap": null,
@@ -57,7 +57,7 @@
         },
         {
           "type": "084.9700C",
-          "price": 566570000,
+          "price": 572670000,
           "exclusive_area": 84.97,
           "allocation": null,
           "gap": null,
@@ -67,21 +67,21 @@
       ],
       "review_candidates": [
         {
-          "name": "힐스테이트 고덕엘리스트 A31BL",
-          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-          "manage_no": "2026000640",
-          "similarity": 1.0
-        },
-        {
           "name": "힐스테이트 고덕엘리스트 A35BL",
           "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
           "manage_no": "2026000646",
-          "similarity": 0.938
+          "similarity": 1.0
         },
         {
           "name": "힐스테이트 고덕엘리스트 A34BL",
           "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
           "manage_no": "2026000645",
+          "similarity": 0.938
+        },
+        {
+          "name": "힐스테이트 고덕엘리스트 A31BL",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+          "manage_no": "2026000640",
           "similarity": 0.938
         }
       ],
@@ -161,9 +161,9 @@
       ]
     },
     {
-      "id": "gg_278954518_p2026000646_2026000646",
+      "id": "gg_278954518_p2026000640_2026000640",
       "notice_id": "gg_278954518",
-      "name": "힐스테이트 고덕엘리스트 A35BL",
+      "name": "힐스테이트 고덕엘리스트 A31BL",
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=282384360",
       "stages": {
         "notice": "verified",
@@ -175,7 +175,7 @@
       "units": [
         {
           "type": "084.9700A",
-          "price": 579360000,
+          "price": 571460000,
           "exclusive_area": 84.97,
           "allocation": null,
           "gap": null,
@@ -184,7 +184,7 @@
         },
         {
           "type": "084.9700B",
-          "price": 572610000,
+          "price": 565780000,
           "exclusive_area": 84.97,
           "allocation": null,
           "gap": null,
@@ -193,7 +193,7 @@
         },
         {
           "type": "084.9700C",
-          "price": 572670000,
+          "price": 566570000,
           "exclusive_area": 84.97,
           "allocation": null,
           "gap": null,
@@ -203,21 +203,21 @@
       ],
       "review_candidates": [
         {
+          "name": "힐스테이트 고덕엘리스트 A31BL",
+          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+          "manage_no": "2026000640",
+          "similarity": 1.0
+        },
+        {
           "name": "힐스테이트 고덕엘리스트 A35BL",
           "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
           "manage_no": "2026000646",
-          "similarity": 1.0
+          "similarity": 0.938
         },
         {
           "name": "힐스테이트 고덕엘리스트 A34BL",
           "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
           "manage_no": "2026000645",
-          "similarity": 0.938
-        },
-        {
-          "name": "힐스테이트 고덕엘리스트 A31BL",
-          "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-          "manage_no": "2026000640",
           "similarity": 0.938
         }
       ],
@@ -429,11 +429,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=280911590",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -465,6 +465,12 @@
       ],
       "review_candidates": [
         {
+          "name": "검단 서해그랑블 라비에",
+          "address": "인천광역시 검단구 왕길동 산136번지 일원",
+          "manage_no": "2026000616",
+          "similarity": 1.0
+        },
+        {
           "name": "그랑라크 에일린의 뜰",
           "address": "울산광역시 남구 야음동 350-5번지 일원 ",
           "manage_no": "2026000403",
@@ -475,12 +481,6 @@
           "address": "서울특별시 영등포구 신길동 3590번지 일원",
           "manage_no": "2026000364",
           "similarity": 0.25
-        },
-        {
-          "name": "래미안 엘라비네",
-          "address": "서울특별시 강서구 방화동 608-97번지 일대",
-          "manage_no": "2026000039",
-          "similarity": 0.235
         }
       ],
       "coordinate_verified": false,
@@ -678,11 +678,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279198687",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59A",
@@ -714,6 +714,12 @@
       ],
       "review_candidates": [
         {
+          "name": "수원당수지구 B-3블록 공공분양주택",
+          "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+          "manage_no": "2026000648",
+          "similarity": 1.0
+        },
+        {
           "name": "수원당수지구 A5블록 신혼희망타운(공공분양) 추가 입주자모집",
           "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구내 A5블록",
           "manage_no": "2026820007",
@@ -724,12 +730,6 @@
           "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
           "manage_no": "2026000533",
           "similarity": 0.353
-        },
-        {
-          "name": "남양주왕숙2 A-3블록 공공분양주택(본청약)",
-          "address": "경기도 남양주시 일패동, 이패동 일원 남양주왕숙2 공공주택지구내 A-3블록",
-          "manage_no": "2026000193",
-          "similarity": 0.333
         }
       ],
       "coordinate_verified": false,
@@ -1675,10 +1675,10 @@
           "similarity": 0.462
         },
         {
-          "name": "화정1지구 아르엘",
-          "address": "울산광역시 동구 화정동 12-6번지 일원",
-          "manage_no": "2026000558",
-          "similarity": 0.333
+          "name": "영종에테르자이르네",
+          "address": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
+          "manage_no": "2026000628",
+          "similarity": 0.4
         }
       ],
       "coordinate_verified": false,
@@ -2851,15 +2851,15 @@
           "similarity": 1.0
         },
         {
-          "name": "엘리프 역곡",
-          "address": "경기도 부천시 소사구 괴안동 106-1번지 일원",
-          "manage_no": "2026000187",
+          "name": "엘리프 진주",
+          "address": "경상남도 진주시 판문동 242-1 일원",
+          "manage_no": "2026000641",
           "similarity": 0.429
         },
         {
-          "name": "엘리프 창원",
-          "address": "경상남도 창원시 의창구 창원명곡 공공주택지구 B-1BL",
-          "manage_no": "2026000110",
+          "name": "엘리프 역곡",
+          "address": "경기도 부천시 소사구 괴안동 106-1번지 일원",
+          "manage_no": "2026000187",
           "similarity": 0.429
         }
       ],
@@ -2939,48 +2939,48 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -271700000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -274300000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -270700000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -271300000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84E",
-          "price": null,
+          "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -272700000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3003,14 +3003,16 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3028,21 +3030,21 @@
       "units": [
         {
           "type": "84C",
-          "price": null,
+          "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -269600000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84F",
-          "price": null,
+          "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -272800000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3065,14 +3067,16 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3090,66 +3094,66 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 536000000,
           "exclusive_area": 84.3522,
           "allocation": 5,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -54000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 543000000,
           "exclusive_area": 84.4355,
           "allocation": 3,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -61000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 535000000,
           "exclusive_area": 84.1443,
           "allocation": 4,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -53000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 539000000,
           "exclusive_area": 84.4447,
           "allocation": 2,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -57000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84E",
-          "price": null,
+          "price": 542000000,
           "exclusive_area": 84.5473,
           "allocation": 5,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -60000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84F",
-          "price": null,
+          "price": 546000000,
           "exclusive_area": 84.8194,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -64000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84G",
-          "price": null,
+          "price": 532000000,
           "exclusive_area": 84.3216,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -50000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3172,11 +3176,13 @@
           "similarity": 0.615
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3407,48 +3413,48 @@
       "units": [
         {
           "type": "71",
-          "price": null,
+          "price": 470300000,
           "exclusive_area": 71.8178,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -51300000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84A",
-          "price": null,
+          "price": 557500000,
           "exclusive_area": 84.9592,
           "allocation": 4,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -75500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 557200000,
           "exclusive_area": 84.9767,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -75200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 559700000,
           "exclusive_area": 84.9221,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -77700000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 554500000,
           "exclusive_area": 84.914,
           "allocation": 1,
-          "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "gap": -72500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3471,11 +3477,13 @@
           "similarity": 0.25
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3751,16 +3759,16 @@
           "similarity": 0.471
         },
         {
+          "name": "검단 서해그랑블 라비에",
+          "address": "인천광역시 검단구 왕길동 산136번지 일원",
+          "manage_no": "2026000616",
+          "similarity": 0.4
+        },
+        {
           "name": "더 플래티넘 센트럴포레",
           "address": "경기도 양주시 삼숭동 187-47번지 일원",
           "manage_no": "2026000034",
           "similarity": 0.4
-        },
-        {
-          "name": "센트레빌 아스테리움 거제",
-          "address": "경상남도 거제시 상동동 681-2번지 일원",
-          "manage_no": "2026000331",
-          "similarity": 0.381
         }
       ],
       "coordinate_verified": false,
