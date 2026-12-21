@@ -1,17 +1,17 @@
 {
-  "observed_at": "2026-12-20T08:41:13.091347+09:00",
-  "catalog_cutoff": "2025-12-20",
-  "catalog_records": 382,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/50554824750",
+  "observed_at": "2026-12-21T09:04:23.593612+09:00",
+  "catalog_cutoff": "2025-12-21",
+  "catalog_records": 370,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/50698189986",
   "metrics": {
     "notices": 56,
     "project_records": 60,
-    "matched_projects": 31,
+    "matched_projects": 33,
     "units": 196,
-    "priced_units": 103,
-    "exact_area_units": 141,
-    "coordinate_projects": 14,
-    "verified_trade_records": 346,
+    "priced_units": 109,
+    "exact_area_units": 147,
+    "coordinate_projects": 15,
+    "verified_trade_records": 340,
     "gap_units": 35
   },
   "classification_counts": {
@@ -437,30 +437,30 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 599800000,
+          "exclusive_area": 84.4859,
           "allocation": 3,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84B",
-          "price": null,
-          "exclusive_area": null,
+          "price": 591800000,
+          "exclusive_area": 84.9966,
           "allocation": 3,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84C",
-          "price": null,
-          "exclusive_area": null,
+          "price": 599400000,
+          "exclusive_area": 84.8261,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         }
       ],
       "review_candidates": [
@@ -483,12 +483,14 @@
           "similarity": 0.25
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "district_coverage_sampled",
+        "some_comparison_locations_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -687,30 +689,30 @@
       "units": [
         {
           "type": "59A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 508010000,
+          "exclusive_area": 59.0,
           "allocation": 4,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "74A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 619760000,
+          "exclusive_area": 74.0,
           "allocation": 4,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84A",
-          "price": null,
-          "exclusive_area": null,
+          "price": 725150000,
+          "exclusive_area": 84.0,
           "allocation": 3,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -737,7 +739,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "kakao_exact_address_not_found"
       ]
     },
     {
@@ -906,7 +908,7 @@
           "price": 1267000000,
           "exclusive_area": 75.99,
           "allocation": 1,
-          "gap": 163000000.0,
+          "gap": 165500000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -1202,10 +1204,10 @@
           "similarity": 0.471
         },
         {
-          "name": "행정중심복합도시 5-1L1블록 공공분양주택",
-          "address": "행정중심복합도시 5-1생활권 L1블록(세종특별자치시 합강동 일원)",
-          "manage_no": "2025000625",
-          "similarity": 0.435
+          "name": "남양주진접2지구 B-1블록 공공분양(본청약)",
+          "address": "경기도 남양주시 진접읍 내각리, 연평리 일원 남양주진접2 공공주택지구 내 B-1블록",
+          "manage_no": "2025000644",
+          "similarity": 0.348
         }
       ],
       "coordinate_verified": false,
@@ -2046,10 +2048,10 @@
           "similarity": 0.538
         },
         {
-          "name": "태화강 센트럴 아이파크",
-          "address": "울산광역시 중구 반구동 554-5번지 일원",
-          "manage_no": "2025000610",
-          "similarity": 0.522
+          "name": "야목역 서희스타힐스 그랜드힐",
+          "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
+          "manage_no": "2026000069",
+          "similarity": 0.462
         }
       ],
       "coordinate_verified": false,

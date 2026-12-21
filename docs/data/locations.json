@@ -157,7 +157,7 @@
         "41430"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
+      "checked_at": "2026-12-21T09:04:23.593612+09:00"
     },
     "gg_274086933": {
       "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
@@ -170,7 +170,7 @@
         "41281"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
+      "checked_at": "2026-12-21T09:04:23.593612+09:00"
     },
     "gg_279198680": {
       "address": "인천광역시 연수구 송도동 544",
@@ -185,7 +185,7 @@
         "41390"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-20T08:41:13.091347+09:00"
+      "checked_at": "2026-12-21T09:04:23.593612+09:00"
     },
     "gg_277247811": {
       "address": "성남시 중원구 금광동 4071 번지 일원",
@@ -200,7 +200,7 @@
         "41610"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
+      "checked_at": "2026-12-21T09:04:23.593612+09:00"
     },
     "gg_280911590": {
       "address": "인천광역시 검단구 왕길동 산 136 번지 일원",
@@ -214,20 +214,10 @@
         "41570"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-20T08:41:13.091347+09:00"
+      "checked_at": "2026-12-21T09:04:23.593612+09:00"
     }
   },
   "comparables": {
-    "2643d50af0937ff66a52d9eb": {
-      "location": "41133|중앙동|3001",
-      "apartment_name": "신흥역하늘채랜더스원1단지",
-      "coordinates": [
-        37.438113489979,
-        127.147331370471
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
     "54a377202bd547e7c944849e": {
       "location": "41131|신흥동|6951",
       "apartment_name": "산성역포레스티아",
@@ -1174,66 +1164,6 @@
       "coordinates": [
         37.438113489979,
         127.147331370471
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
-    "96508c62fb84d6f6076e4de9": {
-      "location": "41131|신흥동|6951",
-      "apartment_name": "산성역포레스티아",
-      "coordinates": [
-        37.4530754180382,
-        127.146997243895
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
-    "fcc3f847e204a61c6b171ece": {
-      "location": "41133|중앙동|3001",
-      "apartment_name": "신흥역하늘채랜더스원1단지",
-      "coordinates": [
-        37.438113489979,
-        127.147331370471
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
-    "06d54f3a89ab677052b02a09": {
-      "location": "41131|신흥동|6951",
-      "apartment_name": "산성역포레스티아",
-      "coordinates": [
-        37.4530754180382,
-        127.146997243895
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
-    "26d6f4c1292968c94b66412f": {
-      "location": "41133|중앙동|3001",
-      "apartment_name": "신흥역하늘채랜더스원1단지",
-      "coordinates": [
-        37.438113489979,
-        127.147331370471
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
-    "7484b2c571309c8951a9eaaa": {
-      "location": "41131|신흥동|6961",
-      "apartment_name": "산성역자이푸르지오1단지",
-      "coordinates": [
-        37.4471306595369,
-        127.14675156823
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-17T10:41:22.486656+09:00"
-    },
-    "9b8f861c1ab971a6aa5b6f89": {
-      "location": "41133|금광동|1001",
-      "apartment_name": "e편한세상금빛그랑메종1단지",
-      "coordinates": [
-        37.4436228206576,
-        127.160287980242
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-17T10:41:22.486656+09:00"
@@ -3677,7 +3607,17 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-20T08:41:13.091347+09:00"
+    },
+    "1f7b095eccf5f27d46fc88fd": {
+      "location": "41131|신흥동|6961",
+      "apartment_name": "산성역자이푸르지오1단지",
+      "coordinates": [
+        37.4471306595369,
+        127.14675156823
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-17T10:41:22.486656+09:00"
     }
   },
-  "generated_at": "2026-12-20T08:48:14.482440+09:00"
+  "generated_at": "2026-12-21T09:11:28.816758+09:00"
 }
