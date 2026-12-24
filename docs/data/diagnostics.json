@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-12-23T09:55:52.024412+09:00",
-  "catalog_cutoff": "2025-12-23",
+  "observed_at": "2026-12-24T10:01:02.481699+09:00",
+  "catalog_cutoff": "2025-12-24",
   "catalog_records": 370,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/51212831259",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/51478273313",
   "metrics": {
     "notices": 59,
     "project_records": 63,
     "matched_projects": 33,
     "units": 199,
-    "priced_units": 54,
+    "priced_units": 109,
     "exact_area_units": 144,
-    "coordinate_projects": 4,
-    "verified_trade_records": 137,
-    "gap_units": 3
+    "coordinate_projects": 15,
+    "verified_trade_records": 0,
+    "gap_units": 0
   },
   "classification_counts": {
     "추가 개발 필요": 17,
@@ -584,8 +584,8 @@
           "exclusive_area": 84.4859,
           "allocation": 3,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
@@ -593,8 +593,8 @@
           "exclusive_area": 84.9966,
           "allocation": 3,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
@@ -602,8 +602,8 @@
           "exclusive_area": 84.8261,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -633,7 +633,6 @@
         "attachment_text_extracted",
         "district_coverage_sampled",
         "official_announcement_round_unverified",
-        "some_comparison_locations_unverified",
         "target_build_year_uses_official_planned_move_year"
       ]
     },
@@ -906,8 +905,8 @@
           "exclusive_area": 84.889,
           "allocation": 2,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
@@ -915,8 +914,8 @@
           "exclusive_area": 84.8052,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84D",
@@ -924,8 +923,8 @@
           "exclusive_area": 84.8959,
           "allocation": 2,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84E",
@@ -933,8 +932,8 @@
           "exclusive_area": 84.804,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -1045,26 +1044,26 @@
           "exclusive_area": 59.99,
           "allocation": 1,
           "gap": null,
-          "code": "outlier_review_required",
-          "label": "비교 거래 가격 편차 검토 필요"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "75B",
           "price": 1267000000,
           "exclusive_area": 75.99,
           "allocation": 1,
-          "gap": 163000000,
-          "code": "verified",
-          "label": "실제 연결 성공"
+          "gap": null,
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
           "price": 1403800000,
           "exclusive_area": 84.99,
           "allocation": 1,
-          "gap": 94200000.0,
-          "code": "verified",
-          "label": "실제 연결 성공"
+          "gap": null,
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -1852,9 +1851,9 @@
           "price": 644720000,
           "exclusive_area": 59.8728,
           "allocation": 1,
-          "gap": -144720000.0,
-          "code": "verified",
-          "label": "실제 연결 성공"
+          "gap": null,
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "71",
@@ -1862,8 +1861,8 @@
           "exclusive_area": 71.9348,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84",
@@ -1871,8 +1870,8 @@
           "exclusive_area": 84.9614,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -1920,12 +1919,12 @@
       "units": [
         {
           "type": "59A",
-          "price": null,
+          "price": 725000000,
           "exclusive_area": 59.9942,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -1948,12 +1947,14 @@
           "similarity": 0.471
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -2021,7 +2022,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2098,21 +2099,21 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 691000000,
           "exclusive_area": 84.9904,
           "allocation": 9,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 691000000,
           "exclusive_area": 84.9732,
           "allocation": 4,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -2135,12 +2136,14 @@
           "similarity": 0.308
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -2199,7 +2202,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2302,12 +2305,12 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 1827000000,
           "exclusive_area": 84.9409,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -2335,6 +2338,7 @@
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "kakao_exact_address_not_found",
         "official_announcement_round_unverified"
       ]
     },
@@ -2412,7 +2416,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2480,7 +2484,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -2548,7 +2552,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2607,7 +2611,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2625,39 +2629,39 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -2680,11 +2684,13 @@
           "similarity": 0.444
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -2752,7 +2758,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2811,7 +2817,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -2829,30 +2835,30 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 591300000,
           "exclusive_area": 84.9343,
           "allocation": 6,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 591300000,
           "exclusive_area": 84.9075,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 578900000,
           "exclusive_area": 84.8505,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -2948,7 +2954,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3007,7 +3013,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -3025,12 +3031,12 @@
       "units": [
         {
           "type": "74",
-          "price": null,
+          "price": 771100000,
           "exclusive_area": 74.9857,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3053,12 +3059,14 @@
           "similarity": 0.435
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3076,48 +3084,48 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84E",
-          "price": null,
+          "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3140,14 +3148,16 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3165,21 +3175,21 @@
       "units": [
         {
           "type": "84C",
-          "price": null,
+          "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84F",
-          "price": null,
+          "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3202,14 +3212,16 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3227,66 +3239,66 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 536000000,
           "exclusive_area": 84.3522,
           "allocation": 5,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 543000000,
           "exclusive_area": 84.4355,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 535000000,
           "exclusive_area": 84.1443,
           "allocation": 4,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 539000000,
           "exclusive_area": 84.4447,
           "allocation": 2,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84E",
-          "price": null,
+          "price": 542000000,
           "exclusive_area": 84.5473,
           "allocation": 5,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84F",
-          "price": null,
+          "price": 546000000,
           "exclusive_area": 84.8194,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84G",
-          "price": null,
+          "price": 532000000,
           "exclusive_area": 84.3216,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3309,11 +3321,13 @@
           "similarity": 0.615
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3372,7 +3386,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -3431,7 +3445,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -3544,48 +3558,48 @@
       "units": [
         {
           "type": "71",
-          "price": null,
+          "price": 470300000,
           "exclusive_area": 71.8178,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84A",
-          "price": null,
+          "price": 557500000,
           "exclusive_area": 84.9592,
           "allocation": 4,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 557200000,
           "exclusive_area": 84.9767,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 559700000,
           "exclusive_area": 84.9221,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 554500000,
           "exclusive_area": 84.914,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3608,11 +3622,13 @@
           "similarity": 0.25
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3630,30 +3646,30 @@
       "units": [
         {
           "type": "74",
-          "price": null,
+          "price": 614000000,
           "exclusive_area": 74.9845,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84A",
-          "price": null,
+          "price": 748000000,
           "exclusive_area": 84.9947,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 746000000,
           "exclusive_area": 84.8542,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3676,12 +3692,14 @@
           "similarity": 0.737
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3699,39 +3717,39 @@
       "units": [
         {
           "type": "84A",
-          "price": null,
+          "price": 898000000,
           "exclusive_area": 84.7459,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 893000000,
           "exclusive_area": 84.8508,
           "allocation": 2,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 893000000,
           "exclusive_area": 84.6391,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 893000000,
           "exclusive_area": 84.9663,
           "allocation": 2,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -3754,12 +3772,14 @@
           "similarity": 0.348
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -4017,30 +4037,30 @@
       "units": [
         {
           "type": "59A",
-          "price": null,
+          "price": 537360000,
           "exclusive_area": 59.84,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "59E",
-          "price": null,
+          "price": 504740000,
           "exclusive_area": 59.72,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "74",
-          "price": null,
+          "price": 646490000,
           "exclusive_area": 74.93,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -4067,6 +4087,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
+        "kakao_exact_address_not_found",
         "official_announcement_round_unverified"
       ]
     },
@@ -4134,21 +4155,21 @@
       "units": [
         {
           "type": "084.0000A",
-          "price": null,
+          "price": 566170000,
           "exclusive_area": 84.0,
           "allocation": null,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "084.0000B",
-          "price": null,
+          "price": 559730000,
           "exclusive_area": 84.0,
           "allocation": null,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -4194,30 +4215,30 @@
       "units": [
         {
           "type": "084.0000A",
-          "price": null,
+          "price": 584200000,
           "exclusive_area": 84.0,
           "allocation": null,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "084.0000B",
-          "price": null,
+          "price": 577550000,
           "exclusive_area": 84.0,
           "allocation": null,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "084.9500C",
-          "price": null,
+          "price": 574400000,
           "exclusive_area": 84.95,
           "allocation": null,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -4263,30 +4284,30 @@
       "units": [
         {
           "type": "66A",
-          "price": null,
+          "price": 2163000000,
           "exclusive_area": 66.0,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 2958000000,
           "exclusive_area": 84.0,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         },
         {
           "type": "84G",
-          "price": null,
+          "price": 2920000000,
           "exclusive_area": 84.64,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "trade_source_failed",
+          "label": "trade_source_failed"
         }
       ],
       "review_candidates": [
@@ -4309,12 +4330,14 @@
           "similarity": 0.5
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -4332,57 +4355,57 @@
       "units": [
         {
           "type": "50A",
-          "price": null,
+          "price": 556000000,
           "exclusive_area": 50.26,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "59A",
-          "price": null,
+          "price": 746000000,
           "exclusive_area": 59.95,
           "allocation": 3,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "59B",
-          "price": null,
+          "price": 780000000,
           "exclusive_area": 59.99,
           "allocation": 4,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "59C",
-          "price": null,
+          "price": 734000000,
           "exclusive_area": 59.93,
           "allocation": 2,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "75A",
-          "price": null,
+          "price": 910000000,
           "exclusive_area": 75.56,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 1032000000,
           "exclusive_area": 84.98,
           "allocation": 1,
           "gap": null,
-          "code": "official_announcement_round_unverified",
-          "label": "기존 사업번호·현재 모집차수 연결 근거 미확인"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -4409,6 +4432,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
+        "kakao_exact_address_not_found",
         "official_announcement_round_unverified"
       ]
     }
