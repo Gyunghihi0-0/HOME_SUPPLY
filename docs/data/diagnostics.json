@@ -1,29 +1,105 @@
 {
-  "observed_at": "2026-12-24T10:01:02.481699+09:00",
-  "catalog_cutoff": "2025-12-24",
-  "catalog_records": 370,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/51478273313",
+  "observed_at": "2026-12-25T10:00:01.176348+09:00",
+  "catalog_cutoff": "2025-12-25",
+  "catalog_records": 373,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/51697908110",
   "metrics": {
     "notices": 59,
     "project_records": 63,
-    "matched_projects": 33,
+    "matched_projects": 34,
     "units": 199,
-    "priced_units": 109,
+    "priced_units": 113,
     "exact_area_units": 144,
     "coordinate_projects": 15,
-    "verified_trade_records": 0,
-    "gap_units": 0
+    "verified_trade_records": 138,
+    "gap_units": 3
   },
   "classification_counts": {
+    "실제 연결 성공": 33,
     "추가 개발 필요": 17,
-    "공식 정보가 아직 없음": 14,
-    "실제 연결 성공": 32
+    "공식 정보가 아직 없음": 13
   },
   "limitations": [
     "API 조회 기간 내 부재는 정식 공고 미발표를 확정하지 않음",
     "이름 유사도 후보는 자동 확정에 사용하지 않음"
   ],
   "records": [
+    {
+      "id": "gg_272390416",
+      "notice_id": "gg_272390416",
+      "name": "디에이치 반포124",
+      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=283860810",
+      "stages": {
+        "notice": "verified",
+        "project": "verified"
+      },
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
+      "units": [
+        {
+          "type": "59A",
+          "price": 2447600000,
+          "exclusive_area": 59.98,
+          "allocation": 1,
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
+        },
+        {
+          "type": "59B",
+          "price": 2457800000,
+          "exclusive_area": 59.99,
+          "allocation": 1,
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
+        },
+        {
+          "type": "84A",
+          "price": 3467900000,
+          "exclusive_area": 84.98,
+          "allocation": 3,
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
+        },
+        {
+          "type": "84B",
+          "price": 3477100000,
+          "exclusive_area": 84.99,
+          "allocation": 5,
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
+        }
+      ],
+      "review_candidates": [
+        {
+          "name": "디에이치 반포124",
+          "address": "서울특별시 서초구 반포동 810번지 일대",
+          "manage_no": "2026000608",
+          "similarity": 1.0
+        },
+        {
+          "name": "오티에르 반포",
+          "address": "서울특별시 서초구 잠원동 59-10번지 외 3필지",
+          "manage_no": "2026000058",
+          "similarity": 0.4
+        },
+        {
+          "name": "연수 월드메르디앙 어반포레",
+          "address": "인천광역시 연수구 동춘동 1152번지 일원",
+          "manage_no": "2026000035",
+          "similarity": 0.286
+        }
+      ],
+      "coordinate_verified": false,
+      "collection_issues": [
+        "attachment_text_extracted",
+        "kakao_exact_address_not_found"
+      ]
+    },
     {
       "id": "gg_283368064",
       "notice_id": "gg_283368064",
@@ -165,81 +241,6 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
-      ]
-    },
-    {
-      "id": "gg_272390416",
-      "notice_id": "gg_272390416",
-      "name": "디에이치 반포124",
-      "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=283121926",
-      "stages": {
-        "notice": "verified",
-        "project": "official_project_not_in_catalog"
-      },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
-      "units": [
-        {
-          "type": "59A",
-          "price": null,
-          "exclusive_area": 59.98,
-          "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "59B",
-          "price": null,
-          "exclusive_area": 59.99,
-          "allocation": 1,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84A",
-          "price": null,
-          "exclusive_area": 84.98,
-          "allocation": 3,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        },
-        {
-          "type": "84B",
-          "price": null,
-          "exclusive_area": 84.99,
-          "allocation": 5,
-          "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
-        }
-      ],
-      "review_candidates": [
-        {
-          "name": "오티에르 반포",
-          "address": "서울특별시 서초구 잠원동 59-10번지 외 3필지",
-          "manage_no": "2026000058",
-          "similarity": 0.4
-        },
-        {
-          "name": "연수 월드메르디앙 어반포레",
-          "address": "인천광역시 연수구 동춘동 1152번지 일원",
-          "manage_no": "2026000035",
-          "similarity": 0.286
-        },
-        {
-          "name": "천안 아이파크 시티 1단지(2회차)",
-          "address": "충청남도 천안시 서북구 성성동 34-4번지 일원",
-          "manage_no": "2026000300",
-          "similarity": 0.261
-        }
-      ],
-      "coordinate_verified": false,
-      "collection_issues": [
         "official_project_not_in_catalog"
       ]
     },
@@ -584,8 +585,8 @@
           "exclusive_area": 84.4859,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84B",
@@ -593,8 +594,8 @@
           "exclusive_area": 84.9966,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84C",
@@ -602,8 +603,8 @@
           "exclusive_area": 84.8261,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         }
       ],
       "review_candidates": [
@@ -633,6 +634,7 @@
         "attachment_text_extracted",
         "district_coverage_sampled",
         "official_announcement_round_unverified",
+        "some_comparison_locations_unverified",
         "target_build_year_uses_official_planned_move_year"
       ]
     },
@@ -905,8 +907,8 @@
           "exclusive_area": 84.889,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84C",
@@ -914,8 +916,8 @@
           "exclusive_area": 84.8052,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84D",
@@ -923,8 +925,8 @@
           "exclusive_area": 84.8959,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84E",
@@ -932,8 +934,8 @@
           "exclusive_area": 84.804,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         }
       ],
       "review_candidates": [
@@ -1044,26 +1046,26 @@
           "exclusive_area": 59.99,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "75B",
           "price": 1267000000,
           "exclusive_area": 75.99,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": 161500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 1403800000,
           "exclusive_area": 84.99,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": 94200000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -1851,9 +1853,9 @@
           "price": 644720000,
           "exclusive_area": 59.8728,
           "allocation": 1,
-          "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "gap": -144720000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "71",
@@ -1861,8 +1863,8 @@
           "exclusive_area": 71.9348,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84",
@@ -1870,8 +1872,8 @@
           "exclusive_area": 84.9614,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         }
       ],
       "review_candidates": [
@@ -2272,16 +2274,16 @@
           "similarity": 0.727
         },
         {
+          "name": "천안역 파크드림 리센트",
+          "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+          "manage_no": "2026000534",
+          "similarity": 0.348
+        },
+        {
           "name": "온천장 하늘채 엘리시움",
           "address": "부산광역시 동래구 온천동 147-52 일원",
           "manage_no": "2026000101",
           "similarity": 0.348
-        },
-        {
-          "name": "더샵 트리센트",
-          "address": "부산광역시 남구 문현동 334번지 일원",
-          "manage_no": "2026000318",
-          "similarity": 0.316
         }
       ],
       "coordinate_verified": false,
