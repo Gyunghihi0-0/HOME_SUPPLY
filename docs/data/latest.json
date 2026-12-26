@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T10:07:03.204870+09:00",
+  "generated_at": "2026-12-26T09:48:19.218489+09:00",
   "last_success_at": null,
-  "data_status": "partial",
+  "data_status": "stale",
   "sources": [
     {
       "id": "gg",
       "name": "경기도 장애인 특별공급",
       "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=504&menuId=1878",
-      "status": "partial",
-      "checked_at": "2026-12-25T09:58:40.590791+09:00",
+      "status": "error",
+      "checked_at": "2026-12-26T09:46:15.493155+09:00",
       "last_success_at": null,
-      "error_code": "notice_budget_exhausted",
-      "message": "notice_budget_exhausted",
-      "records_count": 4,
-      "collection_status": "ok",
+      "error_code": "notice_stage_process_failed",
+      "message": "공고 갱신 미완료 · 마지막 체크포인트와 기존 자료 보존",
+      "records_count": 0,
+      "collection_status": "error",
       "last_collected_at": "2026-12-25T00:59:41.986584+00:00",
-      "collection_responses": 5,
+      "collection_responses": 0,
       "collection_cached_responses": 0,
-      "collection_errors": 0
+      "collection_errors": 1
     },
     {
       "id": "applyhome",
       "name": "청약홈 분양정보",
       "url": "https://www.data.go.kr/data/15098547/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-25T10:00:01.176348+09:00",
+      "checked_at": "2026-12-26T09:46:15.697775+09:00",
       "last_success_at": null,
-      "error_code": "analysis_batch_deferred",
-      "message": "분석 예산 내 완료분 저장 · 미완료 단지는 다음 실행에서 계속",
-      "records_count": 17,
+      "error_code": "official_project_address_mismatch",
+      "message": "official_project_address_mismatch",
+      "records_count": 33,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-25T01:06:38.309864+00:00",
-      "collection_responses": 38,
-      "collection_cached_responses": 16,
+      "last_collected_at": "2026-12-26T00:48:18.679048+00:00",
+      "collection_responses": 71,
+      "collection_cached_responses": 33,
       "collection_errors": 0
     },
     {
@@ -41,14 +41,14 @@
       "name": "국토교통부 실거래가",
       "url": "https://www.data.go.kr/data/15126468/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-25T10:00:01.176348+09:00",
+      "checked_at": "2026-12-26T09:46:15.697775+09:00",
       "last_success_at": null,
-      "error_code": "analysis_batch_deferred",
-      "message": "분석 예산 내 완료분 저장 · 미완료 단지는 다음 실행에서 계속",
-      "records_count": 36780,
-      "collection_status": "ok",
+      "error_code": "verified_target_location_required",
+      "message": "verified_target_location_required",
+      "records_count": 0,
+      "collection_status": "not_checked",
       "last_collected_at": "2026-12-25T01:07:00.886719+00:00",
-      "collection_responses": 123,
+      "collection_responses": 0,
       "collection_cached_responses": 0,
       "collection_errors": 0
     },
@@ -56,17 +56,17 @@
       "id": "kakao",
       "name": "카카오 주소 좌표",
       "url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "status": "partial",
-      "checked_at": "2026-12-25T10:00:01.176348+09:00",
+      "status": "error",
+      "checked_at": "2026-12-26T09:46:15.697775+09:00",
       "last_success_at": null,
-      "error_code": "kakao_exact_address_not_found",
-      "message": "kakao_exact_address_not_found",
+      "error_code": "kakao_network_error",
+      "message": "kakao_network_error",
       "records_count": 15,
-      "collection_status": "ok",
+      "collection_status": "error",
       "last_collected_at": "2026-12-25T01:06:50.121227+00:00",
-      "collection_responses": 222,
+      "collection_responses": 0,
       "collection_cached_responses": 0,
-      "collection_errors": 0
+      "collection_errors": 24
     }
   ],
   "listings": [
@@ -211,7 +211,7 @@
       "location_verified": false,
       "collection_issues": [
         "attachment_text_extracted",
-        "kakao_exact_address_not_found"
+        "kakao_network_error"
       ]
     },
     {
@@ -954,7 +954,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 1건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -970,7 +970,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 1건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -986,7 +986,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 1건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -1016,15 +1016,13 @@
       ],
       "housing_manage_no": "2026000616",
       "pblanc_no": "2026000616",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "some_comparison_locations_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -1475,7 +1473,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -1517,7 +1515,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 0건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -1533,7 +1531,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 0건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -1549,7 +1547,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 0건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -1565,7 +1563,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 0건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -1595,13 +1593,12 @@
       ],
       "housing_manage_no": "2026000574",
       "pblanc_no": "2026000574",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -1692,7 +1689,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -1734,7 +1731,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "outlier_review_required",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -1745,1191 +1742,14 @@
           "sale_price_krw": 1267000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 1428500000.0,
-          "estimated_gap_krw": 161500000.0,
-          "gap_rate_pct": 12.75,
-          "comparables_count": 98,
-          "confidence": "low",
-          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": [
-            {
-              "id": "93e209ab03d3598f5fa6e435",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.88,
-              "trade_date": "2026-06-27",
-              "price_krw": 1347000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "b28b52f490f2c3e4b337300d",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-06-27",
-              "price_krw": 1490000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3ae49640120888eb77e56ddd",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-03",
-              "price_krw": 1510000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "31f74c18768185e9025c6d24",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-04",
-              "price_krw": 1550000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "6b5d82353759b32e45b921bc",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-04",
-              "price_krw": 1395000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "c6821fd024f0579a8662dcab",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.7,
-              "trade_date": "2026-07-04",
-              "price_krw": 1175000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3686cfecf3f252b7f6622dd8",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-05",
-              "price_krw": 1600000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "538e157388d6cfcfb9d95ee3",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-06",
-              "price_krw": 1390000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "8ccbe8f34158e01446989e23",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-06",
-              "price_krw": 1420000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3daf0cb87ceecdfc9294eedd",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-07",
-              "price_krw": 1495000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "f75587a50f6c00e2280c622e",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-07",
-              "price_krw": 1520000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0fb3dce001798c726325b15d",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-08",
-              "price_krw": 1415000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "a1764ef76f2951f977e82c36",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-08",
-              "price_krw": 1420000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "dd198a33fb113a1009d68d08",
-              "apartment_name": "한양수자인성남마크뷰",
-              "location": "41133|금광동|2600",
-              "area_sqm": 74.9297,
-              "trade_date": "2026-07-08",
-              "price_krw": 965000000,
-              "build_year": 2021,
-              "distance_m": 1063.6,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "b2b3b40a78b1dfcb6700e195",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.88,
-              "trade_date": "2026-07-09",
-              "price_krw": 1300000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e2d343eeb0cf79115bc6fc2a",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-09",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "33da0b7074b1b1f79c2acc8a",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-10",
-              "price_krw": 1480000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "9cee0377bd99bfb7b77ceaf7",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.95,
-              "trade_date": "2026-07-10",
-              "price_krw": 1330000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "6f499869588cbcf9bd11ae74",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-11",
-              "price_krw": 1460000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "4b0b126e95661a03c1b6a25f",
-              "apartment_name": "e편한세상금빛그랑메종2단지",
-              "location": "41133|금광동|1003",
-              "area_sqm": 74.62,
-              "trade_date": "2026-07-14",
-              "price_krw": 1100000000,
-              "build_year": 2023,
-              "distance_m": 851.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "f486f02fa87876d46f53ecb5",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-15",
-              "price_krw": 1500000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "9f8368a926aa51507cb8f30b",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-17",
-              "price_krw": 1440000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "93a03861a5eda2d5efe83b9a",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-18",
-              "price_krw": 1500000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e02b0a67fffd851a0ceec4f9",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-18",
-              "price_krw": 1545000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "9268c3b3bd2b8224fe48d4bf",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-20",
-              "price_krw": 1460000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "33c5b396819f526b948fa82b",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-21",
-              "price_krw": 1390000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "6573581f5a4a048adf64cfc5",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-07-21",
-              "price_krw": 1577500000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "60fff6525f845e298aca177a",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-22",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "7fbd050e308554413e79ac33",
-              "apartment_name": "e편한세상금빛그랑메종3단지",
-              "location": "41133|금광동|1008",
-              "area_sqm": 74.62,
-              "trade_date": "2026-07-22",
-              "price_krw": 1155000000,
-              "build_year": 2023,
-              "distance_m": 843.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "62a887c868c7a4ca1adaaba5",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-23",
-              "price_krw": 1430000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "bf1d1a7c96163e8ce6901d88",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-24",
-              "price_krw": 1420000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "eb8bf162292e10cd9a21ad00",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-26",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "29ca63a090a87102b0aa2491",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-27",
-              "price_krw": 1420000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "a2138ffac5313673a6919a4f",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-27",
-              "price_krw": 1370000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "b4abf52e7e6ee06cdebdbe07",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-27",
-              "price_krw": 1405000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "320b3c19f8d412efc84f915e",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-07-30",
-              "price_krw": 1500000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e7517b83bdff59befb667614",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-07-31",
-              "price_krw": 1445000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "14717855e28ce88ecad0c27f",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.96,
-              "trade_date": "2026-08-01",
-              "price_krw": 1390000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "1fcb4474e77b394352938dd5",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.62,
-              "trade_date": "2026-08-04",
-              "price_krw": 1110000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "4ec5896173e8709777c730ae",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-08-04",
-              "price_krw": 1480000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0b0947647bc323ba0c9b77fa",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-08-10",
-              "price_krw": 1610000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "b038084cc5243b3b39de745c",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-08-12",
-              "price_krw": 1600000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "2406ae9c43be8d9ebb376f24",
-              "apartment_name": "e편한세상금빛그랑메종3단지",
-              "location": "41133|금광동|1008",
-              "area_sqm": 74.62,
-              "trade_date": "2026-08-14",
-              "price_krw": 1150000000,
-              "build_year": 2023,
-              "distance_m": 843.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "ce66c582aaa1637a6f44d688",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.62,
-              "trade_date": "2026-08-14",
-              "price_krw": 1190000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e617fb5dc1434dca77187bd8",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-08-15",
-              "price_krw": 1600000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "60e62b7e5d3adb2b49fef2fd",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-08-17",
-              "price_krw": 1450000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "686f7ac89ac8ec58c2a95a23",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.95,
-              "trade_date": "2026-08-22",
-              "price_krw": 1350000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "97b18784f23d796ba2daa541",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.62,
-              "trade_date": "2026-08-26",
-              "price_krw": 1380000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0a63ec2609569acfa806a47c",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-08-29",
-              "price_krw": 1555000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "4e4f6e7a5534756b47f828be",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.88,
-              "trade_date": "2026-08-29",
-              "price_krw": 1350000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "98d6bffdc359b2842bb755b1",
-              "apartment_name": "e편한세상금빛그랑메종2단지",
-              "location": "41133|금광동|1003",
-              "area_sqm": 74.62,
-              "trade_date": "2026-08-29",
-              "price_krw": 1177000000,
-              "build_year": 2023,
-              "distance_m": 851.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "f707fea3bcf8a207400350cb",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.7,
-              "trade_date": "2026-09-04",
-              "price_krw": 1250000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "1141cf1ddf0eabd2025eaabc",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-09-07",
-              "price_krw": 1565000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "586ad8cf2e4bcc76d63c4b70",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-09-12",
-              "price_krw": 1400000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "2a7ffd9b16ce54d917380d90",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-09-17",
-              "price_krw": 1460000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "c938750abc7c64a38dfb769e",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-09-23",
-              "price_krw": 1430000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "2b67357eb26b36884469df97",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-09-29",
-              "price_krw": 1600000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "44f57d24ce5b0c8f07e24678",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-10-02",
-              "price_krw": 1380000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e34f86a39f381a9706d5e0d2",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.7,
-              "trade_date": "2026-10-03",
-              "price_krw": 1210000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "202f96dca007fc2f7f07a805",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.62,
-              "trade_date": "2026-10-05",
-              "price_krw": 1200000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "cfb1b1fcfc63e52f02bcdf37",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-10-06",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "d8745fb75f9438fb0efa9678",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-10-06",
-              "price_krw": 1540000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "08c4cd644dc0efc452e15534",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.97,
-              "trade_date": "2026-10-07",
-              "price_krw": 1490000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "d8837e5bcd185acb3d6ed425",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-10-08",
-              "price_krw": 1520000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "d32b8cfbc306f82366002d74",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-10-09",
-              "price_krw": 1435000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "fcdc5dfdc95225144878da3c",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-10-09",
-              "price_krw": 1405000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "bc40a2355783ddc57c561556",
-              "apartment_name": "e편한세상금빛그랑메종3단지",
-              "location": "41133|금광동|1008",
-              "area_sqm": 74.62,
-              "trade_date": "2026-10-16",
-              "price_krw": 1160000000,
-              "build_year": 2023,
-              "distance_m": 843.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "69a1f4380eba1fc73c248900",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-10-18",
-              "price_krw": 1450000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e88de868f95962e98c38dfab",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-10-21",
-              "price_krw": 1450000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3ae7916353a690dd2dc0cd5b",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-10-24",
-              "price_krw": 1590000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "390617d655c96cdd0816aa1b",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.62,
-              "trade_date": "2026-10-28",
-              "price_krw": 1160000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "62167edac73c250cfcd2f393",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-10-28",
-              "price_krw": 1410000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "094ffe1d3322c0f8303c3e55",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-10-30",
-              "price_krw": 1450000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "baba7c38862105ea78337730",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-10-30",
-              "price_krw": 1555000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "35a130a4349deec828ac2d43",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.99,
-              "trade_date": "2026-10-31",
-              "price_krw": 1415000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0814afa2ef6c2ce96907df46",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.88,
-              "trade_date": "2026-11-02",
-              "price_krw": 1360000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3a8c357c95f7fc76d2551aaa",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-06",
-              "price_krw": 1460000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "1771345d35c54e4ec99cbcb7",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.96,
-              "trade_date": "2026-11-07",
-              "price_krw": 1440000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3cd8d95cb9b3fb2b76afcbe7",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-11-12",
-              "price_krw": 1427000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "026740461bcd7df10773350b",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-13",
-              "price_krw": 1400000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "137ba436b992ab0c0b5ad54b",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-11-13",
-              "price_krw": 1580000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3c9af9ede25973755ab60fef",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-13",
-              "price_krw": 1447000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "bc0054cf3767b7468905bfab",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.96,
-              "trade_date": "2026-11-13",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "bb342709fe24053a1e0acc93",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-14",
-              "price_krw": 1440000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "8b8fe3750ca96dea11bc2dce",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-17",
-              "price_krw": 1450000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "10860a11b4671f433ef85108",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-18",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "1a898d73632462480e234f57",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-11-20",
-              "price_krw": 1595000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "685f296efdd430cae8eea24c",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.95,
-              "trade_date": "2026-11-20",
-              "price_krw": 1347000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "1f7b095eccf5f27d46fc88fd",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.99,
-              "trade_date": "2026-11-21",
-              "price_krw": 1445000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "679230664c62b836992769d6",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.96,
-              "trade_date": "2026-11-21",
-              "price_krw": 1595000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "ef74d80b5bd07645e7398a81",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 74.98,
-              "trade_date": "2026-11-25",
-              "price_krw": 1540000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "c7affb606b19457791a574a5",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.97,
-              "trade_date": "2026-11-27",
-              "price_krw": 1450000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "2c1d60fe21ca1f07bc4777d9",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-11-30",
-              "price_krw": 1485000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "61049d47937bead3a419b8ae",
-              "apartment_name": "e편한세상금빛그랑메종4단지",
-              "location": "41133|금광동|1016",
-              "area_sqm": 74.7,
-              "trade_date": "2026-11-30",
-              "price_krw": 1240000000,
-              "build_year": 2023,
-              "distance_m": 747.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "ef0a0421d32ed32886b326ac",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 74.62,
-              "trade_date": "2026-12-01",
-              "price_krw": 1200000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e8bafc6d2e3677ebe69f7036",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 74.92,
-              "trade_date": "2026-12-04",
-              "price_krw": 1460000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "39e0b7be9f9c819028e35d60",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 74.88,
-              "trade_date": "2026-12-06",
-              "price_krw": 1355000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0e2483eef9724f0df7610383",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 74.96,
-              "trade_date": "2026-12-15",
-              "price_krw": 1420000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            }
-          ]
+          "comparables": []
         },
         {
           "type_id": "84B",
@@ -2938,399 +1758,14 @@
           "sale_price_krw": 1403800000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 1498000000.0,
-          "estimated_gap_krw": 94200000.0,
-          "gap_rate_pct": 6.71,
-          "comparables_count": 32,
-          "confidence": "low",
-          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": [
-            {
-              "id": "934d8677c7b3e0741e6fa95a",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.92,
-              "trade_date": "2026-06-27",
-              "price_krw": 1600000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "24fd6c647d4ea4a4619ae3a6",
-              "apartment_name": "e편한세상금빛그랑메종4단지",
-              "location": "41133|금광동|1016",
-              "area_sqm": 84.98,
-              "trade_date": "2026-07-04",
-              "price_krw": 1300000000,
-              "build_year": 2023,
-              "distance_m": 747.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "6226ed2a31fe6cc4753dae54",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 84.99,
-              "trade_date": "2026-07-08",
-              "price_krw": 1448000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "6303925a75a9ab716c39408f",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.92,
-              "trade_date": "2026-07-09",
-              "price_krw": 1600000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "90bc989b240903092428fc9e",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 84.56,
-              "trade_date": "2026-07-11",
-              "price_krw": 1410000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "c72ffcc991c403fda258cb2f",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.92,
-              "trade_date": "2026-07-11",
-              "price_krw": 1575000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "b1a234cd2c7307a038776bbf",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 84.99,
-              "trade_date": "2026-07-17",
-              "price_krw": 1475000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "558e0882331008e8b5957848",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.96,
-              "trade_date": "2026-07-18",
-              "price_krw": 1570000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0aeda318550ea7b0e52041aa",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.96,
-              "trade_date": "2026-07-20",
-              "price_krw": 1580000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0a2f91ca09e7a066f185fb35",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 84.98,
-              "trade_date": "2026-07-23",
-              "price_krw": 1180000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "caa4228fb001785aac03797e",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 84.93,
-              "trade_date": "2026-07-25",
-              "price_krw": 1500000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "833d40cf6e0a6391f5290105",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 84.98,
-              "trade_date": "2026-07-29",
-              "price_krw": 1400000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3a0c1edccdd865781afc05c9",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 84.99,
-              "trade_date": "2026-07-31",
-              "price_krw": 1460000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "c35e995e2777d5c401e826d4",
-              "apartment_name": "산성역자이푸르지오1단지",
-              "location": "41131|신흥동|6961",
-              "area_sqm": 84.98,
-              "trade_date": "2026-08-18",
-              "price_krw": 1470000000,
-              "build_year": 2024,
-              "distance_m": 1266.1,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "24b091464cd397792e79d233",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.96,
-              "trade_date": "2026-08-22",
-              "price_krw": 1680000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "d4d153928f2d3efce40530f4",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 84.98,
-              "trade_date": "2026-09-01",
-              "price_krw": 1405000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "5f14bb85d0f8eb1f0d15575a",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 84.99,
-              "trade_date": "2026-09-02",
-              "price_krw": 1490000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "22a6961740f2a61e577cb52f",
-              "apartment_name": "e편한세상금빛그랑메종5단지",
-              "location": "41133|금광동|1020",
-              "area_sqm": 84.98,
-              "trade_date": "2026-09-03",
-              "price_krw": 1230000000,
-              "build_year": 2023,
-              "distance_m": 983.5,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "1d811c4b6b944e456c322edb",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 84.93,
-              "trade_date": "2026-09-09",
-              "price_krw": 1495000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "f622130f143115f64e2c4192",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 84.93,
-              "trade_date": "2026-09-12",
-              "price_krw": 1560000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "adbeb0a3fa46ab9e934fc7b1",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 84.99,
-              "trade_date": "2026-09-16",
-              "price_krw": 1500000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "5af9d80cf62f833227cb2b1f",
-              "apartment_name": "e편한세상금빛그랑메종4단지",
-              "location": "41133|금광동|1016",
-              "area_sqm": 84.98,
-              "trade_date": "2026-09-21",
-              "price_krw": 1287500000,
-              "build_year": 2023,
-              "distance_m": 747.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e946bb0c8be5183af287e433",
-              "apartment_name": "신흥역하늘채랜더스원3단지",
-              "location": "41133|중앙동|3007",
-              "area_sqm": 84.99,
-              "trade_date": "2026-09-23",
-              "price_krw": 1520000000,
-              "build_year": 2022,
-              "distance_m": 1322.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "07428173946449d6ec3f5f1e",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 84.56,
-              "trade_date": "2026-10-06",
-              "price_krw": 1428000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "12b4bac88bd522c693ddafd8",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.77,
-              "trade_date": "2026-10-17",
-              "price_krw": 1760000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "4a922e62bc97eab738c9e947",
-              "apartment_name": "산성역자이푸르지오2단지",
-              "location": "41131|신흥동|6963",
-              "area_sqm": 84.98,
-              "trade_date": "2026-10-17",
-              "price_krw": 1497000000,
-              "build_year": 2024,
-              "distance_m": 1088.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "34dd05461bf9e8e680ff68ee",
-              "apartment_name": "신흥역하늘채랜더스원3단지",
-              "location": "41133|중앙동|3007",
-              "area_sqm": 84.99,
-              "trade_date": "2026-10-24",
-              "price_krw": 1530000000,
-              "build_year": 2022,
-              "distance_m": 1322.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "7c7e228deb9af377e294803f",
-              "apartment_name": "산성역자이푸르지오3단지",
-              "location": "41131|신흥동|6971",
-              "area_sqm": 84.93,
-              "trade_date": "2026-10-31",
-              "price_krw": 1499000000,
-              "build_year": 2024,
-              "distance_m": 774.2,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "70c555d4f5d98b786b550463",
-              "apartment_name": "신흥역하늘채랜더스원1단지",
-              "location": "41133|중앙동|3001",
-              "area_sqm": 84.99,
-              "trade_date": "2026-11-03",
-              "price_krw": 1560000000,
-              "build_year": 2022,
-              "distance_m": 1782.9,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "f5623c01207923015ac8ed40",
-              "apartment_name": "e편한세상금빛그랑메종1단지",
-              "location": "41133|금광동|1001",
-              "area_sqm": 84.98,
-              "trade_date": "2026-11-03",
-              "price_krw": 1395000000,
-              "build_year": 2023,
-              "distance_m": 735.7,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "6bd0ee4fdb86688d5a88a3c2",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.92,
-              "trade_date": "2026-11-08",
-              "price_krw": 1680000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "e504dd15d336efd7a56caac5",
-              "apartment_name": "산성역포레스티아",
-              "location": "41131|신흥동|6951",
-              "area_sqm": 84.92,
-              "trade_date": "2026-11-09",
-              "price_krw": 1615000000,
-              "build_year": 2020,
-              "distance_m": 1237.3,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            }
-          ]
+          "comparables": []
         }
       ],
       "attachments": [
@@ -3358,14 +1793,13 @@
       ],
       "housing_manage_no": "2026000610",
       "pblanc_no": "2026000610",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3906,7 +2340,7 @@
       "location_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -3991,7 +2425,7 @@
       "location_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -4545,111 +2979,14 @@
           "sale_price_krw": 644720000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": 500000000.0,
-          "estimated_gap_krw": -144720000.0,
-          "gap_rate_pct": -22.45,
-          "comparables_count": 8,
-          "confidence": "low",
-          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
+          "comparison_median_krw": null,
+          "estimated_gap_krw": null,
+          "gap_rate_pct": null,
+          "comparables_count": 0,
+          "confidence": "unavailable",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": [
-            {
-              "id": "03f5b4ee554e8ed51e9e7610",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-06-26",
-              "price_krw": 480000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "59209edfde10add694574643",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-07-16",
-              "price_krw": 499000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "0959020f69eab81246a571cc",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-07-17",
-              "price_krw": 500000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "ab5a96d4306f9d963112a979",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-09-03",
-              "price_krw": 500000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "72b34748fe04a503be56d750",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-09-29",
-              "price_krw": 515000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "3a602b73a8ee93ea54a1010e",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-10-16",
-              "price_krw": 500000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "541d1343a0abc3b48bcc56df",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-10-16",
-              "price_krw": 528000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            },
-            {
-              "id": "8ccc0f581086e34445e6eeda",
-              "apartment_name": "행신파밀리에트라이하이",
-              "location": "41281|행신동|1131",
-              "area_sqm": 59.7783,
-              "trade_date": "2026-11-28",
-              "price_krw": 498000000,
-              "build_year": 2022,
-              "distance_m": 1108.4,
-              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
-              "collected_at": "2026-12-25T10:00:01.176348+09:00"
-            }
-          ]
+          "comparables": []
         },
         {
           "type_id": "71",
@@ -4663,7 +3000,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 0건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -4679,7 +3016,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "fewer_than_three_verified_trades; 1건 통과 / 최소 3건 필요",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -4709,14 +3046,13 @@
       ],
       "housing_manage_no": "2026000585",
       "pblanc_no": "2026000585",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -4757,7 +3093,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "area_family_type_unconfirmed",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": [],
           "sale_price_range_krw": {
@@ -4795,14 +3131,13 @@
       ],
       "housing_manage_no": "2026000377",
       "pblanc_no": "2026000377",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -5041,7 +3376,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -5057,7 +3392,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -5087,14 +3422,13 @@
       ],
       "housing_manage_no": "2026000557",
       "pblanc_no": "2026000557",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -5407,7 +3741,7 @@
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -5877,7 +4211,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -5893,7 +4227,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -5909,7 +4243,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -5925,7 +4259,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -5956,13 +4290,12 @@
       ],
       "housing_manage_no": "2026000499",
       "pblanc_no": "2026000499",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -6513,7 +4846,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -6543,14 +4876,13 @@
       ],
       "housing_manage_no": "2026000535",
       "pblanc_no": "2026000535",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -6591,7 +4923,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6607,7 +4939,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6623,7 +4955,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6639,7 +4971,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6655,7 +4987,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -6685,16 +5017,15 @@
       ],
       "housing_manage_no": "2026000509",
       "pblanc_no": "2026000509",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
         "grouped_notice_project_split",
+        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -6735,7 +5066,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6751,7 +5082,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -6781,16 +5112,15 @@
       ],
       "housing_manage_no": "2026000508",
       "pblanc_no": "2026000508",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
         "grouped_notice_project_split",
+        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -6831,7 +5161,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6847,7 +5177,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6863,7 +5193,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6879,7 +5209,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6895,7 +5225,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6911,7 +5241,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -6927,7 +5257,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -6957,13 +5287,12 @@
       ],
       "housing_manage_no": "2026000502",
       "pblanc_no": "2026000502",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -7333,7 +5662,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7349,7 +5678,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7365,7 +5694,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7381,7 +5710,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7397,7 +5726,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -7427,13 +5756,12 @@
       ],
       "housing_manage_no": "2026000463",
       "pblanc_no": "2026000463",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -7474,7 +5802,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7490,7 +5818,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7506,7 +5834,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -7536,14 +5864,13 @@
       ],
       "housing_manage_no": "2026000468",
       "pblanc_no": "2026000468",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -7584,7 +5911,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7600,7 +5927,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7616,7 +5943,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -7632,7 +5959,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -7669,14 +5996,13 @@
       ],
       "housing_manage_no": "2026000449",
       "pblanc_no": "2026000449",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -7783,7 +6109,7 @@
       "location_verified": false,
       "collection_issues": [
         "application_schedule_postponed",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -8189,7 +6515,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -8518,7 +6844,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -8534,7 +6860,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         },
@@ -8550,7 +6876,7 @@
           "gap_rate_pct": null,
           "comparables_count": 0,
           "confidence": "unavailable",
-          "analysis_reason": "trade_source_failed",
+          "analysis_reason": "verified_coordinates_missing",
           "analysis_policy_version": "2026-10-18-user-1",
           "comparables": []
         }
@@ -8580,14 +6906,13 @@
       ],
       "housing_manage_no": "2026000103",
       "pblanc_no": "2026000103",
-      "location_verified": true,
+      "location_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -8742,7 +7067,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     }

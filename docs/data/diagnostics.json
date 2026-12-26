@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-25T10:00:01.176348+09:00",
-  "catalog_cutoff": "2025-12-25",
+  "observed_at": "2026-12-26T09:46:15.697775+09:00",
+  "catalog_cutoff": "2025-12-26",
   "catalog_records": 373,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/51697908110",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/51872796393",
   "metrics": {
     "notices": 59,
     "project_records": 63,
@@ -10,9 +10,9 @@
     "units": 199,
     "priced_units": 113,
     "exact_area_units": 144,
-    "coordinate_projects": 15,
-    "verified_trade_records": 138,
-    "gap_units": 3
+    "coordinate_projects": 0,
+    "verified_trade_records": 0,
+    "gap_units": 0
   },
   "classification_counts": {
     "실제 연결 성공": 33,
@@ -97,7 +97,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "attachment_text_extracted",
-        "kakao_exact_address_not_found"
+        "kakao_network_error"
       ]
     },
     {
@@ -585,8 +585,8 @@
           "exclusive_area": 84.4859,
           "allocation": 3,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -594,8 +594,8 @@
           "exclusive_area": 84.9966,
           "allocation": 3,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84C",
@@ -603,8 +603,8 @@
           "exclusive_area": 84.8261,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -627,15 +627,13 @@
           "similarity": 0.25
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "some_comparison_locations_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -884,7 +882,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -907,8 +905,8 @@
           "exclusive_area": 84.889,
           "allocation": 2,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84C",
@@ -916,8 +914,8 @@
           "exclusive_area": 84.8052,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84D",
@@ -925,8 +923,8 @@
           "exclusive_area": 84.8959,
           "allocation": 2,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84E",
@@ -934,8 +932,8 @@
           "exclusive_area": 84.804,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -958,13 +956,12 @@
           "similarity": 0.333
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -1023,7 +1020,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -1046,26 +1043,26 @@
           "exclusive_area": 59.99,
           "allocation": 1,
           "gap": null,
-          "code": "outlier_review_required",
-          "label": "비교 거래 가격 편차 검토 필요"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "75B",
           "price": 1267000000,
           "exclusive_area": 75.99,
           "allocation": 1,
-          "gap": 161500000.0,
-          "code": "verified",
-          "label": "실제 연결 성공"
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
           "price": 1403800000,
           "exclusive_area": 84.99,
           "allocation": 1,
-          "gap": 94200000.0,
-          "code": "verified",
-          "label": "실제 연결 성공"
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -1088,14 +1085,13 @@
           "similarity": 0.357
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -1436,7 +1432,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -1495,7 +1491,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -1853,9 +1849,9 @@
           "price": 644720000,
           "exclusive_area": 59.8728,
           "allocation": 1,
-          "gap": -144720000.0,
-          "code": "verified",
-          "label": "실제 연결 성공"
+          "gap": null,
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "71",
@@ -1863,8 +1859,8 @@
           "exclusive_area": 71.9348,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84",
@@ -1872,8 +1868,8 @@
           "exclusive_area": 84.9614,
           "allocation": 1,
           "gap": null,
-          "code": "fewer_than_three_verified_trades",
-          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -1896,14 +1892,13 @@
           "similarity": 0.5
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -1925,8 +1920,8 @@
           "exclusive_area": 59.9942,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -1949,14 +1944,13 @@
           "similarity": 0.471
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -2105,8 +2099,8 @@
           "exclusive_area": 84.9904,
           "allocation": 9,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -2114,8 +2108,8 @@
           "exclusive_area": 84.9732,
           "allocation": 4,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -2138,14 +2132,13 @@
           "similarity": 0.308
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -2340,7 +2333,7 @@
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -2635,8 +2628,8 @@
           "exclusive_area": 84.9424,
           "allocation": 8,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84B",
@@ -2644,8 +2637,8 @@
           "exclusive_area": 84.9927,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84C",
@@ -2653,8 +2646,8 @@
           "exclusive_area": 84.9839,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84D",
@@ -2662,8 +2655,8 @@
           "exclusive_area": 84.9199,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -2686,13 +2679,12 @@
           "similarity": 0.444
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3037,8 +3029,8 @@
           "exclusive_area": 74.9857,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -3061,14 +3053,13 @@
           "similarity": 0.435
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3090,8 +3081,8 @@
           "exclusive_area": 84.9916,
           "allocation": 7,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84B",
@@ -3099,8 +3090,8 @@
           "exclusive_area": 84.9979,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84C",
@@ -3108,8 +3099,8 @@
           "exclusive_area": 84.997,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84D",
@@ -3117,8 +3108,8 @@
           "exclusive_area": 84.9948,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84E",
@@ -3126,8 +3117,8 @@
           "exclusive_area": 84.9975,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -3150,16 +3141,15 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
         "grouped_notice_project_split",
+        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3181,8 +3171,8 @@
           "exclusive_area": 84.997,
           "allocation": 4,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84F",
@@ -3190,8 +3180,8 @@
           "exclusive_area": 84.9998,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -3214,16 +3204,15 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
         "grouped_notice_project_split",
+        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3245,8 +3234,8 @@
           "exclusive_area": 84.3522,
           "allocation": 5,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -3254,8 +3243,8 @@
           "exclusive_area": 84.4355,
           "allocation": 3,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84C",
@@ -3263,8 +3252,8 @@
           "exclusive_area": 84.1443,
           "allocation": 4,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84D",
@@ -3272,8 +3261,8 @@
           "exclusive_area": 84.4447,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84E",
@@ -3281,8 +3270,8 @@
           "exclusive_area": 84.5473,
           "allocation": 5,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84F",
@@ -3290,8 +3279,8 @@
           "exclusive_area": 84.8194,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84G",
@@ -3299,8 +3288,8 @@
           "exclusive_area": 84.3216,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -3323,13 +3312,12 @@
           "similarity": 0.615
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3564,8 +3552,8 @@
           "exclusive_area": 71.8178,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84A",
@@ -3573,8 +3561,8 @@
           "exclusive_area": 84.9592,
           "allocation": 4,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -3582,8 +3570,8 @@
           "exclusive_area": 84.9767,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84C",
@@ -3591,8 +3579,8 @@
           "exclusive_area": 84.9221,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84D",
@@ -3600,8 +3588,8 @@
           "exclusive_area": 84.914,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -3624,13 +3612,12 @@
           "similarity": 0.25
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3652,8 +3639,8 @@
           "exclusive_area": 74.9845,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84A",
@@ -3661,8 +3648,8 @@
           "exclusive_area": 84.9947,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -3670,8 +3657,8 @@
           "exclusive_area": 84.8542,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -3694,14 +3681,13 @@
           "similarity": 0.737
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3723,8 +3709,8 @@
           "exclusive_area": 84.7459,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -3732,8 +3718,8 @@
           "exclusive_area": 84.8508,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84C",
@@ -3741,8 +3727,8 @@
           "exclusive_area": 84.6391,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84D",
@@ -3750,8 +3736,8 @@
           "exclusive_area": 84.9663,
           "allocation": 2,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -3774,14 +3760,13 @@
           "similarity": 0.348
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -3848,7 +3833,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "application_schedule_postponed",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -4089,7 +4074,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     },
@@ -4290,8 +4275,8 @@
           "exclusive_area": 66.0,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84B",
@@ -4299,8 +4284,8 @@
           "exclusive_area": 84.0,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         },
         {
           "type": "84G",
@@ -4308,8 +4293,8 @@
           "exclusive_area": 84.64,
           "allocation": 1,
           "gap": null,
-          "code": "trade_source_failed",
-          "label": "trade_source_failed"
+          "code": "kakao_exact_address_not_found",
+          "label": "공식 주소의 카카오 검색 결과 없음"
         }
       ],
       "review_candidates": [
@@ -4332,14 +4317,13 @@
           "similarity": 0.5
         }
       ],
-      "coordinate_verified": true,
+      "coordinate_verified": false,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "district_coverage_sampled",
-        "official_announcement_round_unverified",
-        "target_build_year_uses_official_planned_move_year"
+        "kakao_network_error",
+        "official_announcement_round_unverified"
       ]
     },
     {
@@ -4434,14 +4418,14 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_exact_address_not_found",
+        "kakao_network_error",
         "official_announcement_round_unverified"
       ]
     }
   ],
   "geocoder_failure": {
-    "stage": "response_or_data",
-    "certainty": "requires_response_evidence",
-    "reason": "응답 형식 또는 결과 없음 확인 필요"
+    "stage": "transport_failure",
+    "certainty": "origin_unconfirmed",
+    "reason": "인증 응답 수신 전 연결 실패; 인증 오류로 단정 불가"
   }
 }
