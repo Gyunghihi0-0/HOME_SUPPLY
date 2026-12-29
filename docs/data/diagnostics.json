@@ -1,23 +1,23 @@
 {
-  "observed_at": "2026-12-28T09:28:10.774191+09:00",
-  "catalog_cutoff": "2025-12-28",
-  "catalog_records": 371,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52194860280",
+  "observed_at": "2026-12-29T12:21:11.175012+09:00",
+  "catalog_cutoff": "2025-12-29",
+  "catalog_records": 372,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52439957258",
   "metrics": {
     "notices": 60,
     "project_records": 64,
     "matched_projects": 34,
     "units": 199,
     "priced_units": 113,
-    "exact_area_units": 144,
-    "coordinate_projects": 4,
-    "verified_trade_records": 134,
-    "gap_units": 3
+    "exact_area_units": 147,
+    "coordinate_projects": 7,
+    "verified_trade_records": 303,
+    "gap_units": 10
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 14,
+    "공식 정보가 아직 없음": 11,
     "실제 연결 성공": 33,
-    "추가 개발 필요": 17
+    "추가 개발 필요": 20
   },
   "limitations": [
     "API 조회 기간 내 부재는 정식 공고 미발표를 확정하지 않음",
@@ -166,10 +166,10 @@
           "similarity": 0.538
         },
         {
-          "name": "야목역 서희스타힐스 그랜드힐",
-          "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
-          "manage_no": "2026000069",
-          "similarity": 0.462
+          "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+          "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+          "manage_no": "2026000636",
+          "similarity": 0.5
         }
       ],
       "coordinate_verified": false,
@@ -184,13 +184,19 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=283368035",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [],
       "review_candidates": [
+        {
+          "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+          "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+          "manage_no": "2026000636",
+          "similarity": 0.812
+        },
         {
           "name": "용인 양지 서희스타힐스 하이뷰",
           "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
@@ -202,17 +208,11 @@
           "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
           "manage_no": "2026000069",
           "similarity": 0.538
-        },
-        {
-          "name": "오남역 서희스타힐스 여의재 1단지",
-          "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
-          "manage_no": "2026000365",
-          "similarity": 0.5
         }
       ],
       "coordinate_verified": false,
       "collection_issues": [
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -494,11 +494,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281893180",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "71B",
@@ -512,6 +512,12 @@
       ],
       "review_candidates": [
         {
+          "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+          "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+          "manage_no": "2026000636",
+          "similarity": 0.812
+        },
+        {
           "name": "용인 양지 서희스타힐스 하이뷰",
           "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
           "manage_no": "2026000088",
@@ -522,12 +528,6 @@
           "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
           "manage_no": "2026000069",
           "similarity": 0.538
-        },
-        {
-          "name": "오남역 서희스타힐스 여의재 1단지",
-          "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
-          "manage_no": "2026000365",
-          "similarity": 0.5
         }
       ],
       "coordinate_verified": false,
@@ -553,7 +553,7 @@
         {
           "type": "84A",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.9902,
           "allocation": 3,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -562,7 +562,7 @@
         {
           "type": "84B",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.994,
           "allocation": 3,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -571,7 +571,7 @@
         {
           "type": "84C",
           "price": null,
-          "exclusive_area": null,
+          "exclusive_area": 84.9949,
           "allocation": 1,
           "gap": null,
           "code": "sale_price_and_exclusive_area_pending",
@@ -601,8 +601,7 @@
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "attachment_text_extracted"
       ]
     },
     {
@@ -1613,11 +1612,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=275301321",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_address_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "공식 주소·지번 근거 불일치 또는 불충분",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "71B",
@@ -1631,6 +1630,12 @@
       ],
       "review_candidates": [
         {
+          "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+          "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+          "manage_no": "2026000636",
+          "similarity": 0.812
+        },
+        {
           "name": "용인 양지 서희스타힐스 하이뷰",
           "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
           "manage_no": "2026000088",
@@ -1641,12 +1646,6 @@
           "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
           "manage_no": "2026000069",
           "similarity": 0.538
-        },
-        {
-          "name": "오남역 서희스타힐스 여의재 1단지",
-          "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
-          "manage_no": "2026000365",
-          "similarity": 0.5
         }
       ],
       "coordinate_verified": false,
@@ -1963,9 +1962,9 @@
           "price": 725000000,
           "exclusive_area": 59.9942,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -62500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -1988,13 +1987,14 @@
           "similarity": 0.471
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -2142,18 +2142,18 @@
           "price": 691000000,
           "exclusive_area": 84.9904,
           "allocation": 9,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -8500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 691000000,
           "exclusive_area": 84.9732,
           "allocation": 4,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -8500000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2176,13 +2176,14 @@
           "similarity": 0.308
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -2231,10 +2232,10 @@
           "similarity": 0.538
         },
         {
-          "name": "야목역 서희스타힐스 그랜드힐",
-          "address": "경기도 화성시 효행구 비봉면 구포리 614-18번지 일원",
-          "manage_no": "2026000069",
-          "similarity": 0.462
+          "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+          "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+          "manage_no": "2026000636",
+          "similarity": 0.5
         }
       ],
       "coordinate_verified": false,
@@ -2377,7 +2378,7 @@
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
+        "kakao_exact_address_not_found",
         "official_announcement_round_unverified"
       ]
     },
@@ -2671,36 +2672,36 @@
           "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -208750000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -200950000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -224500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -223500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -2723,12 +2724,14 @@
           "similarity": 0.444
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "some_comparison_locations_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
