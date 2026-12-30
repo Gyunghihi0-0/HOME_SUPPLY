@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-29T12:21:11.175012+09:00",
-  "catalog_cutoff": "2025-12-29",
-  "catalog_records": 372,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52439957258",
+  "observed_at": "2026-12-30T10:46:22.831520+09:00",
+  "catalog_cutoff": "2025-12-30",
+  "catalog_records": 369,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52656955091",
   "metrics": {
     "notices": 60,
     "project_records": 64,
@@ -10,9 +10,9 @@
     "units": 199,
     "priced_units": 113,
     "exact_area_units": 147,
-    "coordinate_projects": 7,
-    "verified_trade_records": 303,
-    "gap_units": 10
+    "coordinate_projects": 12,
+    "verified_trade_records": 321,
+    "gap_units": 30
   },
   "classification_counts": {
     "공식 정보가 아직 없음": 11,
@@ -580,12 +580,6 @@
       ],
       "review_candidates": [
         {
-          "name": "구리갈매역세권 A-4블록 공공분양주택(본청약)",
-          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
-          "manage_no": "2025000646",
-          "similarity": 0.538
-        },
-        {
           "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
           "address": "경기도 구리시 구리갈매역세권 B-1블록",
           "manage_no": "2026000472",
@@ -595,6 +589,12 @@
           "name": "상동역 롯데캐슬 시그니처",
           "address": "경기도 부천시 원미구 상동 540-1번지",
           "manage_no": "2026000354",
+          "similarity": 0.385
+        },
+        {
+          "name": "고양 창릉 우미 린 그레니티 공공분양주택(본청약)",
+          "address": "경기도 고양시 덕양구 행신동 313번지 일원 고양창릉 공공주택지구 내 S-1BL ",
+          "manage_no": "2026000128",
           "similarity": 0.385
         }
       ],
@@ -2842,16 +2842,16 @@
           "similarity": 1.0
         },
         {
-          "name": "구리갈매역세권 A-4블록 공공분양주택(본청약)",
-          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
-          "manage_no": "2025000646",
-          "similarity": 0.6
+          "name": "풍무역세권 수자인 그라센트 2차",
+          "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
+          "manage_no": "2026000073",
+          "similarity": 0.364
         },
         {
-          "name": "구리갈매역세권 A-4블록 6년 분양전환공공임대주택(본청약)",
-          "address": "경기도 구리시 갈매동 241-28 일원, 구리갈매역세권 공공주택지구 내 A-4블록",
-          "manage_no": "2025000647",
-          "similarity": 0.429
+          "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+          "manage_no": "2026000533",
+          "similarity": 0.286
         }
       ],
       "coordinate_verified": false,
@@ -3075,9 +3075,9 @@
           "price": 771100000,
           "exclusive_area": 74.9857,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": 528900000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3100,13 +3100,15 @@
           "similarity": 0.435
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "some_comparison_locations_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3127,45 +3129,45 @@
           "price": 1714200000,
           "exclusive_area": 84.9916,
           "allocation": 7,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -224200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 1716800000,
           "exclusive_area": 84.9979,
           "allocation": 1,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -226800000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 1713200000,
           "exclusive_area": 84.997,
           "allocation": 3,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -223200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 1713800000,
           "exclusive_area": 84.9948,
           "allocation": 3,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -223800000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84E",
           "price": 1715200000,
           "exclusive_area": 84.9975,
           "allocation": 3,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -225200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3188,15 +3190,16 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
-        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3217,18 +3220,18 @@
           "price": 1712100000,
           "exclusive_area": 84.997,
           "allocation": 4,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -222100000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84F",
           "price": 1715300000,
           "exclusive_area": 84.9998,
           "allocation": 2,
-          "gap": null,
-          "code": "official_block_geometry_missing",
-          "label": "개발지구 좌표·지번 연결 근거 미확인"
+          "gap": -225300000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3251,15 +3254,16 @@
           "similarity": 0.353
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
-        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3280,63 +3284,63 @@
           "price": 536000000,
           "exclusive_area": 84.3522,
           "allocation": 5,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -47000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 543000000,
           "exclusive_area": 84.4355,
           "allocation": 3,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -54000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 535000000,
           "exclusive_area": 84.1443,
           "allocation": 4,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -46000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 539000000,
           "exclusive_area": 84.4447,
           "allocation": 2,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -50000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84E",
           "price": 542000000,
           "exclusive_area": 84.5473,
           "allocation": 5,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -53000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84F",
           "price": 546000000,
           "exclusive_area": 84.8194,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -57000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84G",
           "price": 532000000,
           "exclusive_area": 84.3216,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -43000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3359,12 +3363,13 @@
           "similarity": 0.615
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3598,45 +3603,45 @@
           "price": 470300000,
           "exclusive_area": 71.8178,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -55300000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84A",
           "price": 557500000,
           "exclusive_area": 84.9592,
           "allocation": 4,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -68500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 557200000,
           "exclusive_area": 84.9767,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -68200000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84C",
           "price": 559700000,
           "exclusive_area": 84.9221,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -70700000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84D",
           "price": 554500000,
           "exclusive_area": 84.914,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -65500000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3659,12 +3664,13 @@
           "similarity": 0.25
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {

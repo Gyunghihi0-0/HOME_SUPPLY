@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T12:28:13.329224+09:00",
+  "generated_at": "2026-12-30T10:53:27.252678+09:00",
   "last_success_at": null,
   "data_status": "partial",
   "sources": [
@@ -9,13 +9,13 @@
       "name": "경기도 장애인 특별공급",
       "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=504&menuId=1878",
       "status": "partial",
-      "checked_at": "2026-12-29T12:19:50.121298+09:00",
+      "checked_at": "2026-12-30T10:45:02.203344+09:00",
       "last_success_at": null,
       "error_code": "notice_budget_exhausted",
       "message": "notice_budget_exhausted",
       "records_count": 3,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-29T03:21:06.044633+00:00",
+      "last_collected_at": "2026-12-30T01:46:07.208344+00:00",
       "collection_responses": 4,
       "collection_cached_responses": 0,
       "collection_errors": 0
@@ -25,13 +25,13 @@
       "name": "청약홈 분양정보",
       "url": "https://www.data.go.kr/data/15098547/openapi.do",
       "status": "partial",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00",
+      "checked_at": "2026-12-30T10:46:22.831520+09:00",
       "last_success_at": null,
       "error_code": "analysis_batch_deferred",
       "message": "분석 예산 내 완료분 저장 · 미완료 단지는 다음 실행에서 계속",
       "records_count": 11,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-29T03:27:09.019087+00:00",
+      "last_collected_at": "2026-12-30T01:53:10.845332+00:00",
       "collection_responses": 26,
       "collection_cached_responses": 11,
       "collection_errors": 0
@@ -40,31 +40,31 @@
       "id": "molit",
       "name": "국토교통부 실거래가",
       "url": "https://www.data.go.kr/data/15126468/openapi.do",
-      "status": "partial",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00",
+      "status": "error",
+      "checked_at": "2026-12-30T10:46:22.831520+09:00",
       "last_success_at": null,
-      "error_code": "analysis_batch_deferred",
-      "message": "분석 예산 내 완료분 저장 · 미완료 단지는 다음 실행에서 계속",
-      "records_count": 44046,
-      "collection_status": "ok",
-      "last_collected_at": "2026-12-29T03:28:10.944065+00:00",
-      "collection_responses": 144,
+      "error_code": "network_error",
+      "message": "network_error",
+      "records_count": 81196,
+      "collection_status": "partial",
+      "last_collected_at": "2026-12-30T01:52:48.829616+00:00",
+      "collection_responses": 125,
       "collection_cached_responses": 0,
-      "collection_errors": 0
+      "collection_errors": 1
     },
     {
       "id": "kakao",
       "name": "카카오 주소 좌표",
       "url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "status": "partial",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00",
+      "checked_at": "2026-12-30T10:46:22.831520+09:00",
       "last_success_at": null,
-      "error_code": "geocode_address_incomplete",
-      "message": "geocode_address_incomplete",
+      "error_code": "kakao_exact_address_not_found",
+      "message": "kakao_exact_address_not_found",
       "records_count": 15,
       "collection_status": "ok",
-      "last_collected_at": "2026-12-29T03:27:20.674311+00:00",
-      "collection_responses": 190,
+      "last_collected_at": "2026-12-30T01:53:22.741857+00:00",
+      "collection_responses": 182,
       "collection_cached_responses": 0,
       "collection_errors": 0
     }
@@ -83,7 +83,7 @@
       "deadline_note": null,
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=284600826",
       "notice_updated_at": "2026-12-28",
-      "updated_at": "2026-12-28T09:26:49.928144+09:00",
+      "updated_at": "2026-12-30T10:45:02.203344+09:00",
       "eligibility": {
         "yongin_status": "unknown",
         "disability_scope": "unknown",
@@ -228,17 +228,17 @@
       ],
       "notice_history": [
         {
+          "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281647229",
+          "published_on": "2026-12-14",
+          "content_sha256": "40b53706ca8404986d52d1b927275fd3bbe0077e08c418acd9a56edbbd1db33f",
+          "observed_at": "2026-12-30T10:45:02.203344+09:00",
+          "change_type": "correction"
+        },
+        {
           "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=283121926",
           "published_on": "2026-12-21",
           "content_sha256": "3040f69add4ebe813f8b8b444e8951b3213c9ac22bbf7456928e661d9b0a232c",
           "observed_at": "2026-12-29T12:19:50.121298+09:00",
-          "change_type": "correction"
-        },
-        {
-          "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281647229",
-          "published_on": "2026-12-14",
-          "content_sha256": "40b53706ca8404986d52d1b927275fd3bbe0077e08c418acd9a56edbbd1db33f",
-          "observed_at": "2026-12-25T09:58:40.590791+09:00",
           "change_type": "correction"
         },
         {
@@ -373,7 +373,7 @@
       "deadline_note": null,
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=283368030",
       "notice_updated_at": "2026-12-22",
-      "updated_at": "2026-12-28T09:26:49.928144+09:00",
+      "updated_at": "2026-12-30T10:45:02.203344+09:00",
       "eligibility": {
         "yongin_status": "eligible",
         "disability_scope": "both",
@@ -13103,14 +13103,51 @@
           "sale_price_krw": 771100000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1300000000,
+          "estimated_gap_krw": 528900000,
+          "gap_rate_pct": 68.59,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "extended_to_twelve_months; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "5434444399cb4518066d78a3",
+              "apartment_name": "e편한세상구성역플랫폼시티",
+              "location": "41463|마북동|659",
+              "area_sqm": 74.9589,
+              "trade_date": "2026-02-04",
+              "price_krw": 1300000000,
+              "build_year": 2024,
+              "distance_m": 571.9,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9f607995bb62ca6069c49624",
+              "apartment_name": "e편한세상구성역플랫폼시티",
+              "location": "41463|마북동|659",
+              "area_sqm": 74.9589,
+              "trade_date": "2026-04-15",
+              "price_krw": 1260000000,
+              "build_year": 2024,
+              "distance_m": 571.9,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "290529b44727aa05941ab6e4",
+              "apartment_name": "e편한세상구성역플랫폼시티",
+              "location": "41463|마북동|659",
+              "area_sqm": 74.9589,
+              "trade_date": "2026-06-15",
+              "price_krw": 1400000000,
+              "build_year": 2024,
+              "distance_m": 571.9,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         }
       ],
       "attachments": [
@@ -13138,13 +13175,15 @@
       ],
       "housing_manage_no": "2026000535",
       "pblanc_no": "2026000535",
-      "location_verified": false,
+      "location_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "some_comparison_locations_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -13180,14 +13219,51 @@
           "sale_price_krw": 1714200000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -224200000,
+          "gap_rate_pct": -13.08,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84B",
@@ -13196,14 +13272,51 @@
           "sale_price_krw": 1716800000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -226800000,
+          "gap_rate_pct": -13.21,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84C",
@@ -13212,14 +13325,51 @@
           "sale_price_krw": 1713200000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -223200000,
+          "gap_rate_pct": -13.03,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84D",
@@ -13228,14 +13378,51 @@
           "sale_price_krw": 1713800000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -223800000,
+          "gap_rate_pct": -13.06,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84E",
@@ -13244,14 +13431,51 @@
           "sale_price_krw": 1715200000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -225200000,
+          "gap_rate_pct": -13.13,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1685.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         }
       ],
       "attachments": [
@@ -13279,15 +13503,16 @@
       ],
       "housing_manage_no": "2026000509",
       "pblanc_no": "2026000509",
-      "location_verified": false,
+      "location_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
-        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -13323,14 +13548,51 @@
           "sale_price_krw": 1712100000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -222100000,
+          "gap_rate_pct": -12.97,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1688.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1688.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1688.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84F",
@@ -13339,14 +13601,51 @@
           "sale_price_krw": 1715300000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 1490000000,
+          "estimated_gap_krw": -225300000,
+          "gap_rate_pct": -13.13,
+          "comparables_count": 3,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "c89eeff631e5492b1c7d4d05",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 92.0809,
+              "trade_date": "2026-06-30",
+              "price_krw": 1490000000,
+              "build_year": 2022,
+              "distance_m": 1688.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "255a458e44cf5e36967ec3b7",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-07-03",
+              "price_krw": 1300000000,
+              "build_year": 2022,
+              "distance_m": 1688.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "1b9e6a5a68f15914bd403f91",
+              "apartment_name": "동탄역삼정그린코아",
+              "location": "41597|여울동|975",
+              "area_sqm": 81.2159,
+              "trade_date": "2026-11-12",
+              "price_krw": 1530000000,
+              "build_year": 2022,
+              "distance_m": 1688.7,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         }
       ],
       "attachments": [
@@ -13374,15 +13673,16 @@
       ],
       "housing_manage_no": "2026000508",
       "pblanc_no": "2026000508",
-      "location_verified": false,
+      "location_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
+        "district_coverage_sampled",
         "grouped_notice_project_split",
-        "kakao_network_error",
         "multi_project_notice_requires_block_match",
-        "official_announcement_round_unverified"
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -13418,14 +13718,99 @@
           "sale_price_krw": 536000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -47000000,
+          "gap_rate_pct": -8.77,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84B",
@@ -13434,14 +13819,99 @@
           "sale_price_krw": 543000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -54000000,
+          "gap_rate_pct": -9.94,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84C",
@@ -13450,14 +13920,99 @@
           "sale_price_krw": 535000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -46000000,
+          "gap_rate_pct": -8.6,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84D",
@@ -13466,14 +14021,99 @@
           "sale_price_krw": 539000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -50000000,
+          "gap_rate_pct": -9.28,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84E",
@@ -13482,14 +14122,99 @@
           "sale_price_krw": 542000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -53000000,
+          "gap_rate_pct": -9.78,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84F",
@@ -13498,14 +14223,99 @@
           "sale_price_krw": 546000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -57000000,
+          "gap_rate_pct": -10.44,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84G",
@@ -13514,14 +14324,99 @@
           "sale_price_krw": 532000000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -43000000,
+          "gap_rate_pct": -8.08,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 585.5,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         }
       ],
       "attachments": [
@@ -13549,12 +14444,13 @@
       ],
       "housing_manage_no": "2026000502",
       "pblanc_no": "2026000502",
-      "location_verified": false,
+      "location_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -13919,14 +14815,99 @@
           "sale_price_krw": 470300000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 415000000,
+          "estimated_gap_krw": -55300000,
+          "gap_rate_pct": -11.76,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "539dc144e2bd08f6e015ceb7",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 67.5283,
+              "trade_date": "2026-08-01",
+              "price_krw": 405000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "18da0e2a21b0199d8ad9ead1",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 67.5283,
+              "trade_date": "2026-08-16",
+              "price_krw": 413000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "3dfec72e5dbc2be10544e47a",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 67.5283,
+              "trade_date": "2026-10-01",
+              "price_krw": 415000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "3a1d3c2fd8a98e14efe0feb3",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 67.5283,
+              "trade_date": "2026-11-07",
+              "price_krw": 403000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "52c6ad169ff65d35fe234487",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 66.7746,
+              "trade_date": "2026-11-22",
+              "price_krw": 419000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84A",
@@ -13935,14 +14916,99 @@
           "sale_price_krw": 557500000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -68500000,
+          "gap_rate_pct": -12.29,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84B",
@@ -13951,14 +15017,99 @@
           "sale_price_krw": 557200000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -68200000,
+          "gap_rate_pct": -12.24,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84C",
@@ -13967,14 +15118,99 @@
           "sale_price_krw": 559700000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -70700000,
+          "gap_rate_pct": -12.63,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         },
         {
           "type_id": "84D",
@@ -13983,14 +15219,99 @@
           "sale_price_krw": 554500000,
           "sale_price_basis": "maximum_base_price",
           "sale_price_evidence_url": "https://www.data.go.kr/data/15098547/openapi.do",
-          "comparison_median_krw": null,
-          "estimated_gap_krw": null,
-          "gap_rate_pct": null,
-          "comparables_count": 0,
-          "confidence": "unavailable",
-          "analysis_reason": "verified_coordinates_missing",
+          "comparison_median_krw": 489000000,
+          "estimated_gap_krw": -65500000,
+          "gap_rate_pct": -11.81,
+          "comparables_count": 7,
+          "confidence": "low",
+          "analysis_reason": "six_month_window; 인접 행정구역 표본 조회로 전체 지역 포괄 여부 미확인",
           "analysis_policy_version": "2026-10-18-user-1",
-          "comparables": []
+          "comparables": [
+            {
+              "id": "2990340c1f0a75751d792605",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-07-25",
+              "price_krw": 440000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "073d14ecfc063b7a542d8d6e",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-09-09",
+              "price_krw": 489000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "9ffe2f2220b5589dc61927fa",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 76.8208,
+              "trade_date": "2026-10-09",
+              "price_krw": 442000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "d2873fd0741fef0416c46762",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9892,
+              "trade_date": "2026-10-27",
+              "price_krw": 500000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "e8d11158c03e5591761f7c46",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9944,
+              "trade_date": "2026-11-22",
+              "price_krw": 493000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "ff5e389107ac5c123261ac4f",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9844,
+              "trade_date": "2026-11-22",
+              "price_krw": 482000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            },
+            {
+              "id": "2c28bee204e3732d639aa419",
+              "apartment_name": "한양수자인디에스티지",
+              "location": "41591|향남읍 상신리|1349",
+              "area_sqm": 84.9479,
+              "trade_date": "2026-11-28",
+              "price_krw": 490000000,
+              "build_year": 2024,
+              "distance_m": 1353.1,
+              "source_url": "https://www.data.go.kr/data/15126468/openapi.do",
+              "collected_at": "2026-12-30T10:46:22.831520+09:00"
+            }
+          ]
         }
       ],
       "attachments": [
@@ -14018,12 +15339,13 @@
       ],
       "housing_manage_no": "2026000463",
       "pblanc_no": "2026000463",
-      "location_verified": false,
+      "location_verified": true,
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
