@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-30T10:46:22.831520+09:00",
-  "catalog_cutoff": "2025-12-30",
-  "catalog_records": 369,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52656955091",
+  "observed_at": "2026-12-31T10:28:16.718120+09:00",
+  "catalog_cutoff": "2025-12-31",
+  "catalog_records": 368,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52878571662",
   "metrics": {
     "notices": 60,
     "project_records": 64,
@@ -10,14 +10,14 @@
     "units": 199,
     "priced_units": 113,
     "exact_area_units": 147,
-    "coordinate_projects": 12,
-    "verified_trade_records": 321,
-    "gap_units": 30
+    "coordinate_projects": 15,
+    "verified_trade_records": 332,
+    "gap_units": 35
   },
   "classification_counts": {
-    "공식 정보가 아직 없음": 11,
-    "실제 연결 성공": 33,
-    "추가 개발 필요": 20
+    "공식 정보가 아직 없음": 9,
+    "실제 연결 성공": 34,
+    "추가 개발 필요": 21
   },
   "limitations": [
     "API 조회 기간 내 부재는 정식 공고 미발표를 확정하지 않음",
@@ -534,7 +534,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -544,11 +544,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=281647262",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "official_project_name_mismatch"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "추가 개발 필요",
+      "project_label": "동일 위치 후보의 공식 단지명 불일치",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "84A",
@@ -580,6 +580,12 @@
       ],
       "review_candidates": [
         {
+          "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+          "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+          "manage_no": "2026000647",
+          "similarity": 0.882
+        },
+        {
           "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
           "address": "경기도 구리시 구리갈매역세권 B-1블록",
           "manage_no": "2026000472",
@@ -590,18 +596,13 @@
           "address": "경기도 부천시 원미구 상동 540-1번지",
           "manage_no": "2026000354",
           "similarity": 0.385
-        },
-        {
-          "name": "고양 창릉 우미 린 그레니티 공공분양주택(본청약)",
-          "address": "경기도 고양시 덕양구 행신동 313번지 일원 고양창릉 공공주택지구 내 S-1BL ",
-          "manage_no": "2026000128",
-          "similarity": 0.385
         }
       ],
       "coordinate_verified": false,
       "collection_issues": [
         "announcement_only_update",
-        "attachment_text_extracted"
+        "attachment_text_extracted",
+        "official_project_name_mismatch"
       ]
     },
     {
@@ -778,11 +779,11 @@
       "notice_url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=504&menuId=1878&bIdx=279932326",
       "stages": {
         "notice": "verified",
-        "project": "official_project_not_in_catalog"
+        "project": "verified"
       },
-      "category": "공식 정보가 아직 없음",
-      "project_label": "조회 기간의 청약홈 API에 해당 사업 없음 · 미공고 확정 아님",
-      "catalog_window_only": true,
+      "category": "실제 연결 성공",
+      "project_label": "실제 연결 성공",
+      "catalog_window_only": false,
       "units": [
         {
           "type": "59D",
@@ -832,22 +833,22 @@
       ],
       "review_candidates": [
         {
+          "name": "고양창릉지구 S-2블록 공공분양주택",
+          "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+          "manage_no": "2026000656",
+          "similarity": 0.857
+        },
+        {
           "name": "고양창릉 S-4블록 공공분양주택(본청약)",
           "address": "경기도 고양시 덕양구 도내동 외 8개동 일원 고양창릉 공공주택지구 내 S-4블록",
           "manage_no": "2026000320",
           "similarity": 0.714
         },
         {
-          "name": "고창 데시앙 2블록(민영)",
-          "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-          "manage_no": "2026000596",
-          "similarity": 0.5
-        },
-        {
-          "name": "고창 데시앙 2블록(공공분양)",
-          "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-          "manage_no": "2026000598",
-          "similarity": 0.444
+          "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+          "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+          "manage_no": "2026000655",
+          "similarity": 0.522
         }
       ],
       "coordinate_verified": false,
@@ -1382,16 +1383,16 @@
           "similarity": 0.75
         },
         {
-          "name": "과천주암지구 C1블록 공공분양주택(본청약)",
-          "address": "경기도 과천시 주암동, 과천동 일원 과천주암지구 내 C1블록",
-          "manage_no": "2025000659",
-          "similarity": 0.471
+          "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+          "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+          "manage_no": "2026000644",
+          "similarity": 0.333
         },
         {
-          "name": "남양주진접2지구 B-1블록 공공분양(본청약)",
-          "address": "경기도 남양주시 진접읍 내각리, 연평리 일원 남양주진접2 공공주택지구 내 B-1블록",
-          "manage_no": "2025000644",
-          "similarity": 0.348
+          "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
+          "manage_no": "2026000533",
+          "similarity": 0.333
         }
       ],
       "coordinate_verified": false,
@@ -2635,16 +2636,16 @@
           "similarity": 0.875
         },
         {
+          "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록",
+          "manage_no": "2026820016",
+          "similarity": 0.462
+        },
+        {
           "name": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
           "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-6블록",
           "manage_no": "2026820013",
           "similarity": 0.385
-        },
-        {
-          "name": "울산다운2지구 A-10블록 공공분양주택",
-          "address": "울산광역시 울주군 범서읍 서사리 일원 울산다운2 공공주택지구내 A-10블록",
-          "manage_no": "2025000649",
-          "similarity": 0.353
         }
       ],
       "coordinate_verified": false,
@@ -2842,16 +2843,16 @@
           "similarity": 1.0
         },
         {
+          "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+          "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+          "manage_no": "2026000647",
+          "similarity": 0.526
+        },
+        {
           "name": "풍무역세권 수자인 그라센트 2차",
           "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
           "manage_no": "2026000073",
           "similarity": 0.364
-        },
-        {
-          "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
-          "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
-          "manage_no": "2026000533",
-          "similarity": 0.286
         }
       ],
       "coordinate_verified": false,
@@ -3692,26 +3693,26 @@
           "exclusive_area": 74.9845,
           "allocation": 1,
           "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "code": "fewer_than_three_verified_trades",
+          "label": "반경·면적·연식 기준을 충족하는 실거래 최소 3건 미달"
         },
         {
           "type": "84A",
           "price": 748000000,
           "exclusive_area": 84.9947,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -183000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 746000000,
           "exclusive_area": 84.8542,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -181000000,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -3734,13 +3735,14 @@
           "similarity": 0.737
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -3762,8 +3764,8 @@
           "exclusive_area": 84.7459,
           "allocation": 1,
           "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "84B",
@@ -3771,8 +3773,8 @@
           "exclusive_area": 84.8508,
           "allocation": 2,
           "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "84C",
@@ -3780,8 +3782,8 @@
           "exclusive_area": 84.6391,
           "allocation": 1,
           "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         },
         {
           "type": "84D",
@@ -3789,8 +3791,8 @@
           "exclusive_area": 84.9663,
           "allocation": 2,
           "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "code": "outlier_review_required",
+          "label": "비교 거래 가격 편차 검토 필요"
         }
       ],
       "review_candidates": [
@@ -3813,13 +3815,14 @@
           "similarity": 0.348
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -4127,7 +4130,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
+        "kakao_exact_address_not_found",
         "official_announcement_round_unverified"
       ]
     },
@@ -4327,27 +4330,27 @@
           "price": 2163000000,
           "exclusive_area": 66.0,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -568000000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84B",
           "price": 2958000000,
           "exclusive_area": 84.0,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -1098000000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         },
         {
           "type": "84G",
           "price": 2920000000,
           "exclusive_area": 84.64,
           "allocation": 1,
-          "gap": null,
-          "code": "kakao_exact_address_not_found",
-          "label": "공식 주소의 카카오 검색 결과 없음"
+          "gap": -1060000000.0,
+          "code": "verified",
+          "label": "실제 연결 성공"
         }
       ],
       "review_candidates": [
@@ -4370,13 +4373,14 @@
           "similarity": 0.5
         }
       ],
-      "coordinate_verified": false,
+      "coordinate_verified": true,
       "collection_issues": [
         "analysis_deferred",
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
-        "official_announcement_round_unverified"
+        "district_coverage_sampled",
+        "official_announcement_round_unverified",
+        "target_build_year_uses_official_planned_move_year"
       ]
     },
     {
@@ -4471,7 +4475,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "kakao_network_error",
+        "kakao_exact_address_not_found",
         "official_announcement_round_unverified"
       ]
     }
