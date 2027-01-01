@@ -157,7 +157,7 @@
         "41430"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00"
+      "checked_at": "2027-01-01T10:46:59.043680+09:00"
     },
     "gg_274086933": {
       "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
@@ -170,7 +170,7 @@
         "41281"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+      "checked_at": "2027-01-01T10:46:59.043680+09:00"
     },
     "gg_279198680": {
       "address": "인천광역시 연수구 송도동 544",
@@ -185,7 +185,7 @@
         "41390"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-31T10:28:16.718120+09:00"
+      "checked_at": "2027-01-01T10:46:59.043680+09:00"
     },
     "gg_277247811": {
       "address": "성남시 중원구 금광동 4071 번지 일원",
@@ -200,7 +200,7 @@
         "41610"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+      "checked_at": "2027-01-01T10:46:59.043680+09:00"
     },
     "gg_280911590": {
       "address": "인천광역시 검단구 왕길동 산 136 번지 일원",
@@ -210,10 +210,11 @@
       ],
       "build_year": 2030,
       "lawd_codes": [
-        "28290"
+        "28290",
+        "41570"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-31T10:28:16.718120+09:00"
+      "checked_at": "2027-01-01T10:46:59.043680+09:00"
     }
   },
   "comparables": {
@@ -3536,7 +3537,77 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-31T10:28:16.718120+09:00"
+    },
+    "8d53752d30dc802e399dcd87": {
+      "location": "41133|금광동|1016",
+      "apartment_name": "e편한세상금빛그랑메종4단지",
+      "coordinates": [
+        37.4450957385971,
+        127.166009719011
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "b2b0e63a67a321db4d8f0d7b": {
+      "location": "41131|신흥동|6961",
+      "apartment_name": "산성역자이푸르지오1단지",
+      "coordinates": [
+        37.4471306595369,
+        127.14675156823
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "71387687464ac5e37b0b04ee": {
+      "location": "41133|금광동|1001",
+      "apartment_name": "e편한세상금빛그랑메종1단지",
+      "coordinates": [
+        37.4436228206576,
+        127.160287980242
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "1664d399ab025eef617bc599": {
+      "location": "41131|신흥동|6951",
+      "apartment_name": "산성역포레스티아",
+      "coordinates": [
+        37.4530754180382,
+        127.146997243895
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "6448c717e13599d15e3bf07e": {
+      "location": "41133|금광동|1016",
+      "apartment_name": "e편한세상금빛그랑메종4단지",
+      "coordinates": [
+        37.4450957385971,
+        127.166009719011
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "6d1e8f8c7542428947d057eb": {
+      "location": "41133|중앙동|3001",
+      "apartment_name": "신흥역하늘채랜더스원1단지",
+      "coordinates": [
+        37.438113489979,
+        127.147331370471
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "e746e87facc6f339c741a6dc": {
+      "location": "41133|금광동|1016",
+      "apartment_name": "e편한세상금빛그랑메종4단지",
+      "coordinates": [
+        37.4450957385971,
+        127.166009719011
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-28T09:28:10.774191+09:00"
     }
   },
-  "generated_at": "2026-12-31T10:35:18.381011+09:00"
+  "generated_at": "2027-01-01T10:54:00.076669+09:00"
 }

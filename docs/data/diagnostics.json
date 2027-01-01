@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-31T10:28:16.718120+09:00",
-  "catalog_cutoff": "2025-12-31",
-  "catalog_records": 368,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/52878571662",
+  "observed_at": "2027-01-01T10:46:59.043680+09:00",
+  "catalog_cutoff": "2026-01-01",
+  "catalog_records": 365,
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/53071110063",
   "metrics": {
     "notices": 60,
     "project_records": 64,
@@ -11,7 +11,7 @@
     "priced_units": 113,
     "exact_area_units": 147,
     "coordinate_projects": 15,
-    "verified_trade_records": 332,
+    "verified_trade_records": 339,
     "gap_units": 35
   },
   "classification_counts": {
@@ -1102,7 +1102,7 @@
           "price": 1403800000,
           "exclusive_area": 84.99,
           "allocation": 1,
-          "gap": 93200000,
+          "gap": 91200000.0,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -1651,7 +1651,7 @@
       ],
       "coordinate_verified": false,
       "collection_issues": [
-        "official_project_not_in_catalog"
+        "official_project_address_mismatch"
       ]
     },
     {
@@ -4120,10 +4120,10 @@
           "similarity": 0.588
         },
         {
-          "name": "인천영종지구 A24블록 공공분양주택(본청약)",
-          "address": "인천광역시 중구 운서동, 운남동, 운북동, 중산동 일원 영종하늘도시 내 A24블록",
-          "manage_no": "2025000642",
-          "similarity": 0.588
+          "name": "인천계양 A9블록 신혼희망타운(공공분양)(본청약)",
+          "address": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동, 경기도 부천시 대장동, 서울특별시 강서구 오곡동 일원 인천계양 테크노밸리 공공주택지구 내 A9블록",
+          "manage_no": "2026820003",
+          "similarity": 0.538
         }
       ],
       "coordinate_verified": false,
@@ -4361,16 +4361,16 @@
           "similarity": 1.0
         },
         {
-          "name": "더샵 분당센트로",
-          "address": "경기도 성남시 분당구 미금로 66",
-          "manage_no": "2025000595",
-          "similarity": 0.667
-        },
-        {
           "name": "더샵 안동더퍼스트",
           "address": "경상북도 안동시 옥동 1069번지 일원",
           "manage_no": "2026000093",
           "similarity": 0.5
+        },
+        {
+          "name": "더샵 여주역더퍼스트",
+          "address": "경기도 여주시 홍문동 332-2번지 일원",
+          "manage_no": "2026000394",
+          "similarity": 0.471
         }
       ],
       "coordinate_verified": true,
