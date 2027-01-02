@@ -1,17 +1,17 @@
 {
-  "observed_at": "2027-01-01T10:46:59.043680+09:00",
-  "catalog_cutoff": "2026-01-01",
+  "observed_at": "2027-01-02T10:47:41.969157+09:00",
+  "catalog_cutoff": "2026-01-02",
   "catalog_records": 365,
-  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/53071110063",
+  "evidence_run": "https://github.com/Gyunghihi0-0/HOME_SUPPLY/actions/runs/53231414942",
   "metrics": {
     "notices": 60,
     "project_records": 64,
-    "matched_projects": 34,
+    "matched_projects": 35,
     "units": 199,
-    "priced_units": 113,
+    "priced_units": 118,
     "exact_area_units": 147,
     "coordinate_projects": 15,
-    "verified_trade_records": 339,
+    "verified_trade_records": 338,
     "gap_units": 35
   },
   "classification_counts": {
@@ -787,48 +787,48 @@
       "units": [
         {
           "type": "59D",
-          "price": null,
+          "price": 607870000,
           "exclusive_area": 59.93,
           "allocation": 8,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "59E",
-          "price": null,
+          "price": 602900000,
           "exclusive_area": 59.44,
           "allocation": 2,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84B",
-          "price": null,
+          "price": 845710000,
           "exclusive_area": 84.51,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84C",
-          "price": null,
+          "price": 867030000,
           "exclusive_area": 84.95,
           "allocation": 1,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         },
         {
           "type": "84D",
-          "price": null,
+          "price": 850220000,
           "exclusive_area": 84.96,
           "allocation": 2,
           "gap": null,
-          "code": "sale_price_and_exclusive_area_pending",
-          "label": "공식 분양가·전용면적 연결 대기"
+          "code": "official_block_geometry_missing",
+          "label": "개발지구 좌표·지번 연결 근거 미확인"
         }
       ],
       "review_candidates": [
@@ -855,7 +855,7 @@
       "collection_issues": [
         "announcement_only_update",
         "attachment_text_extracted",
-        "official_project_not_in_catalog"
+        "kakao_exact_address_not_found"
       ]
     },
     {
@@ -2143,7 +2143,7 @@
           "price": 691000000,
           "exclusive_area": 84.9904,
           "allocation": 9,
-          "gap": -8500000.0,
+          "gap": -6000000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2152,7 +2152,7 @@
           "price": 691000000,
           "exclusive_area": 84.9732,
           "allocation": 4,
-          "gap": -8500000.0,
+          "gap": -6000000,
           "code": "verified",
           "label": "실제 연결 성공"
         }
@@ -2673,7 +2673,7 @@
           "price": 708750000,
           "exclusive_area": 84.9424,
           "allocation": 8,
-          "gap": -208750000,
+          "gap": -213750000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2682,7 +2682,7 @@
           "price": 700950000,
           "exclusive_area": 84.9927,
           "allocation": 3,
-          "gap": -200950000,
+          "gap": -205950000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2691,7 +2691,7 @@
           "price": 724500000,
           "exclusive_area": 84.9839,
           "allocation": 3,
-          "gap": -224500000,
+          "gap": -229500000,
           "code": "verified",
           "label": "실제 연결 성공"
         },
@@ -2700,7 +2700,7 @@
           "price": 723500000,
           "exclusive_area": 84.9199,
           "allocation": 2,
-          "gap": -223500000,
+          "gap": -228500000,
           "code": "verified",
           "label": "실제 연결 성공"
         }

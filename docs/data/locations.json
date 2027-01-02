@@ -114,7 +114,7 @@
         "41610"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00"
+      "checked_at": "2027-01-02T10:47:41.969157+09:00"
     },
     "gg_265886741": {
       "address": "경기도 평택시 세교동 725번지 일원 (평택영신지구 도시개발사업 2BL)",
@@ -127,7 +127,7 @@
         "41220"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00"
+      "checked_at": "2027-01-02T10:47:41.969157+09:00"
     },
     "gg_266366609": {
       "address": "용인시 기흥구 마북동 298-1 번지 일원",
@@ -141,7 +141,7 @@
         "41465"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-30T10:46:22.831520+09:00"
+      "checked_at": "2027-01-02T10:47:41.969157+09:00"
     },
     "gg_274086932": {
       "address": "경기도 의왕시 삼동 244-1번지 일원",
@@ -157,7 +157,7 @@
         "41430"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2027-01-01T10:46:59.043680+09:00"
+      "checked_at": "2027-01-02T10:47:41.969157+09:00"
     },
     "gg_274086933": {
       "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
@@ -185,7 +185,7 @@
         "41390"
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2027-01-01T10:46:59.043680+09:00"
+      "checked_at": "2027-01-02T10:47:41.969157+09:00"
     },
     "gg_277247811": {
       "address": "성남시 중원구 금광동 4071 번지 일원",
@@ -1798,16 +1798,6 @@
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-29T12:21:11.175012+09:00"
     },
-    "65ba759a133842062e10a669": {
-      "location": "41610|송정동|662",
-      "apartment_name": "광주행정타운아이파크",
-      "coordinates": [
-        37.4197896137215,
-        127.253937697201
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00"
-    },
     "31ac36d4ce63c7cc475025b8": {
       "location": "41610|송정동|662",
       "apartment_name": "광주행정타운아이파크",
@@ -2074,26 +2064,6 @@
       "coordinates": [
         37.4197896137215,
         127.253937697201
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00"
-    },
-    "06c6645d9ad04436b345c39a": {
-      "location": "41220|동삭동|219-9",
-      "apartment_name": "더샵지제역센트럴파크1BL",
-      "coordinates": [
-        37.0141587274575,
-        127.090274781932
-      ],
-      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
-      "checked_at": "2026-12-29T12:21:11.175012+09:00"
-    },
-    "2fabd43d5f70e5ed2f37d4d5": {
-      "location": "41220|동삭동|416",
-      "apartment_name": "e편한세상지제역",
-      "coordinates": [
-        37.0155692265598,
-        127.088306869416
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-29T12:21:11.175012+09:00"
@@ -3607,7 +3577,27 @@
       ],
       "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
       "checked_at": "2026-12-28T09:28:10.774191+09:00"
+    },
+    "19ab77bcde4419018cd1a78d": {
+      "location": "41220|동삭동|852",
+      "apartment_name": "평택센트럴자이3단지",
+      "coordinates": [
+        37.0205605373379,
+        127.098975463646
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-29T12:21:11.175012+09:00"
+    },
+    "fd7fd7e15edff18de18896ea": {
+      "location": "41220|동삭동|852",
+      "apartment_name": "평택센트럴자이3단지",
+      "coordinates": [
+        37.0205605373379,
+        127.098975463646
+      ],
+      "evidence_url": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+      "checked_at": "2026-12-29T12:21:11.175012+09:00"
     }
   },
-  "generated_at": "2027-01-01T10:54:00.076669+09:00"
+  "generated_at": "2027-01-02T10:54:42.732102+09:00"
 }
